@@ -8303,19 +8303,21 @@ msgstr "Descartar"
 #: users/templates/users/_hardcover_row.html:30
 #: users/templates/users/_storygraph_row.html:30
 msgid "Create new book"
-msgstr ""
+msgstr "Crear nuevo libro"
 
 #: users/templates/users/_hardcover_row.html:31
 #: users/templates/users/_rym_row.html:28
 #: users/templates/users/_storygraph_row.html:31
 msgid "Then paste the link above; leave blank to skip this row."
 msgstr ""
+"A continuación, pega el enlace de arriba; déjalo en blanco para omitir esta "
+"fila."
 
 #: users/templates/users/_hardcover_row.html:42
 #: users/templates/users/_rym_row.html:39
 #: users/templates/users/_storygraph_row.html:42
 msgid "(skip)"
-msgstr ""
+msgstr "(omitir)"
 
 #: users/templates/users/_hardcover_section.html:5
 #: users/templates/users/_hardcover_section.html:23
@@ -8326,11 +8328,11 @@ msgstr "Importar desde Hardcover"
 #: users/templates/users/_rym_section.html:11
 #: users/templates/users/_storygraph_section.html:11
 msgid "Review pending matches"
-msgstr ""
+msgstr "Revisar coincidencias pendientes"
 
 #: users/templates/users/_hardcover_section.html:17
 msgid "Cancel the Hardcover import? Progress will be discarded."
-msgstr ""
+msgstr "¿Cancelar la importación de Hardcover? Se descartará el progreso."
 
 #: users/templates/users/_hardcover_section.html:18
 #: users/templates/users/_rym_section.html:18
@@ -8339,67 +8341,93 @@ msgid "Cancel import"
 msgstr "Cancelar importación"
 
 #: users/templates/users/_hardcover_section.html:31
-msgid "On Hardcover, open <a href=\"https://hardcover.app/account/exports\" target=\"_blank\" rel=\"noopener\"><b>Export your data</b></a> in your account settings, then generate and download a CSV export."
+msgid ""
+"On Hardcover, open <a href=\"https://hardcover.app/account/exports\" "
+"target=\"_blank\" rel=\"noopener\"><b>Export your data</b></a> in your "
+"account settings, then generate and download a CSV export."
 msgstr ""
+"En Hardcover, abre <a href=\"https://hardcover.app/account/exports\" "
+"target=\"_blank\" rel=\"noopener\"><b>Exportar tus datos</b></a> en la "
+"configuración de tu cuenta, luego genera y descarga una exportación CSV."
 
 #: users/templates/users/_hardcover_section.html:33
 #: users/templates/users/_rym_section.html:33
 #: users/templates/users/_storygraph_section.html:33
 msgid "Upload the downloaded CSV file below."
-msgstr ""
+msgstr "Sube el archivo CSV descargado que aparece abajo."
 
 #: users/templates/users/_hardcover_section.html:35
-msgid "Books are matched by ISBN or ASIN against the local catalog, then by ISBN on Google Books and OpenLibrary, with a title and author search as fallback. After auto-matching, you can preview the matches in a table, edit any link or shelf status, and confirm the import."
+msgid ""
+"Books are matched by ISBN or ASIN against the local catalog, then by ISBN on "
+"Google Books and OpenLibrary, with a title and author search as fallback. "
+"After auto-matching, you can preview the matches in a table, edit any link "
+"or shelf status, and confirm the import."
 msgstr ""
+"Los libros se emparejan por ISBN o ASIN con el catálogo local, luego por "
+"ISBN en Google Books y OpenLibrary, y se recurre a una búsqueda por título y "
+"autor como alternativa. Tras la coincidencia automática, puedes "
+"previsualizar las coincidencias en una tabla, editar cualquier enlace o "
+"estado de la estantería y confirmar la importación."
 
 #: users/templates/users/_hardcover_section.html:38
-msgid "Each book keeps its privacy setting from Hardcover: public books are imported as public, followers-only books as followers only, and private books as mentioned only."
+msgid ""
+"Each book keeps its privacy setting from Hardcover: public books are "
+"imported as public, followers-only books as followers only, and private "
+"books as mentioned only."
 msgstr ""
+"Cada libro conserva su configuración de privacidad de Hardcover: los libros "
+"públicos se importan como públicos, los de solo seguidores como solo para "
+"seguidores y los privados como solo para personas mencionadas."
 
 #: users/templates/users/_hardcover_section.html:41
 #: users/templates/users/_rym_section.html:38
 #: users/templates/users/_storygraph_section.html:38
-msgid "You can also re-upload a previously-downloaded matched CSV — the existing <code>link</code> column will be honoured as the default match."
+msgid ""
+"You can also re-upload a previously-downloaded matched CSV — the existing "
+"<code>link</code> column will be honoured as the default match."
 msgstr ""
+"También puedes volver a subir un CSV de coincidencias descargado "
+"anteriormente — la columna <code>enlace</code> existente se respetará como "
+"coincidencia predeterminada."
 
 #: users/templates/users/import/hardcover.html:21
 #: users/templates/users/import/storygraph.html:18
 msgid "Reading status, star rating and review of each book."
-msgstr ""
+msgstr "Estado de lectura, valoración con estrellas y reseña de cada libro."
 
 #: users/templates/users/import/hardcover.html:22
 #: users/templates/users/import/rym.html:19
 #: users/templates/users/import/storygraph.html:19
 msgid "Rows that you set to skip in the preview."
-msgstr ""
+msgstr "Filas que configuraste para omitir en la vista previa."
 
 #: users/templates/users/_hardcover_section.html:45
 #: users/templates/users/_rym_section.html:42
 #: users/templates/users/_storygraph_section.html:42
 msgid "Upload and match"
-msgstr ""
+msgstr "Subir y emparejar"
 
 #: users/templates/users/_hardcover_section.html:51
 #: users/templates/users/_rym_section.html:48
 #: users/templates/users/_storygraph_section.html:48
 msgid "Download previous matches"
-msgstr ""
+msgstr "Descargar coincidencias anteriores"
 
 #: users/templates/users/_import_rules.html:3
 msgid "What is imported"
-msgstr ""
+msgstr "Qué se importa"
 
 #: users/templates/users/_import_rules.html:8
 msgid "What is skipped"
-msgstr ""
+msgstr "Qué se omite"
 
 #: users/templates/users/_import_rules.html:14
 msgid "Data you already have"
-msgstr ""
+msgstr "Datos que ya tienes"
 
 #: users/templates/users/_import_rules.html:20
 msgid "Importing again"
-msgstr ""
+msgstr "Volver a importar"
 
 #: users/templates/users/_pref_device.html:4
 msgid "Settings for current device"
@@ -8485,19 +8513,24 @@ msgstr ""
 
 #: users/templates/users/import/rym.html:18
 msgid "Status, rating and review of each album."
-msgstr ""
+msgstr "Estado, valoración y reseña de cada álbum."
 
 #: users/templates/users/import/rym.html:20
-msgid "Existing marks, ratings and reviews are replaced with the values in the preview, also when the status moves back."
+msgid ""
+"Existing marks, ratings and reviews are replaced with the values in the "
+"preview, also when the status moves back."
 msgstr ""
+"Los registros, valoraciones y reseñas existentes se sustituyen por los "
+"valores de la vista previa, incluso cuando el estado vuelve atrás."
 
 #: users/templates/users/import/steam.html:5
 msgid "Log in with Steam to confirm your Steam ID."
-msgstr ""
+msgstr "Inicia sesión con Steam para confirmar tu ID de Steam."
 
 #: users/templates/users/import/steam.html:6
 msgid "Choose what to import on the next page, then start the import."
 msgstr ""
+"Elige qué importar en la página siguiente y, después, inicia la importación."
 
 #: users/templates/users/_storygraph_section.html:5
 #: users/templates/users/_storygraph_section.html:23
@@ -9087,36 +9120,48 @@ msgstr "No hay publicaciones cruzadas fallidas."
 
 #: users/templates/users/data.html:11
 msgid "Data management"
-msgstr ""
+msgstr "Gestión de datos"
 
 #: users/templates/users/data.html:19
 msgid "Recent activity"
-msgstr ""
+msgstr "Actividad reciente"
 
 #: users/templates/users/data.html:39
 msgid "Import marks and reviews from Doufen / NiceDB"
-msgstr ""
+msgstr "Importar registros y reseñas de Doufen / NiceDB"
 
 #: users/views/data.py:278
 msgid "Import articles from WordPress"
 msgstr "Importar artículos desde WordPress"
 
 #: users/templates/users/data.html:43
-msgid "Select <code>.xlsx</code> exported from <a href=\"https://doufen.org\" target=\"_blank\" rel=\"noopener\">Doufen</a>"
+msgid ""
+"Select <code>.xlsx</code> exported from <a href=\"https://doufen.org\" "
+"target=\"_blank\" rel=\"noopener\">Doufen</a>"
 msgstr ""
+"Seleccione <code>.xlsx</code> exportado de <a href=\"https://doufen.org\" "
+"target=\"_blank\" rel=\"noopener\">Doufen</a>"
 
 #: users/templates/users/import/douban.html:11
 #, python-format
-msgid "A Douban archive exported by <a href=\"https://doubak.com\" target=\"_blank\" rel=\"noopener\">Doubak</a> is in NeoDB's own NDJSON format instead; upload it under <a href=\"%(neodb_url)s\">Import NeoDB archive</a>."
+msgid ""
+"A Douban archive exported by <a href=\"https://doubak.com\" "
+"target=\"_blank\" rel=\"noopener\">Doubak</a> is in NeoDB's own NDJSON "
+"format instead; upload it under <a href=\"%(neodb_url)s\">Import NeoDB "
+"archive</a>."
 msgstr ""
+"Un archivo de Douban exportado por <a href=\"https://doubak.com\" "
+"target=\"_blank\" rel=\"noopener\">Doubak</a> está, en cambio, en el formato "
+"NDJSON propio de NeoDB; cárguelo en <a href=\"%(neodb_url)s\">Importar "
+"archivo de NeoDB</a>."
 
 #: users/templates/users/import/douban.html:15
 msgid "Marks, ratings, tags, comments and reviews."
-msgstr ""
+msgstr "Registros, valoraciones, etiquetas, comentarios y reseñas."
 
 #: users/templates/users/import/douban.html:16
 msgid "Depends on the import method below."
-msgstr ""
+msgstr "Depende del método de importación indicado a continuación."
 
 #: users/templates/users/import/douban.html:17
 #: users/templates/users/import/goodreads.html:17
@@ -9127,155 +9172,242 @@ msgstr ""
 #: users/templates/users/import/trakt.html:16
 #: users/templates/users/import/wordpress.html:16
 msgid "Safe. Nothing is imported twice."
-msgstr ""
+msgstr "Seguro. Nada se importa dos veces."
 
 #: users/templates/users/data.html:49 users/templates/users/data.html:272
 msgid "Import method"
-msgstr ""
+msgstr "Método de importación"
 
 #: users/templates/users/data.html:52
-msgid "Merge: only update when status changes from wishlist to in-progress, or from in-progress to complete."
+msgid ""
+"Merge: only update when status changes from wishlist to in-progress, or from "
+"in-progress to complete."
 msgstr ""
+"Combinar: solo se actualiza cuando el estado cambia de lista de deseos a en "
+"curso, o de en curso a completado."
 
 #: users/templates/users/data.html:56
 msgid "Overwrite: update all imported status."
-msgstr ""
+msgstr "Sobrescribir: actualizar todos los estados importados."
 
 #: users/templates/users/data.html:89
-msgid "Another import is in progress, starting a new import may cause issues, sure to import?"
+msgid ""
+"Another import is in progress, starting a new import may cause issues, sure "
+"to import?"
 msgstr ""
+"Hay otra importación en curso; iniciar una nueva importación puede causar "
+"problemas. ¿Seguro que desea importar?"
 
 #: users/templates/users/data.html:89 users/views/data.py:1333
 msgid "Import in progress, please wait"
-msgstr ""
+msgstr "Importación en curso, espere por favor"
 
 #: users/templates/users/data.html:96
 msgid "Import from Goodreads"
 msgstr "Importar desde Goodreads"
 
 #: users/templates/users/data.html:102
-msgid "On Goodreads, click <a href=\"https://www.goodreads.com/review/import\" target=\"_blank\" rel=\"noopener\"><b>Export Library</b></a> to download your library as a CSV file."
+msgid ""
+"On Goodreads, click <a href=\"https://www.goodreads.com/review/import\" "
+"target=\"_blank\" rel=\"noopener\"><b>Export Library</b></a> to download "
+"your library as a CSV file."
 msgstr ""
+"En Goodreads, haga clic en <a href=\"https://www.goodreads.com/review/"
+"import\" target=\"_blank\" rel=\"noopener\"><b>Exportar biblioteca</b></a> "
+"para descargar su biblioteca como archivo CSV."
 
 #: users/templates/users/data.html:105
-msgid "Upload the downloaded <code>goodreads_library_export.csv</code> file below."
+msgid ""
+"Upload the downloaded <code>goodreads_library_export.csv</code> file below."
 msgstr ""
+"Cargue a continuación el archivo descargado <code>"
+"goodreads_library_export.csv</code>."
 
 #: users/templates/users/data.html:108
-msgid "Want-to-read / currently-reading / read / did-not-finish books and their reviews will be imported."
+msgid ""
+"Want-to-read / currently-reading / read / did-not-finish books and their "
+"reviews will be imported."
 msgstr ""
+"Se importarán los libros por leer / leyendo actualmente / leídos / no "
+"terminados y sus reseñas."
 
 #: users/templates/users/import/goodreads.html:15
 msgid "Books on your own custom shelves."
-msgstr ""
+msgstr "Libros de sus propias estanterías personalizadas."
 
 #: users/templates/users/import/goodreads.html:16
 #: users/templates/users/import/hardcover.html:23
 #: users/templates/users/import/storygraph.html:20
-msgid "A status never moves back, for example from complete to wishlist. Changed comments and reviews are updated."
+msgid ""
+"A status never moves back, for example from complete to wishlist. Changed "
+"comments and reviews are updated."
 msgstr ""
+"Un estado nunca retrocede, por ejemplo, de completado a lista de deseos. Los "
+"comentarios y reseñas modificados se actualizan."
 
 #: users/templates/users/data.html:150
 msgid "Import from Letterboxd"
-msgstr ""
+msgstr "Importar desde Letterboxd"
 
 #: users/templates/users/data.html:156
-msgid "On letterboxd.com, click <a href=\"https://letterboxd.com/settings/data/\" target=\"_blank\" rel=\"noopener\">DATA in Settings</a>; or in its app, tap Advanced Settings in Settings, tap EXPORT YOUR DATA"
+msgid ""
+"On letterboxd.com, click <a href=\"https://letterboxd.com/settings/data/\" "
+"target=\"_blank\" rel=\"noopener\">DATA in Settings</a>; or in its app, tap "
+"Advanced Settings in Settings, tap EXPORT YOUR DATA"
 msgstr ""
+"En letterboxd.com, haga clic en <a href=\"https://letterboxd.com/settings/"
+"data/\" target=\"_blank\" rel=\"noopener\">DATOS en Configuración</a>; o en "
+"su aplicación, toque Configuración avanzada en Configuración y toque "
+"EXPORTAR SUS DATOS"
 
 #: users/templates/users/data.html:159
-msgid "Download file with name like <code>letterboxd-username-2018-03-11-07-52-utc.zip</code>, do not unzip"
+msgid ""
+"Download file with name like <code>letterboxd-username-2018-03-11-07-52-"
+"utc.zip</code>, do not unzip"
 msgstr ""
+"Descargue el archivo con un nombre como <code>letterboxd-username-2018-03-11-"
+"07-52-utc.zip</code>, no lo descomprima"
 
 #: users/templates/users/data.html:162
-msgid "The following files in the zip file will be processed: <code>reviews.csv</code> <code>ratings.csv</code> <code>watched.csv</code> <code>watchlist.csv</code> <code>lists/*.csv</code>"
+msgid ""
+"The following files in the zip file will be processed: <code>reviews.csv</"
+"code> <code>ratings.csv</code> <code>watched.csv</code> <code>watchlist.csv</"
+"code> <code>lists/*.csv</code>"
 msgstr ""
+"Se procesarán los siguientes archivos del archivo zip: <code>reviews.csv</"
+"code> <code>ratings.csv</code> <code>watched.csv</code> <code>watchlist.csv</"
+"code> <code>lists/*.csv</code>"
 
 #: users/templates/users/import/letterboxd.html:15
 #: users/templates/users/import/trakt.html:15
-msgid "Only forward status changes are imported, for example from wishlist to complete. A mark that is already complete is not changed."
+msgid ""
+"Only forward status changes are imported, for example from wishlist to "
+"complete. A mark that is already complete is not changed."
 msgstr ""
+"Solo se importan cambios de estado hacia delante, por ejemplo de lista de "
+"deseos a completado. Un registro que ya está completado no se modifica."
 
 #: users/templates/users/import/letterboxd.html:16
 msgid "Marks are safe, but the lists are created again as new collections."
 msgstr ""
+"Los registros están a salvo, pero las listas se crean de nuevo como "
+"colecciones nuevas."
 
 #: users/templates/users/data.html:165
-msgid "Exported file does not indicate whether a list is private, unlisted or public, so all imported marks, reviews and collections will be created with the visibility selected below"
+msgid ""
+"Exported file does not indicate whether a list is private, unlisted or "
+"public, so all imported marks, reviews and collections will be created with "
+"the visibility selected below"
 msgstr ""
+"El archivo exportado no indica si una lista es privada, no listada o "
+"pública, por lo que todos los registros, reseñas y colecciones importados se "
+"crearán con la visibilidad seleccionada a continuación"
 
 #: users/templates/users/data.html:207
 msgid "Import from Trakt"
-msgstr ""
+msgstr "Importar desde Trakt"
 
 #: users/templates/users/data.html:213
-msgid "On <a href=\"https://app.trakt.tv/settings/data\" target=\"_blank\" rel=\"noopener\">Trakt Settings - Data</a>, click <b>Export now</b> and wait for the download link to appear."
+msgid ""
+"On <a href=\"https://app.trakt.tv/settings/data\" target=\"_blank\" "
+"rel=\"noopener\">Trakt Settings - Data</a>, click <b>Export now</b> and wait "
+"for the download link to appear."
 msgstr ""
+"En <a href=\"https://app.trakt.tv/settings/data\" target=\"_blank\" "
+"rel=\"noopener\">Configuración de Trakt - Datos</a>, haga clic en <b>"
+"Exportar ahora</b> y espere a que aparezca el enlace de descarga."
 
 #: users/templates/users/data.html:216
 msgid "Upload the downloaded <code>.zip</code> file below, do not unzip."
 msgstr ""
+"Suba el archivo <code>.zip</code> descargado que aparece abajo; no lo "
+"descomprima."
 
 #: users/templates/users/data.html:218
 msgid "Ratings, watched movies/shows and watchlist will be imported."
 msgstr ""
+"Se importarán las valoraciones, las películas y series vistas y la lista de "
+"seguimiento."
 
 #: users/templates/users/data.html:259
 #: users/templates/users/steam_import.html:18
 msgid "Import from Steam wishlist / library"
-msgstr ""
+msgstr "Importar desde la lista de deseos / biblioteca de Steam"
 
 #: users/templates/users/data.html:262
 msgid "Login with Steam"
-msgstr ""
+msgstr "Iniciar sesión con Steam"
 
 #: users/templates/users/data.html:268
 msgid "Import podcast subscriptions"
-msgstr ""
+msgstr "Importar suscripciones a pódcasts"
 
 #: users/templates/users/data.html:279
 msgid "Mark as listening"
-msgstr ""
+msgstr "Registrar como escuchando"
 
 #: users/templates/users/data.html:283
 msgid "Import as a new collection"
-msgstr ""
+msgstr "Importar como una nueva colección"
 
 #: users/templates/users/data.html:322
 msgid "Import NeoDB archive"
-msgstr ""
+msgstr "Importar archivo de NeoDB"
 
 #: users/templates/users/data.html:328
-msgid "Upload a <code>.zip</code> file containing <code>.csv</code> or <code>.ndjson</code> files exported from NeoDB."
+msgid ""
+"Upload a <code>.zip</code> file containing <code>.csv</code> or "
+"<code>.ndjson</code> files exported from NeoDB."
 msgstr ""
+"Suba un archivo <code>.zip</code> que contenga archivos <code>.csv</code> o "
+"<code>.ndjson</code> exportados desde NeoDB."
 
 #: users/templates/users/data.html:331
-msgid "A Douban archive exported by <a href=\"https://doubak.com\" target=\"_blank\" rel=\"noopener\">Doubak</a> is in the same format and is imported here."
+msgid ""
+"A Douban archive exported by <a href=\"https://doubak.com\" "
+"target=\"_blank\" rel=\"noopener\">Doubak</a> is in the same format and is "
+"imported here."
 msgstr ""
+"Un archivo de Douban exportado por <a href=\"https://doubak.com\" "
+"target=\"_blank\" rel=\"noopener\">Doubak</a> tiene el mismo formato y se "
+"importa aquí."
 
 #: users/templates/users/import/neodb.html:14
-msgid "Marks, ratings, comments, tags, reviews and notes. An NDJSON archive also has collections, articles, and your display name and bio."
+msgid ""
+"Marks, ratings, comments, tags, reviews and notes. An NDJSON archive also "
+"has collections, articles, and your display name and bio."
 msgstr ""
+"Registros, puntuaciones, comentarios, etiquetas, reseñas y notas. Un archivo "
+"NDJSON incluye además colecciones, artículos, tu nombre visible y tu "
+"biografía."
 
 #: users/templates/users/import/neodb.html:15
 msgid "Posts."
 msgstr "Publicaciones."
 
 #: users/templates/users/import/neodb.html:16
-msgid "A record is updated only when the copy in the archive is newer than yours."
+msgid ""
+"A record is updated only when the copy in the archive is newer than yours."
 msgstr ""
+"Un registro solo se actualiza cuando la copia del archivo es más reciente "
+"que la suya."
 
 #: users/templates/users/import/neodb.html:17
-msgid "Safe for records that did not change. A collection, article or review that was renamed after the export is imported again as a new entry."
+msgid ""
+"Safe for records that did not change. A collection, article or review that "
+"was renamed after the export is imported again as a new entry."
 msgstr ""
+"Seguro para los registros que no cambiaron. Una colección, un artículo o una "
+"reseña que se renombró después de la exportación se importa de nuevo como "
+"una entrada nueva."
 
 #: users/templates/users/data.html:343
 msgid "Detected format"
-msgstr ""
+msgstr "Formato detectado"
 
 #: users/templates/users/data.html:404
 msgid "Detecting format..."
-msgstr ""
+msgstr "Detectando formato..."
 
 #: users/templates/users/data.html:430
 msgid "Unknown format"
@@ -9283,123 +9415,215 @@ msgstr "Formato desconocido"
 
 #: users/templates/users/data.html:455
 msgid "Error detecting format"
-msgstr ""
+msgstr "Error al detectar el formato"
 
 #: users/templates/users/import/opml.html:5
 msgid "Export your subscriptions from your podcast app as an OPML file."
 msgstr ""
+"Exporta tus suscripciones desde tu aplicación de pódcast como un archivo "
+"OPML."
 
 #: users/templates/users/import/opml.html:7
 msgid "Upload the <code>.opml</code> or <code>.xml</code> file below."
 msgstr ""
+"Sube el archivo <code>.opml</code> o <code>.xml</code> que aparece a "
+"continuación."
 
 #: users/templates/users/import/opml.html:12
-msgid "Each podcast in the file, marked as listening or added to a new collection."
+msgid ""
+"Each podcast in the file, marked as listening or added to a new collection."
 msgstr ""
+"Cada pódcast del archivo, registrado como escuchando o añadido a una "
+"colección nueva."
 
 #: users/templates/users/import/opml.html:13
 msgid "Podcasts that you already marked are not changed."
-msgstr ""
+msgstr "Los pódcast que ya registraste no se modifican."
 
 #: users/templates/users/import/opml.html:14
-msgid "Safe when you mark as listening. Each import as a new collection creates another collection."
+msgid ""
+"Safe when you mark as listening. Each import as a new collection creates "
+"another collection."
 msgstr ""
+"Es seguro cuando lo registras como escuchando. Cada importación como "
+"colección nueva crea otra colección."
 
 #: users/templates/users/data.html:483
 msgid "Export marks, reviews and notes in CSV"
-msgstr ""
+msgstr "Exportar registros, reseñas y notas en CSV"
 
 #: users/templates/users/data.html:53
 msgid "Use this to open your data in a spreadsheet."
-msgstr ""
+msgstr "Usa esto para abrir tus datos en una hoja de cálculo."
 
 #: users/templates/users/data.html:490
 msgid "Export everything in NDJSON"
-msgstr ""
+msgstr "Exportar todo en NDJSON"
 
 #: users/templates/users/data.html:45
 msgid "Use this to move to another NeoDB server, or to keep a full backup."
 msgstr ""
+"Usa esto para pasar a otro servidor de NeoDB o para conservar una copia de "
+"seguridad completa."
 
 #: users/templates/users/data.html:500
-msgid "Your articles are exchanged as WordPress posts in the WXR format, which WordPress and most blogging tools can read and write. Marks, reviews and notes are not included: use the NeoDB archive above for those."
+msgid ""
+"Your articles are exchanged as WordPress posts in the WXR format, which "
+"WordPress and most blogging tools can read and write. Marks, reviews and "
+"notes are not included: use the NeoDB archive above for those."
 msgstr ""
+"Tus artículos se intercambian como entradas de WordPress en formato WXR, que "
+"WordPress y la mayoría de las herramientas de blogs pueden leer y escribir. "
+"Los registros, reseñas y notas no se incluyen: para eso, usa el archivo de "
+"NeoDB de arriba."
 
 #: users/templates/users/data.html:503
-msgid "Article title, body, excerpt, tags, dates and featured image are exchanged. Comments and custom fields are ignored."
+msgid ""
+"Article title, body, excerpt, tags, dates and featured image are exchanged. "
+"Comments and custom fields are ignored."
 msgstr ""
+"Se intercambian el título, el cuerpo, el extracto, las etiquetas, las fechas "
+"y la imagen destacada del artículo. Los comentarios y los campos "
+"personalizados se omiten."
 
 #: users/templates/users/import/wordpress.html:15
 msgid "An article with the same title and date is skipped."
-msgstr ""
+msgstr "Se omite un artículo con el mismo título y la misma fecha."
 
 #: users/templates/users/data.html:506
-msgid "The body is converted between Markdown and HTML, so formatting is kept but the text is not character-for-character identical."
+msgid ""
+"The body is converted between Markdown and HTML, so formatting is kept but "
+"the text is not character-for-character identical."
 msgstr ""
+"El cuerpo se convierte entre Markdown y HTML, así que se conserva el "
+"formato, pero el texto no es idéntico carácter por carácter."
 
 #: users/templates/users/data.html:513
 msgid "Export articles in WordPress format"
-msgstr ""
+msgstr "Exportar artículos en formato WordPress"
 
 #: users/templates/users/data.html:72
 msgid "Social graph"
-msgstr ""
+msgstr "Grafo social"
 
 #: users/templates/users/data.html:74
-msgid "Following, followers, mutes and blocks are exported as CSV files on the account page, where you can also move your account."
+msgid ""
+"Following, followers, mutes and blocks are exported as CSV files on the "
+"account page, where you can also move your account."
 msgstr ""
+"Los seguidos, seguidores, silenciados y bloqueados se exportan como archivos "
+"CSV en la página de la cuenta, donde también puedes trasladar tu cuenta."
 
 #: users/templates/users/data.html:82
 msgid "Import marks and reviews"
-msgstr "Importar marcas y reseñas"
+msgstr "Importar registros y reseñas"
 
 #: users/templates/users/data.html:91 users/views/data.py:192
 msgid "Import posts and articles"
 msgstr "Importar publicaciones y artículos"
 
 #: users/templates/users/data.html:520
-msgid "In WordPress, go to <b>Tools</b> - <b>Export</b> - <b>Posts</b> to download an <code>.xml</code> file, then upload it below."
+msgid ""
+"In WordPress, go to <b>Tools</b> - <b>Export</b> - <b>Posts</b> to download "
+"an <code>.xml</code> file, then upload it below."
 msgstr ""
+"En WordPress, ve a <b>Herramientas</b> - <b>Exportar</b> - <b>Entradas</b> "
+"para descargar un archivo <code>.xml</code> y, después, súbelo a "
+"continuación."
 
 #: users/templates/users/data.html:523
-msgid "Only published posts use the visibility below. Drafts, pending, private and password-protected posts are always imported as mentioned-only, so nothing unpublished becomes public."
+msgid ""
+"Only published posts use the visibility below. Drafts, pending, private and "
+"password-protected posts are always imported as mentioned-only, so nothing "
+"unpublished becomes public."
 msgstr ""
+"Solo las entradas publicadas usan la visibilidad de abajo. Las entradas en "
+"borrador, pendientes, privadas y protegidas con contraseña siempre se "
+"importan como solo para menciones, así que nada sin publicar se vuelve "
+"público."
 
 #: users/templates/users/data.html:562
 msgid "Import Twitter / X archive"
-msgstr ""
+msgstr "Importar archivo de Twitter / X"
 
 #: users/templates/users/data.html:568
-msgid "On X, go to <b>Settings</b> - <b>Your account</b> - <b>Download an archive of your data</b>. Upload the <code>.zip</code> you receive, or only the <code>data/tweets.js</code> file inside it if the archive is larger than 100 MB (photos are then not imported)."
+msgid ""
+"On X, go to <b>Settings</b> - <b>Your account</b> - <b>Download an archive "
+"of your data</b>. Upload the <code>.zip</code> you receive, or only the "
+"<code>data/tweets.js</code> file inside it if the archive is larger than 100 "
+"MB (photos are then not imported)."
 msgstr ""
+"En X, ve a <b>Configuración</b> - <b>Tu cuenta</b> - <b>Descargar un archivo "
+"con tus datos</b>. Sube el <code>.zip</code> que recibas, o solo el archivo "
+"<code>data/tweets.js</code> que hay dentro de él si el archivo es mayor que "
+"100 MB (en ese caso no se importarán las fotos)."
 
 #: users/templates/users/data.html:571
-msgid "Each tweet becomes a post with its original date, text, links and photos. Replies to your own tweets are kept as a thread. A retweet becomes a short post that links to the original tweet. Videos are skipped."
+msgid ""
+"Each tweet becomes a post with its original date, text, links and photos. "
+"Replies to your own tweets are kept as a thread. A retweet becomes a short "
+"post that links to the original tweet. Videos are skipped."
 msgstr ""
+"Cada tuit se convierte en una publicación con su fecha, texto, enlaces y "
+"fotos originales. Las respuestas a tus propios tuits se conservan como un "
+"hilo. Un retuit se convierte en una publicación breve que enlaza con el tuit "
+"original. Los vídeos se omiten."
 
 #: users/templates/users/data.html:574
-msgid "Imported posts are only visible on this site and are never sent to other servers or to followers. Tweets that were imported before are skipped, so the same archive can be uploaded again."
+msgid ""
+"Imported posts are only visible on this site and are never sent to other "
+"servers or to followers. Tweets that were imported before are skipped, so "
+"the same archive can be uploaded again."
 msgstr ""
+"Las publicaciones importadas solo son visibles en este sitio y nunca se "
+"envían a otros servidores ni a seguidores. Los tuits que se importaron "
+"anteriormente se omiten, así que se puede volver a subir el mismo archivo."
 
 #: users/templates/users/data.html:616
 msgid "Import Mastodon archive"
-msgstr ""
+msgstr "Importar archivo de Mastodon"
 
 #: users/templates/users/data.html:622
-msgid "On your Mastodon server, go to <b>Preferences</b> - <b>Import and export</b> - <b>Request your archive</b>. Upload the <code>.zip</code> you receive, or only the <code>outbox.json</code> file inside it if the archive is larger than 100 MB (photos are then not imported)."
+msgid ""
+"On your Mastodon server, go to <b>Preferences</b> - <b>Import and export</b> "
+"- <b>Request your archive</b>. Upload the <code>.zip</code> you receive, or "
+"only the <code>outbox.json</code> file inside it if the archive is larger "
+"than 100 MB (photos are then not imported)."
 msgstr ""
+"En tu servidor de Mastodon, ve a <b>Preferencias</b> - <b>Importar y "
+"exportar</b> - <b>Solicitar tu archivo</b>. Sube el <code>.zip</code> que "
+"recibas, o solo el archivo <code>outbox.json</code> que hay dentro de él si "
+"el archivo es mayor que 100 MB (en ese caso no se importarán las fotos)."
 
 #: users/templates/users/data.html:625
-msgid "Each post is imported with its original date, text, links, photos, content warning and visibility, so a followers-only post or a direct message stays that way. Replies to your own posts are kept as a thread. A boost becomes a short post that links to the original post. Videos, favourites and bookmarks are skipped."
+msgid ""
+"Each post is imported with its original date, text, links, photos, content "
+"warning and visibility, so a followers-only post or a direct message stays "
+"that way. Replies to your own posts are kept as a thread. A boost becomes a "
+"short post that links to the original post. Videos, favourites and bookmarks "
+"are skipped."
 msgstr ""
+"Cada publicación se importa con su fecha, texto, enlaces, fotos, advertencia "
+"de contenido y visibilidad originales, de modo que una publicación solo para "
+"seguidores o un mensaje directo siguen siendo así. Las respuestas a tus "
+"propias publicaciones se conservan como un hilo. Un impulso se convierte en "
+"una publicación breve que enlaza con la publicación original. Los vídeos, "
+"favoritos y marcadores se omiten."
 
 #: users/templates/users/data.html:628
-msgid "Imported posts are only visible on this site and are never sent to other servers or to followers. Posts that were imported before are skipped, so the same archive can be uploaded again."
+msgid ""
+"Imported posts are only visible on this site and are never sent to other "
+"servers or to followers. Posts that were imported before are skipped, so the "
+"same archive can be uploaded again."
 msgstr ""
+"Las publicaciones importadas solo son visibles en este sitio y nunca se "
+"envían a otros servidores ni a seguidores. Las publicaciones que se "
+"importaron anteriormente se omiten, así que se puede volver a subir el mismo "
+"archivo."
 
 #: users/templates/users/data.html:640
 msgid "View annual summary"
-msgstr ""
+msgstr "Ver resumen anual"
 
 #: users/templates/users/fetch_identity_failed.html:4
 msgid ""
@@ -9417,7 +9641,7 @@ msgstr "Buscando en el fediverso"
 #: users/templates/users/hardcover_import.html:9
 #: users/templates/users/hardcover_import.html:26
 msgid "Review Hardcover matches"
-msgstr ""
+msgstr "Revisar coincidencias de Hardcover"
 
 #: users/templates/users/hardcover_import.html:28
 #: users/templates/users/rym_import.html:28
@@ -9425,9 +9649,14 @@ msgstr ""
 #, python-format
 msgid ""
 "\n"
-"              Matched %(local)s locally, %(external)s externally, %(unmatched)s unmatched out of %(total)s rows.\n"
+"              Matched %(local)s locally, %(external)s externally, "
+"%(unmatched)s unmatched out of %(total)s rows.\n"
 "            "
 msgstr ""
+"\n"
+"              Coincidencias locales: %(local)s, externas: %(external)s, sin "
+"coincidencia: %(unmatched)s de %(total)s filas.\n"
+"            "
 
 #: users/templates/users/hardcover_import.html:34
 #: users/templates/users/rym_import.html:34
@@ -9438,7 +9667,7 @@ msgstr "Descargar CSV de coincidencias"
 #: users/templates/users/hardcover_import.html:46
 #: users/templates/users/storygraph_import.html:46
 msgid "Title / author"
-msgstr ""
+msgstr "Título / autor"
 
 #: users/templates/users/hardcover_import.html:47
 #: users/templates/users/rym_import.html:47
@@ -9450,24 +9679,27 @@ msgstr "Enlace coincidente"
 #: users/templates/users/rym_import.html:48
 #: users/templates/users/storygraph_import.html:48
 msgid "Shelf"
-msgstr ""
+msgstr "Estantería"
 
 #: users/templates/users/hardcover_import.html:61
 #: users/templates/users/rym_import.html:76
 #: users/templates/users/storygraph_import.html:76
 msgid "Confirm import"
-msgstr ""
+msgstr "Confirmar importación"
 
 #: users/templates/users/hardcover_import.html:62
 #: users/templates/users/rym_import.html:77
 #: users/templates/users/storygraph_import.html:77
 msgid "Back"
-msgstr ""
+msgstr "Atrás"
 
 #: users/templates/users/import/_base.html:30
 #: users/templates/users/steam_import.html:22
-msgid "An import is still running. Wait for it to finish before you start a new one."
+msgid ""
+"An import is still running. Wait for it to finish before you start a new one."
 msgstr ""
+"Todavía hay una importación en curso. Espera a que termine antes de iniciar "
+"una nueva."
 
 #: users/templates/users/login.html:5
 msgid "Checking your browser..."
@@ -9604,11 +9836,15 @@ msgstr "Dominio de tu instancia (sin @)"
 #: users/templates/users/migrate_in.html:9
 #: users/templates/users/migrate_in.html:19
 msgid "Migrate here"
-msgstr ""
+msgstr "Migrar aquí"
 
 #: users/templates/users/migrate_in.html:22
-msgid "To move another account to this one, first add it as an alias here, and then go to the server where it is hosted and initiate the move."
+msgid ""
+"To move another account to this one, first add it as an alias here, and then "
+"go to the server where it is hosted and initiate the move."
 msgstr ""
+"Para mover otra cuenta a esta, primero añádala como alias aquí y, después, "
+"vaya al servidor donde está alojada e inicie la migración."
 
 #: users/templates/users/migrate_in.html:27
 msgid "Account to alias"
@@ -9624,7 +9860,7 @@ msgstr "Alias actuales"
 
 #: users/templates/users/migrate_in.html:61
 msgid "No aliases configured."
-msgstr ""
+msgstr "No hay alias configurados."
 
 #: users/templates/users/migrate_in.html:67
 #: users/templates/users/migrate_out.html:67
@@ -9634,15 +9870,15 @@ msgstr "Volver a preferencias"
 #: users/templates/users/migrate_out.html:9
 #: users/templates/users/migrate_out.html:43
 msgid "Migrate out"
-msgstr ""
+msgstr "Migrar fuera"
 
 #: users/templates/users/migrate_out.html:20
 msgid "Migration in progress"
-msgstr ""
+msgstr "Migración en curso"
 
 #: users/templates/users/migrate_out.html:22
 msgid "Your account is being migrated to:"
-msgstr ""
+msgstr "Su cuenta se está migrando a:"
 
 #: users/templates/users/migrate_out.html:30
 msgid "Are you sure you want to cancel the migration?"
@@ -9650,20 +9886,30 @@ msgstr "¿Seguro que quieres cancelar la migración?"
 
 #: users/templates/users/migrate_out.html:35
 msgid "Cancel migration"
-msgstr ""
+msgstr "Cancelar migración"
 
 #: users/templates/users/migrate_out.html:46
 #, python-format
-msgid "To migrate to another account, first add <code>@%(handle)s</code> as an alias on the target server, and then type the target account below to start the migration."
+msgid ""
+"To migrate to another account, first add <code>@%(handle)s</code> as an "
+"alias on the target server, and then type the target account below to start "
+"the migration."
 msgstr ""
+"Para migrar a otra cuenta, primero añada <code>@%(handle)s</code> como alias "
+"en el servidor de destino y, después, escriba la cuenta de destino abajo "
+"para iniciar la migración."
 
 #: users/templates/users/migrate_out.html:50
-msgid "Are you sure you want to migrate your account? Your followers will be moved to the target account."
+msgid ""
+"Are you sure you want to migrate your account? Your followers will be moved "
+"to the target account."
 msgstr ""
+"¿Está seguro de que quiere migrar su cuenta? Sus seguidores se moverán a la "
+"cuenta de destino."
 
 #: users/templates/users/migrate_out.html:53
 msgid "Target account"
-msgstr ""
+msgstr "Cuenta de destino"
 
 #: users/templates/users/migrate_out.html:60
 msgid "Start migration"
@@ -9979,11 +10225,11 @@ msgstr "Exportar"
 
 #: users/templates/users/data.html:38
 msgid "Export your data"
-msgstr ""
+msgstr "Exportar tus datos"
 
 #: users/templates/users/data.html:40
 msgid "NeoDB archive"
-msgstr ""
+msgstr "Archivo de NeoDB"
 
 #: users/templates/users/relationship_list.html:20
 msgid "You may download the list here."
@@ -9992,15 +10238,15 @@ msgstr "Puedes descargar la lista aquí."
 #: users/templates/users/rym_import.html:9
 #: users/templates/users/rym_import.html:26
 msgid "Review RateYourMusic matches"
-msgstr ""
+msgstr "Revisar coincidencias de RateYourMusic"
 
 #: users/templates/users/rym_import.html:46
 msgid "Title / artist"
-msgstr ""
+msgstr "Título / artista"
 
 #: users/templates/users/steam_import.html:10
 msgid "Import from Steam"
-msgstr ""
+msgstr "Importar desde Steam"
 
 #: users/templates/users/steam_import.html:20
 msgid "Steam ID"
@@ -10008,51 +10254,51 @@ msgstr "Steam ID"
 
 #: users/templates/users/steam_import.html:28
 msgid "Your personal Steam API key"
-msgstr ""
+msgstr "Tu clave API personal de Steam"
 
 #: users/templates/users/steam_import.html:33
 msgid "Get a free key at"
-msgstr ""
+msgstr "Obtén una clave gratuita en"
 
 #: users/templates/users/steam_import.html:37
 msgid "You can revoke or regenerate the key after the import is complete."
-msgstr ""
+msgstr "Puedes revocar o regenerar la clave una vez completada la importación."
 
 #: users/templates/users/steam_import.html:42
 msgid "Import sources"
-msgstr ""
+msgstr "Fuentes de importación"
 
 #: users/templates/users/steam_import.html:45
 msgid "Steam wishlist"
-msgstr ""
+msgstr "Lista de deseos de Steam"
 
 #: users/templates/users/steam_import.html:49
 msgid "Steam Library (owned games)"
-msgstr ""
+msgstr "Biblioteca de Steam (juegos en propiedad)"
 
 #: users/templates/users/steam_import.html:54
 msgid "Include all free games"
-msgstr ""
+msgstr "Incluir todos los juegos gratuitos"
 
 #: users/templates/users/steam_import.html:58
 msgid "Include played free games"
-msgstr ""
+msgstr "Incluir juegos gratuitos jugados"
 
 #: users/templates/users/steam_import.html:62
 msgid "Include no free games"
-msgstr ""
+msgstr "No incluir juegos gratuitos"
 
 #: users/templates/users/steam_import.html:67
 msgid "Status filter"
-msgstr ""
+msgstr "Filtro de estado"
 
 #: users/templates/users/steam_import.html:68
 msgid "Import marks with these estimated status"
-msgstr ""
+msgstr "Importar los registros con estos estados estimados"
 
 #: users/templates/users/steam_import.html:74
 msgid "Launched in playing threshold"
-msgstr ""
+msgstr "Iniciado dentro del umbral de juego"
 
 #: users/templates/users/steam_import.html:76
 msgid "Playing"
@@ -10061,14 +10307,20 @@ msgstr "Jugando"
 #: users/templates/users/steam_import.html:82
 msgid "Not launched in playing threshold & play time > finished threshold"
 msgstr ""
+"No iniciado dentro del umbral de juego y tiempo de juego > umbral de "
+"finalización"
 
 #: users/templates/users/steam_import.html:84
 msgid "Played"
 msgstr "Jugado"
 
 #: users/templates/users/steam_import.html:90
-msgid "Games in wishlist; or purchased in library but never played, mark date will be set as today"
+msgid ""
+"Games in wishlist; or purchased in library but never played, mark date will "
+"be set as today"
 msgstr ""
+"Juegos en la lista de deseos; o comprados en la biblioteca pero nunca "
+"jugados, la fecha del registro se establecerá como hoy"
 
 #: users/templates/users/steam_import.html:91
 msgid "To play"
@@ -10077,6 +10329,8 @@ msgstr "Por jugar"
 #: users/templates/users/steam_import.html:97
 msgid "Not launched in playing threshold & play time < finished threshold"
 msgstr ""
+"No iniciado dentro del umbral de juego y tiempo de juego < umbral de "
+"finalización"
 
 #: users/templates/users/steam_import.html:98
 msgid "No longer playing"
@@ -10084,52 +10338,71 @@ msgstr "Ya no juego"
 
 #: users/templates/users/steam_import.html:102
 msgid "Playing threshold"
-msgstr ""
+msgstr "Umbral de juego"
 
 #: users/templates/users/steam_import.html:104
 msgid "In days, launched in recent X days to be considered playing"
-msgstr ""
+msgstr "En días, iniciado en los últimos X días para considerarse jugando"
 
 #: users/templates/users/steam_import.html:107
 msgid "Finished threshold"
-msgstr ""
+msgstr "Umbral de finalización"
 
 #: users/templates/users/steam_import.html:109
 msgid "In hours, played for more than these hours to be considered finished"
-msgstr ""
+msgstr "En horas, jugado más de estas horas para considerarse finalizado"
 
 #: users/templates/users/steam_import.html:115
 msgid "Ignored games"
-msgstr ""
+msgstr "Juegos ignorados"
 
 #: users/templates/users/steam_import.html:117
 msgid "Comma-separated Steam AppIDs"
-msgstr ""
+msgstr "AppIDs de Steam separados por comas"
 
 #: users/templates/users/steam_import.html:121
-msgid "Allow reverse override of status (e.g. playing -> want to, or played -> playing)"
+msgid ""
+"Allow reverse override of status (e.g. playing -> want to, or played -> "
+"playing)"
 msgstr ""
+"Permitir la anulación inversa del estado (p. ej., jugando -> quiero jugar, o "
+"jugado -> jugando)"
 
 #: users/templates/users/steam_import.html:139
-msgid "To import from Steam, your game details must be visible to public in Steam privacy settings."
+msgid ""
+"To import from Steam, your game details must be visible to public in Steam "
+"privacy settings."
 msgstr ""
+"Para importar desde Steam, los detalles de tus juegos deben ser visibles al "
+"público en la configuración de privacidad de Steam."
 
 #: users/templates/users/import/steam.html:13
-msgid "Games in your wishlist and library. The status of a library game is estimated from its play time."
+msgid ""
+"Games in your wishlist and library. The status of a library game is "
+"estimated from its play time."
 msgstr ""
+"Juegos en tu lista de deseos y biblioteca. El estado de un juego de la "
+"biblioteca se estima a partir de su tiempo de juego."
 
 #: users/templates/users/import/steam.html:14
-msgid "Games with a status that you do not select, and games on your ignore list."
+msgid ""
+"Games with a status that you do not select, and games on your ignore list."
 msgstr ""
+"Juegos con un estado que no seleccionas y juegos en tu lista de ignorados."
 
 #: users/templates/users/import/steam.html:15
-msgid "A mark that is already complete, or a move back to wishlist, is skipped, unless you allow reverse status changes in the settings."
+msgid ""
+"A mark that is already complete, or a move back to wishlist, is skipped, "
+"unless you allow reverse status changes in the settings."
 msgstr ""
+"Un registro que ya está completado, o un movimiento de vuelta a la lista de "
+"deseos, se omite, a menos que permitas cambios de estado inversos en la "
+"configuración."
 
 #: users/templates/users/storygraph_import.html:9
 #: users/templates/users/storygraph_import.html:26
 msgid "Review StoryGraph matches"
-msgstr ""
+msgstr "Revisar coincidencias de StoryGraph"
 
 #: users/templates/users/user_task_status.html:29
 msgid "Failed items"
@@ -10270,50 +10543,50 @@ msgstr "La cuenta no coincide."
 
 #: users/views/data.py:315 users/views/data.py:341
 msgid "Export file not available."
-msgstr ""
+msgstr "El archivo de exportación no está disponible."
 
 #: users/views/data.py:335
 msgid "Generating exports."
-msgstr ""
+msgstr "Generando exportaciones."
 
 #: users/views/data.py:353
 msgid "Export file expired. Please export again."
-msgstr ""
+msgstr "El archivo de exportación ha caducado. Vuelva a exportar."
 
 #: users/views/data.py:368 users/views/data.py:389 users/views/data.py:410
 msgid "Recent export still in progress."
-msgstr ""
+msgstr "La exportación reciente aún está en curso."
 
 #: users/views/data.py:426 users/views/data.py:444 users/views/data.py:464
 #: users/views/data.py:588 users/views/data.py:634 users/views/data.py:836
 #: users/views/data.py:1039 users/views/data.py:1226 users/views/data.py:1244
 #: users/views/data.py:1261 users/views/data.py:1278 users/views/data.py:1340
 msgid "Invalid file."
-msgstr ""
+msgstr "Archivo no válido."
 
 #: users/views/data.py:478
 msgid "Sync in progress."
-msgstr ""
+msgstr "Sincronización en curso."
 
 #: users/views/data.py:492
 msgid "Settings saved."
-msgstr ""
+msgstr "Ajustes guardados."
 
 #: users/views/data.py:547
 msgid "Account no longer linked."
-msgstr ""
+msgstr "La cuenta ya no está vinculada."
 
 #: users/views/data.py:550
 msgid "Content is no longer public."
-msgstr ""
+msgstr "El contenido ya no es público."
 
 #: users/views/data.py:578
 msgid "Retry did not complete, please try again."
-msgstr ""
+msgstr "El reintento no se completó; inténtelo de nuevo."
 
 #: users/views/data.py:652 users/views/data.py:854 users/views/data.py:1056
 msgid "Loaded from uploaded matched file."
-msgstr ""
+msgstr "Cargado desde el archivo coincidente subido."
 
 #: users/views/data.py:677 users/views/data.py:883 users/views/data.py:1084
 msgid "Cancelled."
@@ -10321,28 +10594,28 @@ msgstr "Cancelado."
 
 #: users/views/data.py:697
 msgid "No RateYourMusic import to preview."
-msgstr ""
+msgstr "No hay ninguna importación de RateYourMusic para previsualizar."
 
 #: users/views/data.py:705 users/views/data.py:815 users/views/data.py:913
 #: users/views/data.py:1018 users/views/data.py:1110 users/views/data.py:1214
 msgid "Matched file missing."
-msgstr ""
+msgstr "Falta el archivo coincidente."
 
 #: users/views/data.py:801 users/views/data.py:1004 users/views/data.py:1200
 msgid "Starting import..."
-msgstr ""
+msgstr "Iniciando importación..."
 
 #: users/views/data.py:811 users/views/data.py:1014 users/views/data.py:1210
 msgid "No matched file available."
-msgstr ""
+msgstr "No hay ningún archivo coincidente disponible."
 
 #: users/views/data.py:905
 msgid "No StoryGraph import to preview."
-msgstr ""
+msgstr "No hay ninguna importación de StoryGraph para previsualizar."
 
 #: users/views/data.py:1103
 msgid "No Hardcover import to preview."
-msgstr ""
+msgstr "No hay ninguna importación de Hardcover para previsualizar."
 
 #: users/views/data.py:1422
 msgid "Name is required."
@@ -10350,67 +10623,70 @@ msgstr "El nombre es obligatorio."
 
 #: users/views/data.py:1446
 msgid "Application access has been revoked."
-msgstr ""
+msgstr "Se ha revocado el acceso de la aplicación."
 
 #: users/views/data.py:1462
 msgid "Alias update not allowed for a moved account."
-msgstr ""
+msgstr "No se permite actualizar el alias de una cuenta migrada."
 
 #: users/views/data.py:1467
 msgid "No alias specified."
-msgstr ""
+msgstr "No se ha especificado ningún alias."
 
 #: users/views/data.py:1477 users/views/data.py:1528
 msgid "Looking up the account. Please try again in a few seconds."
-msgstr ""
+msgstr "Buscando la cuenta. Inténtelo de nuevo en unos segundos."
 
 #: users/views/data.py:1484
 #, python-brace-format
 msgid "Alias to {handle} removed."
-msgstr ""
+msgstr "Se eliminó el alias de {handle}."
 
 #: users/views/data.py:1489
 #, python-brace-format
 msgid "Alias to {handle} added."
-msgstr ""
+msgstr "Se ha añadido un alias a {handle}."
 
 #: users/views/data.py:1515
 msgid "Migration cancelled."
-msgstr ""
+msgstr "Migración cancelada."
 
 #: users/views/data.py:1520
 msgid "No target account specified."
-msgstr ""
+msgstr "No se especificó ninguna cuenta de destino."
 
 #: users/views/data.py:1533
 msgid "Cannot migrate to a local account."
-msgstr ""
+msgstr "No se puede migrar a una cuenta local."
 
 #: users/views/data.py:1544
 msgid "You must set up an alias in the target account first."
-msgstr ""
+msgstr "Primero debe configurar un alias en la cuenta de destino."
 
 #: users/views/data.py:1550
 #, python-brace-format
 msgid "Start moving to {handle}."
-msgstr ""
+msgstr "Comenzar a trasladarse a {handle}."
 
 #: users/views/data.py:1608
 msgid "No file uploaded."
-msgstr ""
+msgstr "No se ha subido ningún archivo."
 
 #: users/views/data.py:1624
 msgid "The uploaded file is not a valid CSV."
-msgstr ""
+msgstr "El archivo subido no es un CSV válido."
 
 #: users/views/data.py:1628
 msgid "No valid entries found in the CSV file."
-msgstr ""
+msgstr "No se encontraron entradas válidas en el archivo CSV."
 
 #: users/views/data.py:1638
 #, python-brace-format
-msgid "Import of {count} entries received. They will be processed in the background."
+msgid ""
+"Import of {count} entries received. They will be processed in the background."
 msgstr ""
+"Se ha recibido la importación de {count} entradas. Se procesarán en segundo "
+"plano."
 
 #: users/views/webauthn.py:113
 msgid "Passkey registration failed"
@@ -10761,6 +11037,11 @@ msgstr "Un hogar para tus palabras"
 #: journal/templates/user_article_list.html:129
 msgid "Write about a book, a film, or whatever is on your mind."
 msgstr "Escribe sobre un libro, una película o lo que tengas en mente."
+
+#: users/views/data.py:1848
+#, python-brace-format
+msgid "Too many entries, at most {count} are accepted per import."
+msgstr "Demasiadas entradas; se aceptan como máximo {count} por importación."
 
 #: journal/templates/mark.html:122
 msgid ""
@@ -13529,6 +13810,25 @@ msgstr "Publicaciones de más de 1 año"
 #: users/templates/users/_make_private_section.html:20
 msgid "All posts"
 msgstr "Todas las publicaciones"
+
+#: users/templates/users/data.html:96
+msgid "Make past posts private"
+msgstr "Hacer privadas las publicaciones antiguas"
+
+#: users/templates/users/data.html:98
+msgid ""
+"Posts are deleted from other servers and removed from the timelines of your "
+"followers; you can still see them. Marks, reviews, collections and notes "
+"become private too, unless they have a newer post. Copies posted to your "
+"linked accounts are not deleted. You cannot undo this: if you make something "
+"public again, it is published as a new post."
+msgstr ""
+"Las publicaciones se eliminan de otros servidores y se quitan de las "
+"cronologías de tus seguidores; aún puedes verlas. Los registros, reseñas, "
+"colecciones y notas también pasan a ser privados, a menos que tengan una "
+"publicación más reciente. Las copias publicadas en tus cuentas vinculadas no "
+"se eliminan. No puedes deshacer esto: si haces algo público de nuevo, se "
+"publica como una publicación nueva."
 
 #~ msgid "Journal"
 #~ msgstr "Diario"
