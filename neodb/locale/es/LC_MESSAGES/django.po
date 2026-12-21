@@ -8403,31 +8403,32 @@ msgstr "Actividades del fediverso"
 
 #: takahe/models.py:446
 msgid "Display Name"
-msgstr ""
+msgstr "Nombre para mostrar"
 
 #: takahe/models.py:448
 msgid "Bio"
-msgstr ""
+msgstr "Biografía"
 
 #: takahe/models.py:450
 msgid "Manually approve new followers"
-msgstr ""
+msgstr "Aprobar manualmente a los nuevos seguidores"
 
 #: takahe/models.py:454
 msgid "Include profile, marks and posts in discovery"
 msgstr ""
+"Incluir el perfil, los registros y las publicaciones en el descubrimiento"
 
 #: takahe/models.py:457
 msgid "Include posts in search results"
-msgstr ""
+msgstr "Incluir publicaciones en los resultados de búsqueda"
 
 #: takahe/models.py:475
 msgid "Profile picture"
-msgstr ""
+msgstr "Foto de perfil"
 
 #: takahe/models.py:482
 msgid "Header picture"
-msgstr ""
+msgstr "Imagen de cabecera"
 
 #: users/models/task.py:27
 msgid "Started"
