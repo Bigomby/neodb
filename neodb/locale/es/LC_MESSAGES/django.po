@@ -5672,8 +5672,12 @@ msgid "Present in the environment of this process but not read by NeoDB settings
 msgstr ""
 
 #: journal/forms.py:12
-msgid "Tips: use >!text!< for spoilers; some instances may not be able to show posts longer than 360 characters."
+msgid ""
+"Tips: use >!text!< for spoilers; some instances may not be able to show "
+"posts longer than 360 characters."
 msgstr ""
+"Consejos: use >!text!< para spoilers; es posible que algunas instancias no "
+"puedan mostrar publicaciones de más de 360 caracteres."
 
 #: journal/forms.py:27 journal/forms.py:29 journal/forms.py:75
 #: journal/forms.py:78 journal/forms.py:148
@@ -5694,15 +5698,16 @@ msgstr "Publicación cruzada"
 #: journal/forms.py:45 journal/forms.py:120 journal/forms.py:222
 #: journal/forms.py:284 journal/views/note.py:38
 msgid "Crosspost to your connected social networks"
-msgstr ""
+msgstr "Publicar de forma cruzada en sus redes sociales conectadas"
 
 #: journal/forms.py:50 journal/forms.py:125
 msgid "Keep leading spaces"
-msgstr ""
+msgstr "Conservar espacios iniciales"
 
 #: journal/forms.py:51 journal/forms.py:126
 msgid "When saving, replace leading spaces with full-width spaces"
 msgstr ""
+"Al guardar, reemplazar los espacios iniciales por espacios de ancho completo"
 
 #: journal/forms.py:57 journal/forms.py:132 journal/forms.py:157
 #: journal/forms.py:214 journal/forms.py:276
@@ -5721,7 +5726,7 @@ msgstr "Visibilidad"
 
 #: journal/forms.py:70
 msgid "Featured image (optional)"
-msgstr ""
+msgstr "Imagen destacada (opcional)"
 
 #: journal/forms.py:82 journal/forms.py:88 journal/forms.py:89
 msgid "Summary (optional)"
@@ -5729,19 +5734,19 @@ msgstr "Resumen (opcional)"
 
 #: journal/forms.py:105 journal/forms.py:110 journal/forms.py:111
 msgid "Tags (comma separated)"
-msgstr ""
+msgstr "Etiquetas (separadas por comas)"
 
 #: journal/forms.py:116 journal/templates/post_compose.html:86
 msgid "Mark as sensitive"
-msgstr ""
+msgstr "Marcar como sensible"
 
 #: journal/forms.py:141
 msgid "Owner only"
-msgstr ""
+msgstr "Solo el propietario"
 
 #: journal/forms.py:142
 msgid "Owner and their local mutuals"
-msgstr ""
+msgstr "El propietario y sus seguidores mutuos locales"
 
 #: journal/forms.py:164 journal/templates/collection.html:166
 #: journal/templates/collection.html:175
@@ -5750,11 +5755,11 @@ msgstr "Edición colaborativa"
 
 #: journal/forms.py:199
 msgid "Status"
-msgstr ""
+msgstr "Estado"
 
 #: journal/forms.py:204 journal/forms.py:270 journal/templates/comment.html:16
 msgid "Comment"
-msgstr ""
+msgstr "Comentario"
 
 #: journal/forms.py:210 journal/templates/_sidebar_user_mark_list.html:64
 msgid "Rating"
@@ -5770,31 +5775,40 @@ msgstr "reseña de {item_title}"
 #: journal/importers/hardcover.py:145 journal/importers/rym.py:178
 #: journal/importers/storygraph.py:133
 #, python-brace-format
-msgid "Matching: {done}/{total} — {local} local, {ext} external, {none} unmatched"
+msgid ""
+"Matching: {done}/{total} — {local} local, {ext} external, {none} unmatched"
 msgstr ""
+"Emparejamiento: {done}/{total} — {local} locales, {ext} externos, {none} sin "
+"coincidencia"
 
 #: journal/importers/hardcover.py:155 journal/importers/rym.py:188
 #: journal/importers/storygraph.py:143
 #, python-brace-format
 msgid "Importing: {imported} imported, {skipped} skipped, {failed} failed"
 msgstr ""
+"Importando: {imported} importados, {skipped} omitidos, {failed} fallidos"
 
 #: journal/importers/hardcover.py:202 journal/importers/rym.py:244
 #: journal/importers/storygraph.py:190
 #, python-brace-format
 msgid "Matching complete: {local} local, {ext} external, {none} unmatched"
 msgstr ""
+"Emparejamiento completado: {local} locales, {ext} externos, {none} sin "
+"coincidencia"
 
 #: journal/importers/hardcover.py:298 journal/importers/rym.py:359
 #: journal/importers/storygraph.py:395
 msgid "Matched file missing; cannot import."
-msgstr ""
+msgstr "Falta el archivo emparejado; no se puede importar."
 
 #: journal/importers/hardcover.py:322 journal/importers/rym.py:389
 #: journal/importers/storygraph.py:420
 #, python-brace-format
-msgid "Import complete: {imported} imported, {skipped} skipped, {failed} failed"
+msgid ""
+"Import complete: {imported} imported, {skipped} skipped, {failed} failed"
 msgstr ""
+"Importación completada: {imported} importados, {skipped} omitidos, {failed} "
+"fallidos"
 
 #: journal/importers/opml.py:49
 #, python-brace-format
@@ -5803,7 +5817,7 @@ msgstr "podcasts a los que {username} se ha suscrito"
 
 #: journal/models/article.py:269 journal/views/article.py:225
 msgid "(may contain sensitive content)"
-msgstr ""
+msgstr "(puede contener contenido sensible)"
 
 #: journal/models/collection.py:50 journal/templates/add_to_collection.html:39
 #: journal/templates/collection_edit.html:59
@@ -5815,63 +5829,63 @@ msgstr "nota"
 
 #: journal/models/collection.py:123
 msgid "search query for dynamic collection"
-msgstr ""
+msgstr "consulta de búsqueda para colección dinámica"
 
 #: journal/models/collection.py:642 journal/templatetags/collection.py:35
 #, python-format
 msgid "%(count)d book"
 msgid_plural "%(count)d books"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(count)d libro"
+msgstr[1] "%(count)d libros"
 
 #: journal/models/collection.py:647 journal/templatetags/collection.py:43
 #, python-format
 msgid "%(count)d movie"
 msgid_plural "%(count)d movies"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(count)d película"
+msgstr[1] "%(count)d películas"
 
 #: journal/models/collection.py:652 journal/templatetags/collection.py:51
 #, python-format
 msgid "%(count)d TV show"
 msgid_plural "%(count)d TV shows"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(count)d programa de TV"
+msgstr[1] "%(count)d programas de TV"
 
 #: journal/models/collection.py:657 journal/templatetags/collection.py:59
 #, python-format
 msgid "%(count)d album"
 msgid_plural "%(count)d albums"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(count)d álbum"
+msgstr[1] "%(count)d álbumes"
 
 #: journal/models/collection.py:662 journal/templatetags/collection.py:67
 #, python-format
 msgid "%(count)d game"
 msgid_plural "%(count)d games"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(count)d juego"
+msgstr[1] "%(count)d juegos"
 
 #: journal/models/collection.py:667 journal/templatetags/collection.py:75
 #, python-format
 msgid "%(count)d podcast"
 msgid_plural "%(count)d podcasts"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(count)d pódcast"
+msgstr[1] "%(count)d pódcasts"
 
 #: journal/models/collection.py:673 journal/templatetags/collection.py:83
 #, python-format
 msgid "%(count)d performance"
 msgid_plural "%(count)d performances"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(count)d actuación"
+msgstr[1] "%(count)d actuaciones"
 
 #: journal/models/collection.py:681 journal/templatetags/collection.py:91
 #, python-format
 msgid "%(count)d item"
 msgid_plural "%(count)d items"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(count)d elemento"
+msgstr[1] "%(count)d elementos"
 
 #: journal/models/common.py:58 journal/templates/action_open_post.html:15
 #: journal/templates/collection_share.html:35 journal/templates/mark.html:83
@@ -5918,8 +5932,12 @@ msgid "Mentioned Only"
 msgstr "Solo cuentas mencionadas"
 
 #: journal/models/common.py:847
-msgid "A recent post was not posted to Bluesky, please login NeoDB using ATProto again to re-authorize."
-msgstr "Una publicación reciente no se publicó en Bluesky. Por favor, vuelve a iniciar sesión en NeoDB con ATProto para renovar la autorización."
+msgid ""
+"A recent post was not posted to Bluesky, please login NeoDB using ATProto "
+"again to re-authorize."
+msgstr ""
+"Una publicación reciente no se publicó en Bluesky. Por favor, vuelve a "
+"iniciar sesión en NeoDB con ATProto para renovar la autorización."
 
 #: journal/models/common.py:1044
 msgid "A recent post was not posted to Threads."
@@ -5943,7 +5961,7 @@ msgstr "Falló la publicación en Mastodon."
 
 #: journal/models/crosspost.py:14
 msgid "Authorization expired"
-msgstr ""
+msgstr "Autorización expirada"
 
 #: journal/models/crosspost.py:17 users/models/task.py:29
 msgid "Failed"
@@ -5955,11 +5973,11 @@ msgstr "Reintentando"
 
 #: journal/models/mark.py:477
 msgid "Please mark the item before setting progress."
-msgstr ""
+msgstr "Por favor, registra el elemento antes de establecer el progreso."
 
 #: journal/models/mark.py:481
 msgid "Progress must be 500 characters or fewer."
-msgstr ""
+msgstr "El progreso debe tener 500 caracteres o menos."
 
 #: journal/models/mark.py:488
 msgid "Invalid progress type."
@@ -5967,7 +5985,7 @@ msgstr "Tipo de progreso no válido."
 
 #: journal/models/mark.py:490
 msgid "Invalid progress type for this item."
-msgstr ""
+msgstr "Tipo de progreso no válido para este elemento."
 
 #: journal/models/note.py:48
 msgid "Page"
@@ -6101,7 +6119,7 @@ msgstr "libros terminados"
 
 #: journal/models/shelf.py:69
 msgid "finish reading"
-msgstr "terminar de leer"
+msgstr "ha terminado de leer"
 
 #: journal/models/shelf.py:70
 #, python-brace-format
@@ -6150,11 +6168,11 @@ msgstr "escribió una reseña de {item}"
 
 #: journal/models/shelf.py:92
 msgid "Movies to watch"
-msgstr "filmes por ver"
+msgstr "películas por ver"
 
 #: journal/models/shelf.py:93 journal/models/shelf.py:133
 msgid "want to watch"
-msgstr "quiero ver"
+msgstr "quiere verla"
 
 #: journal/models/shelf.py:94 journal/models/shelf.py:134
 #, python-brace-format
@@ -6163,7 +6181,7 @@ msgstr "quiere ver {item}"
 
 #: journal/models/shelf.py:95 journal/models/shelf.py:135
 msgid "to watch"
-msgstr "por ver"
+msgstr "Por ver"
 
 #: journal/models/shelf.py:100
 msgid "Movies watching"
@@ -6171,7 +6189,7 @@ msgstr "viendo"
 
 #: journal/models/shelf.py:101 journal/models/shelf.py:141
 msgid "start watching"
-msgstr "comenzar a ver"
+msgstr "comenzó a verla"
 
 #: journal/models/shelf.py:102 journal/models/shelf.py:142
 #, python-brace-format
@@ -6180,7 +6198,7 @@ msgstr "comenzó a ver {item}"
 
 #: journal/models/shelf.py:103 journal/models/shelf.py:143
 msgid "watching"
-msgstr "viendo"
+msgstr "Viendo"
 
 #: journal/models/shelf.py:108
 msgid "Movies watched"
@@ -6188,7 +6206,7 @@ msgstr "películas vistas"
 
 #: journal/models/shelf.py:109 journal/models/shelf.py:149
 msgid "finish watching"
-msgstr "terminar de ver"
+msgstr "ha terminado de ver"
 
 #: journal/models/shelf.py:110 journal/models/shelf.py:150
 #, python-brace-format
@@ -6197,7 +6215,7 @@ msgstr "terminó de ver {item}"
 
 #: journal/models/shelf.py:111 journal/models/shelf.py:151
 msgid "watched"
-msgstr "visto"
+msgstr "Vista"
 
 #: journal/models/shelf.py:116
 msgid "Movies dropped"
@@ -6280,7 +6298,7 @@ msgstr "álbumes escuchados"
 
 #: journal/models/shelf.py:189 journal/models/shelf.py:269
 msgid "finish listening"
-msgstr "terminar de escuchar"
+msgstr "ha terminado de escuchar"
 
 #: journal/models/shelf.py:190 journal/models/shelf.py:270
 #, python-brace-format
@@ -6293,7 +6311,7 @@ msgstr "escuchado"
 
 #: journal/models/shelf.py:196
 msgid "Albums dropped"
-msgstr ""
+msgstr "Álbumes abandonados"
 
 #: journal/models/shelf.py:197 journal/models/shelf.py:277
 msgid "stop listening"
@@ -6352,7 +6370,7 @@ msgstr "juegos jugados"
 
 #: journal/models/shelf.py:229
 msgid "finish playing"
-msgstr "terminar de jugar"
+msgstr "ha terminado de jugar"
 
 #: journal/models/shelf.py:230
 #, python-brace-format
@@ -6386,78 +6404,78 @@ msgstr "juegos reseñados"
 
 #: journal/models/shelf.py:252
 msgid "Podcasts to listen"
-msgstr ""
+msgstr "Pódcasts por escuchar"
 
 #: journal/models/shelf.py:260
 msgid "Podcasts listening"
-msgstr ""
+msgstr "Pódcasts en curso"
 
 #: journal/models/shelf.py:268
 msgid "Podcasts listened"
-msgstr ""
+msgstr "Pódcasts escuchados"
 
 #: journal/models/shelf.py:276
 msgid "Podcasts dropped"
-msgstr ""
+msgstr "Pódcasts abandonados"
 
 #: journal/models/shelf.py:284
 msgid "Podcasts reviewed"
-msgstr ""
+msgstr "Pódcasts reseñados"
 
 #: journal/models/shelf.py:292
 msgid "Performances to see"
-msgstr ""
+msgstr "Actuaciones por ver"
 
 #: journal/models/shelf.py:293
 msgid "want to see"
-msgstr ""
+msgstr "quiero ver"
 
 #: journal/models/shelf.py:294
 #, python-brace-format
 msgid "wants to see {item}"
-msgstr ""
+msgstr "quiere ver {item}"
 
 #: journal/models/shelf.py:295
 msgid "to see"
-msgstr ""
+msgstr "por ver"
 
 #: journal/models/shelf.py:302
 msgid "Performances saw"
-msgstr ""
+msgstr "Actuaciones vistas"
 
 #: journal/models/shelf.py:303
 msgid "finish seeing"
-msgstr ""
+msgstr "terminar de ver"
 
 #: journal/models/shelf.py:304
 #, python-brace-format
 msgid "finished seeing {item}"
-msgstr ""
+msgstr "terminó de ver {item}"
 
 #: journal/models/shelf.py:305
 msgid "seen"
-msgstr ""
+msgstr "visto"
 
 #: journal/models/shelf.py:310
 msgid "Performances dropped"
-msgstr ""
+msgstr "Actuaciones abandonadas"
 
 #: journal/models/shelf.py:311
 msgid "stop seeing"
-msgstr ""
+msgstr "dejar de ver"
 
 #: journal/models/shelf.py:312
 #, python-brace-format
 msgid "stopped seeing {item}"
-msgstr ""
+msgstr "dejó de ver {item}"
 
 #: journal/models/shelf.py:313
 msgid "stopped seeing"
-msgstr ""
+msgstr "dejó de ver"
 
 #: journal/models/shelf.py:318
 msgid "Performances reviewed"
-msgstr ""
+msgstr "Actuaciones revisadas"
 
 #: journal/models/shelf.py:326
 msgid "People following"
@@ -6470,7 +6488,7 @@ msgstr "empezó a seguir a {item}"
 
 #: journal/models/shelf.py:946
 msgid "removed mark"
-msgstr ""
+msgstr "eliminó el registro"
 
 #: journal/templates/_collection_card.html:32
 #, python-format
@@ -6481,15 +6499,22 @@ msgstr[1] "%(counter)s elementos"
 
 #: journal/templates/_feature_stats.html:10
 msgid "Stop tracking"
-msgstr ""
+msgstr "Dejar de seguir"
 
 #: journal/templates/_feature_stats.html:11
 msgid "Stop tracking this target?"
-msgstr ""
+msgstr "¿Dejar de seguir este objetivo?"
 
 #: journal/templates/_feature_stats.html:15
 msgid "Set as target"
+msgstr "Establecer como objetivo"
+
+#: journal/templates/_feature_stats.html:16
+msgid ""
+"Set this collection as target? Its progress will show up in your sidebar."
 msgstr ""
+"¿Establecer esta colección como objetivo? Su progreso aparecerá en la barra "
+"lateral."
 
 #: journal/templates/_list_item.html:14
 msgid "Move to top"
@@ -6497,11 +6522,11 @@ msgstr "Mover al principio"
 
 #: journal/templates/_list_item.html:19
 msgid "Move to bottom"
-msgstr ""
+msgstr "Mover al final"
 
 #: journal/templates/_list_item.html:24
 msgid "Remove from collection"
-msgstr ""
+msgstr "Quitar de la colección"
 
 #: journal/templates/_list_item.html:46
 msgid "Show in recommendations again"
@@ -6510,18 +6535,22 @@ msgstr "Volver a mostrar en las recomendaciones"
 #: journal/templates/_list_item.html:64
 #: journal/templates/collection_update_item_note_ok.html:3
 msgid "Update note"
-msgstr ""
+msgstr "Actualizar nota"
 
 #: journal/templates/_list_item.html:89 journal/templates/article.html:116
 #: journal/templates/review_edit.html:11
 #: journal/templates/user_review_list.html:7
 msgid "Review"
-msgstr ""
+msgstr "Revisar"
 
 #: journal/templates/_list_item.html:109
 #, python-format
-msgid "%(dups)s item(s) are from the same work or have the same identifier, click here to display:"
+msgid ""
+"%(dups)s item(s) are from the same work or have the same identifier, click "
+"here to display:"
 msgstr ""
+"%(dups)s elemento(s) son de la misma obra o tienen el mismo identificador, "
+"haga clic aquí para mostrarlos:"
 
 #: journal/templates/_sidebar_collection_filter.html:19 users/models/task.py:28
 msgid "Complete"
@@ -6533,55 +6562,55 @@ msgstr "Abandonado"
 
 #: journal/templates/_sidebar_collection_filter.html:22
 msgid "Not marked yet"
-msgstr ""
+msgstr "Aún no registrado"
 
 #: journal/templates/_sidebar_search_journal.html:6
 msgid "Filter by one of these statuses"
-msgstr ""
+msgstr "Filtrar por uno de estos estados"
 
 #: journal/templates/_sidebar_search_journal.html:9
 msgid "Filter by rating range"
-msgstr ""
+msgstr "Filtrar por rango de valoración"
 
 #: journal/templates/_sidebar_search_journal.html:12
 msgid "Filter unrated"
-msgstr ""
+msgstr "Filtrar sin valoración"
 
 #: journal/templates/_sidebar_search_journal.html:15
 msgid "Filter by tag"
-msgstr ""
+msgstr "Filtrar por etiqueta"
 
 #: journal/templates/_sidebar_search_journal.html:21
 msgid "Filter by one of these types"
-msgstr ""
+msgstr "Filtrar por uno de estos tipos"
 
 #: journal/templates/_sidebar_search_journal.html:24
 msgid "Filter by date"
-msgstr ""
+msgstr "Filtrar por fecha"
 
 #: journal/templates/_sidebar_search_journal.html:27
 msgid "Filter by month"
-msgstr ""
+msgstr "Filtrar por mes"
 
 #: journal/templates/_sidebar_search_journal.html:30
 msgid "Filter by date range"
-msgstr ""
+msgstr "Filtrar por rango de fechas"
 
 #: journal/templates/_sidebar_search_journal.html:33
 msgid "Sort by one of these fields"
-msgstr ""
+msgstr "Ordenar por uno de estos campos"
 
 #: journal/templates/_sidebar_search_journal.html:33
 msgid "from new to old"
-msgstr ""
+msgstr "de más reciente a más antiguo"
 
 #: journal/templates/_sidebar_search_journal.html:33
 msgid "from high to low"
-msgstr ""
+msgstr "de mayor a menor"
 
 #: journal/templates/_sidebar_user_mark_list.html:62
 msgid "Sorting"
-msgstr ""
+msgstr "Ordenación"
 
 #: journal/templates/_sidebar_user_mark_list.html:63
 #: users/templates/users/hardcover_import.html:49
@@ -6596,7 +6625,7 @@ msgstr "Todas las categorías"
 
 #: journal/templates/action_boost_post.html:9
 msgid "Boost this post?"
-msgstr ""
+msgstr "¿Impulsar esta publicación?"
 
 #: journal/templates/action_boost_post.html:10 mastodon/models/mastodon.py:724
 msgid "Boost"
@@ -6605,39 +6634,41 @@ msgstr ""
 #: journal/templates/action_delete_post.html:7
 msgid "Are you sure to delete this post and the mark or note related with it?"
 msgstr ""
+"¿Seguro que quieres eliminar esta publicación y el registro o nota "
+"relacionado con ella?"
 
 #: journal/templates/action_delete_post.html:7
 msgid "Are you sure to delete this reply?"
-msgstr ""
+msgstr "¿Seguro que quieres eliminar esta respuesta?"
 
 #: journal/templates/action_delete_post.html:7
 msgid "Are you sure to delete this post?"
-msgstr ""
+msgstr "¿Seguro que quieres eliminar esta publicación?"
 
 #: journal/templates/action_flag_post.html:3
 #: journal/templates/action_flag_post.html:10
 msgid "Flag"
-msgstr ""
+msgstr "Denunciar"
 
 #: journal/templates/action_flag_post.html:6
 msgid "Reason to flag this post."
-msgstr ""
+msgstr "Motivo para denunciar esta publicación."
 
 #: journal/templates/action_like_post.html:10
 msgid "Liked"
-msgstr ""
+msgstr "Te gusta"
 
 #: journal/templates/action_like_post.html:16
 msgid "Like"
-msgstr ""
+msgstr "Me gusta"
 
 #: journal/templates/action_mark_item.html:9
 msgid "Add mark"
-msgstr ""
+msgstr "Añadir registro"
 
 #: journal/templates/action_mark_item.html:17
 msgid "Update mark"
-msgstr ""
+msgstr "Actualizar registro"
 
 #: journal/templates/action_open_post.html:7
 msgid "Quiet Public"
@@ -6653,36 +6684,36 @@ msgstr "Público local"
 
 #: journal/templates/action_pin_post.html:8
 msgid "Would you like to pin this to your profile?"
-msgstr ""
+msgstr "¿Quieres fijar esto en tu perfil?"
 
 #: journal/templates/action_pin_post.html:9
 #: journal/templates/action_pin_post.html:11 journal/templates/tag_edit.html:32
 msgid "Pin"
-msgstr ""
+msgstr "Fijar"
 
 #: journal/templates/action_post_timestamp.html:4
 msgid "View post"
-msgstr ""
+msgstr "Ver publicación"
 
 #: journal/templates/action_quote_post.html:3
 #: journal/templates/article.html:181 journal/templates/collection.html:147
 msgid "Quote"
-msgstr ""
+msgstr "Citar"
 
 #: journal/templates/action_reply_piece.html:3
 #: journal/templates/action_reply_post.html:3
 #: journal/templates/article.html:172 journal/templates/collection.html:138
 msgid "Reply"
-msgstr ""
+msgstr "Responder"
 
 #: journal/templates/add_to_collection.html:16
 msgid "Add to collection"
-msgstr ""
+msgstr "Añadir a la colección"
 
 #: journal/templates/add_to_collection.html:35
 #: journal/templates/collection_edit.html:22
 msgid "Create a new collection"
-msgstr ""
+msgstr "Crear una nueva colección"
 
 #: journal/templates/article.html:97 social/templates/_event_post.html:79
 msgid "wrote a review"
@@ -6695,10 +6726,13 @@ msgstr ""
 #: journal/templates/article.html:128
 msgid "This article may contain sensitive content. Click to reveal."
 msgstr ""
+"Este artículo puede contener contenido sensible. Haga clic para revelarlo."
 
 #: journal/templates/article.html:144
 msgid "The author has set it to be viewable only by logged-in users."
 msgstr ""
+"El autor ha configurado que solo los usuarios que hayan iniciado sesión "
+"puedan verlo."
 
 #: journal/templates/article_edit.html:13
 msgid "Edit article"
@@ -6711,51 +6745,51 @@ msgstr "Redactar artículo"
 
 #: journal/templates/calendar_data.html:8
 msgid "JAN"
-msgstr ""
+msgstr "ENE"
 
 #: journal/templates/calendar_data.html:8
 msgid "FEB"
-msgstr ""
+msgstr "FEB"
 
 #: journal/templates/calendar_data.html:8
 msgid "MAR"
-msgstr ""
+msgstr "MAR"
 
 #: journal/templates/calendar_data.html:8
 msgid "APR"
-msgstr ""
+msgstr "ABR"
 
 #: journal/templates/calendar_data.html:8
 msgid "MAY"
-msgstr ""
+msgstr "MAY"
 
 #: journal/templates/calendar_data.html:8
 msgid "JUN"
-msgstr ""
+msgstr "JUN"
 
 #: journal/templates/calendar_data.html:8
 msgid "JUL"
-msgstr ""
+msgstr "JUL"
 
 #: journal/templates/calendar_data.html:8
 msgid "AUG"
-msgstr ""
+msgstr "AGO"
 
 #: journal/templates/calendar_data.html:8
 msgid "SEP"
-msgstr ""
+msgstr "SEP"
 
 #: journal/templates/calendar_data.html:8
 msgid "OCT"
-msgstr ""
+msgstr "OCT"
 
 #: journal/templates/calendar_data.html:8
 msgid "NOV"
-msgstr ""
+msgstr "NOV"
 
 #: journal/templates/calendar_data.html:8
 msgid "DEC"
-msgstr ""
+msgstr "DIC"
 
 #: journal/templates/collection.html:72
 #: journal/templates/collection_share.html:12
@@ -6770,59 +6804,58 @@ msgstr "creó una colección"
 
 #: journal/templates/collection.html:154
 msgid "Query"
-msgstr ""
+msgstr "Consulta"
 
 #: journal/templates/collection_edit.html:27
 msgid "Title and description"
-msgstr ""
+msgstr "Título y descripción"
 
 #: journal/templates/collection_edit.html:40
 msgid "Items"
-msgstr ""
+msgstr "Elementos"
 
 #: journal/templates/collection_edit.html:63
 msgid "Add an item to this collection"
-msgstr ""
+msgstr "Añadir un elemento a esta colección"
 
 #: journal/templates/collection_edit.html:85
 msgid "Drag and drop to change the order order and click here to save"
-msgstr ""
+msgstr "Arrastra y suelta para cambiar el orden y haz clic aquí para guardar"
 
 #: journal/templates/collection_share.html:24
 msgid "for the sharing post only, not visibility of the collection"
 msgstr ""
+"solo para la publicación compartida, no para la visibilidad de la colección"
 
 #: journal/templates/comment.html:47
 msgid "Share with playback position"
-msgstr ""
+msgstr "Compartir con la posición de reproducción"
 
 #: journal/templates/mark.html:17
 msgid "Mark"
-msgstr ""
+msgstr "Registro"
 
 #: journal/templates/mark.html:49
 msgid "Not rated"
-msgstr ""
+msgstr "Sin calificar"
 
 #: journal/templates/mark.html:69
 msgid "Add a tag and press Enter"
-msgstr ""
-
-#: journal/templates/mark.html:121
-msgid "Change mark date"
-msgstr ""
+msgstr "Añade una etiqueta y pulsa Enter"
 
 #: journal/templates/mark.html:101
 msgid "Mark date"
-msgstr ""
+msgstr "Fecha del registro"
 
 #: journal/templates/mark.html:152
 msgid "Sure to delete mark, comment and tags for this item?"
 msgstr ""
+"¿Seguro que quieres eliminar el registro, el comentario y las etiquetas de "
+"este elemento?"
 
 #: journal/templates/markdown_editor.html:9
 msgid "Markdown format references"
-msgstr ""
+msgstr "Referencias de formato Markdown"
 
 #: journal/templates/markdown_editor.html:12
 msgid ""
@@ -6859,25 +6892,63 @@ msgid ""
 "Content Cell  | Content Cell\n"
 "Content Cell  | Content Cell\n"
 "\n"
-"Paste or upload an image ![](https://upload.wikimedia.org/wikipedia/en/8/80/Wikipedia-logo-v2.svg)\n"
+"Paste or upload an image ![](https://upload.wikimedia.org/wikipedia/en/8/80/"
+"Wikipedia-logo-v2.svg)\n"
 "\n"
 msgstr ""
+"\n"
+"## Subtítulo\n"
+"\n"
+"  Los párrafos deben estar separados por una línea en blanco\n"
+"\n"
+"[Enlace](https://zh.wikipedia.org/wiki/Markdown)\n"
+"\n"
+"**Negrita**  *Cursiva* ~~Tachado~~\n"
+"\n"
+"==Resaltado==  ^Super^índice ~Sub~índice\n"
+"\n"
+"> Cita\n"
+">> Cita multinivel\n"
+"\n"
+"En línea >! advertencia de spoiler !<\n"
+"\n"
+">! Varias líneas\n"
+">! Spoiler\n"
+"\n"
+"---\n"
+"\n"
+"- Viñeta\n"
+"- Puntos\n"
+"\n"
+"```\n"
+"código\n"
+"```\n"
+"\n"
+"Encabezado de tabla  | Segundo encabezado\n"
+"------------- | -------------\n"
+"Celda de contenido  | Celda de contenido\n"
+"Celda de contenido  | Celda de contenido\n"
+"\n"
+"Pega o sube una imagen ![](https://upload.wikimedia.org/wikipedia/en/8/80/"
+"Wikipedia-logo-v2.svg)\n"
+"\n"
 
 #: journal/templates/note.html:19 journal/views/note.py:22
 msgid "Note"
-msgstr ""
+msgstr "Nota"
 
 #: journal/templates/note.html:21
 msgid "Note and progress"
-msgstr ""
+msgstr "Nota y progreso"
 
 #: journal/templates/note.html:29
 msgid "Note with empty content will be deleted, sure to continue?"
 msgstr ""
+"La nota con contenido vacío se eliminará, ¿seguro que quieres continuar?"
 
 #: journal/templates/note.html:72 journal/templates/note.html:73
 msgid "Clear progress"
-msgstr ""
+msgstr "Borrar progreso"
 
 #: journal/templates/note.html:79
 msgid "Are you sure to delete this note?"
@@ -6885,21 +6956,26 @@ msgstr "¿Seguro que quieres eliminar esta nota?"
 
 #: journal/templates/piece_delete.html:20
 msgid "Are you sure to delete this entire content?"
-msgstr ""
+msgstr "¿Seguro que quieres eliminar todo este contenido?"
 
 #: journal/templates/piece_delete.html:21
-msgid "By deleting it, you will also lose track of others' comments and feedbacks to your content."
+msgid ""
+"By deleting it, you will also lose track of others' comments and feedbacks "
+"to your content."
 msgstr ""
+"Al eliminarlo, también perderás el rastro de los comentarios y la "
+"retroalimentación de otros sobre tu contenido."
 
 #: journal/templates/piece_delete.html:22
 #: journal/templates/piece_delete.html:29
 msgid "Deletion cannot be undone, are you sure to continue?"
 msgstr ""
+"La eliminación no se puede deshacer, ¿está seguro de que desea continuar?"
 
 #: journal/templates/post_compose.html:18
 #, python-format
 msgid " Note to %(reply_to_name)s "
-msgstr ""
+msgstr " Nota para %(reply_to_name)s "
 
 #: journal/templates/post_compose.html:20 journal/templates/profile.html:43
 #: social/templates/_compose_menu.html:5
@@ -6924,32 +7000,32 @@ msgstr "Añadir imagen"
 
 #: journal/templates/post_compose.html:149
 msgid "Select image"
-msgstr ""
+msgstr "Seleccionar imagen"
 
 #: journal/templates/post_compose.html:160
 #: journal/templates/post_compose.html:170
 msgid "No file selected"
-msgstr ""
+msgstr "Ningún archivo seleccionado"
 
 #: journal/templates/post_compose.html:178
 msgid "Alt text"
-msgstr ""
+msgstr "Texto alternativo"
 
 #: journal/templates/post_quotes.html:5
 msgid "Quoted."
-msgstr ""
+msgstr "Citado."
 
 #: journal/templates/post_quotes.html:12
 msgid "Add a quote"
-msgstr ""
+msgstr "Añadir una cita"
 
 #: journal/templates/post_quotes.html:60
 msgid "Quotes"
-msgstr ""
+msgstr "Citas"
 
 #: journal/templates/profile.html:65 journal/templates/profile.html:67
 msgid "Calendar"
-msgstr ""
+msgstr "Calendario"
 
 #: journal/templates/profile.html:71 journal/templates/wrapped.html:15
 #: journal/templates/wrapped.html:43
@@ -6960,17 +7036,17 @@ msgstr "resumen anual"
 #: journal/templates/user_article_list.html:14
 #: journal/templates/user_article_list.html:23 journal/views/profile.py:515
 msgid "Articles"
-msgstr ""
+msgstr "Artículos"
 
 #: journal/templates/profile.html:178 journal/templates/profile.html:183
 #: journal/views/profile.py:477
 msgid "Liked collection"
-msgstr ""
+msgstr "Colección de favoritos"
 
 #: journal/templates/profile.html:214 journal/templates/profile.html:219
 #: journal/views/profile.py:652
 msgid "Organizations"
-msgstr ""
+msgstr "Organizaciones"
 
 #: journal/templates/profile_items.html:10
 msgid "Create collection"
@@ -6978,62 +7054,47 @@ msgstr "Crear colección"
 
 #: journal/templates/replies.html:8
 msgid "Replies"
-msgstr ""
+msgstr "Respuestas"
 
 #: journal/templates/replies.html:69
 msgid "No replies so far."
-msgstr ""
+msgstr "Aún no hay respuestas."
 
 #: journal/templates/replies.html:78
 msgid "Add a reply"
-msgstr ""
+msgstr "Añadir una respuesta"
 
 #: journal/templates/review_edit.html:41
 msgid "Change review date"
-msgstr ""
+msgstr "Cambiar fecha de revisión"
 
 #: journal/templates/tag_edit.html:49
 msgid "Personal"
-msgstr ""
+msgstr "Personal"
 
 #: journal/templates/tag_edit.html:52
-msgid "Personal tags are not included in public index. However, if you use this tag when marking an item publicly, it might still be visible to others."
+msgid ""
+"Personal tags are not included in public index. However, if you use this tag "
+"when marking an item publicly, it might still be visible to others."
 msgstr ""
+"Las etiquetas personales no se incluyen en el índice público. Sin embargo, "
+"si utilizas esta etiqueta al registrar un elemento como público, es posible "
+"que siga siendo visible para otros."
 
 #: journal/templates/tag_edit.html:55
 msgid "Delete this tag"
-msgstr ""
-
-#: journal/templates/user_article_list.html:26
-#, python-format
-msgid "%(counter)s article"
-msgid_plural "%(counter)s articles"
-msgstr[0] "%(counter)s artículo"
-msgstr[1] "%(counter)s artículos"
-
-#: journal/templates/user_article_list.html:31
-#, python-format
-msgid "by %(name)s"
-msgstr ""
+msgstr "Eliminar esta etiqueta"
 
 #: journal/templates/user_article_list.html:39
 msgid "RSS feed"
 msgstr "Feed RSS"
 
-#: journal/templates/user_article_list.html:46
-msgid "Compose new article"
-msgstr ""
-
 #: journal/templates/user_article_list.html:74
 #, python-format
 msgid "%(counter)s min read"
 msgid_plural "%(counter)s min read"
-msgstr[0] "%(counter)s min de lectura"
-msgstr[1] "%(counter)s min de lectura"
-
-#: journal/templates/user_article_list.html:114
-msgid "You have no articles yet. An article is a long text that you write here and send to the Fediverse."
-msgstr ""
+msgstr[0] "%(counter)s minuto de lectura"
+msgstr[1] "%(counter)s minutos de lectura"
 
 #: journal/templates/user_article_list.html:120
 msgid "Write an article"
@@ -7042,12 +7103,12 @@ msgstr "Escribir un artículo"
 #: journal/templates/user_article_list.html:125
 #, python-format
 msgid "%(name)s has no articles yet."
-msgstr ""
+msgstr "%(name)s aún no tiene artículos."
 
 #: journal/templates/user_collection_list.html:16
 #: journal/templates/user_collection_list.html:30
 msgid "Liked collections"
-msgstr ""
+msgstr "Colecciones que te gustan"
 
 #: journal/templates/user_follow_list.html:23 journal/views/profile.py:543
 #: social/templates/feed.html:38 social/templates/feed.html:40
@@ -7062,11 +7123,11 @@ msgstr "Seguidores"
 
 #: journal/templates/user_follow_list.html:32 journal/views/profile.py:551
 msgid "Mutuals"
-msgstr ""
+msgstr "Seguidos mutuos"
 
 #: journal/templates/user_tag_list.html:21
 msgid "Tag list"
-msgstr ""
+msgstr "Lista de etiquetas"
 
 #: journal/templates/wrapped.html:40
 msgid "Download"
@@ -7079,74 +7140,78 @@ msgstr "El usuario no es local"
 #: journal/views/article.py:199 journal/views/article.py:213
 #, python-brace-format
 msgid "Articles by {0}"
-msgstr ""
+msgstr "Artículos de {0}"
 
 #: journal/views/article.py:201 journal/views/article.py:209
 #: journal/views/review.py:190 journal/views/review.py:198
 msgid "Link invalid"
-msgstr ""
+msgstr "Enlace no válido"
 
 #: journal/views/collection.py:66 journal/views/collection.py:98
 #, python-brace-format
 msgid "Collection by {0}"
-msgstr ""
+msgstr "Colección de {0}"
 
 #: journal/views/collection.py:400
 msgid "Unable to crosspost to Fediverse instance."
-msgstr ""
+msgstr "No se puede publicar de forma cruzada en la instancia de Fediverse."
 
 #: journal/views/collection.py:411
 msgid "Unable to share to Bluesky."
-msgstr ""
+msgstr "No se puede compartir en Bluesky."
 
 #: journal/views/collection.py:423
 msgid "shared my collection"
-msgstr ""
+msgstr "compartió mi colección"
 
 #: journal/views/collection.py:431
 #, python-brace-format
 msgid "shared {username}'s collection"
-msgstr ""
+msgstr "compartió la colección de {username}"
 
 #: journal/views/collection.py:556 journal/views/collection.py:595
 #: journal/views/collection.py:607 journal/views/collection.py:633
 msgid "Dynamic collection is not editable"
-msgstr ""
+msgstr "La colección dinámica no se puede editar"
 
 #: journal/views/collection.py:572
 msgid "The item is already in the collection."
-msgstr ""
+msgstr "El elemento ya está en la colección."
 
 #: journal/views/collection.py:574
 msgid "Unable to find the item, please use item url from this site."
 msgstr ""
+"No se pudo encontrar el elemento; utiliza la URL del elemento de este sitio."
 
 #: journal/views/collection.py:620
 msgid "Saved."
-msgstr ""
+msgstr "Guardado."
 
 #: journal/views/common.py:135 journal/views/mark.py:273
 #: journal/views/mark.py:315 journal/views/note.py:167
 #: journal/views/profile.py:42 journal/views/review.py:59
 #: journal/views/review.py:79
 msgid "Content not found"
-msgstr ""
+msgstr "Contenido no encontrado"
 
 #: journal/views/common.py:183 journal/views/mark.py:210
 msgid "Data saved but unable to crosspost to Fediverse instance."
 msgstr ""
+"Los datos se guardaron, pero no se pudo publicar de forma cruzada en la "
+"instancia de Fediverse."
 
 #: journal/views/common.py:199
 msgid "Redirecting to your Fediverse instance now to re-authenticate."
 msgstr ""
+"Redirigiendo ahora a tu instancia de Fediverse para volver a autenticarte."
 
 #: journal/views/common.py:206
 msgid "List not found."
-msgstr ""
+msgstr "Lista no encontrada."
 
 #: journal/views/mark.py:206
 msgid "Content too long for your Fediverse instance."
-msgstr ""
+msgstr "El contenido es demasiado largo para su instancia de Fediverso."
 
 #: journal/views/mark.py:224 journal/views/mark.py:226
 #: journal/views/mark.py:280
@@ -7155,7 +7220,7 @@ msgstr "Entrada no válida"
 
 #: journal/views/note.py:22
 msgid "Progress"
-msgstr ""
+msgstr "Progreso"
 
 #: journal/views/note.py:27
 msgid "Update progress"
@@ -7163,31 +7228,31 @@ msgstr "Actualizar progreso"
 
 #: journal/views/note.py:58
 msgid "Progress (optional)"
-msgstr ""
+msgstr "Progreso (opcional)"
 
 #: journal/views/note.py:60
 msgid "Note content"
-msgstr ""
+msgstr "Contenido de la nota"
 
 #: journal/views/note.py:62
 msgid "Content warning (optional)"
-msgstr ""
+msgstr "Advertencia de contenido (opcional)"
 
 #: journal/views/note.py:84
 msgid "Progress type (optional)"
-msgstr ""
+msgstr "Tipo de progreso (opcional)"
 
 #: journal/views/note.py:115 journal/views/note.py:175
 msgid "Only in-progress items can have progress."
-msgstr ""
+msgstr "Solo los elementos en curso pueden tener progreso."
 
 #: journal/views/post.py:100 journal/views/post.py:388
 msgid "Post not found"
-msgstr ""
+msgstr "Publicación no encontrada"
 
 #: journal/views/post.py:191
 msgid "Visibility too high for quoting this post"
-msgstr ""
+msgstr "La visibilidad es demasiado alta para citar esta publicación"
 
 #: journal/views/post.py:339 journal/views/post.py:414
 msgid "Content cannot be empty."
@@ -7208,12 +7273,12 @@ msgstr "Publicación no válida"
 #: journal/views/review.py:188 journal/views/review.py:202
 #, python-brace-format
 msgid "Reviews by {0}"
-msgstr ""
+msgstr "Reseñas de {0}"
 
 #: journal/views/review.py:211
 #, python-brace-format
 msgid "{review_title} - a review of {item_title}"
-msgstr ""
+msgstr "{review_title} - una reseña de {item_title}"
 
 #: journal/views/review.py:215
 msgid "May contain spoiler or triggering content"
@@ -7221,23 +7286,23 @@ msgstr "Puede contener spoilers o contenido sensible"
 
 #: journal/views/tag.py:46 journal/views/tag.py:60
 msgid "Invalid tag"
-msgstr ""
+msgstr "Etiqueta no válida"
 
 #: journal/views/tag.py:49
 msgid "Tag not found"
-msgstr ""
+msgstr "Etiqueta no encontrada"
 
 #: journal/views/tag.py:65
 msgid "Tag deleted."
-msgstr ""
+msgstr "Etiqueta eliminada."
 
 #: journal/views/tag.py:75
 msgid "Duplicated tag."
-msgstr ""
+msgstr "Etiqueta duplicada."
 
 #: journal/views/tag.py:83
 msgid "Tag updated."
-msgstr ""
+msgstr "Etiqueta actualizada."
 
 #: mastodon/models/common.py:31
 msgid "Mastodon"
@@ -10199,6 +10264,219 @@ msgid_plural "%(counter)s followers"
 msgstr[0] "%(counter)s seguidor"
 msgstr[1] "%(counter)s seguidores"
 
+#: journal/forms.py:117
+msgid "Review date"
+msgstr "Fecha de la reseña"
+
+#: journal/forms.py:152
+msgid "Please choose a review date."
+msgstr "Por favor, elige una fecha de revisión."
+
+#: journal/forms.py:154
+msgid "Choose a date between 1900 and today."
+msgstr "Elige una fecha entre 1900 y hoy."
+
+#: journal/templates/_article_reading.html:8
+#: journal/templates/user_article_list.html:24
+#, python-format
+msgid "Articles by %(name)s"
+msgstr "Artículos de %(name)s"
+
+#: journal/templates/_article_reading.html:52
+msgid "Contents"
+msgstr "Contenidos"
+
+#: journal/templates/_article_reading.html:79
+msgid "Link copied"
+msgstr "Enlace copiado"
+
+#: journal/templates/_article_reading.html:79
+msgid "Copy link"
+msgstr "Copiar enlace"
+
+#: journal/templates/_article_reading.html:83
+msgid "More reviews"
+msgstr "Más reseñas"
+
+#: journal/templates/_article_reading.html:85
+msgid "More articles"
+msgstr "Más artículos"
+
+#: journal/templates/_article_tag_picker.html:4
+msgid "Remove tag"
+msgstr "Quitar etiqueta"
+
+#: journal/templates/_article_tag_picker.html:5
+msgid "Too many tags or too much text. Remove a tag to continue."
+msgstr ""
+"Demasiadas etiquetas o demasiado texto. Elimina una etiqueta para continuar."
+
+#: journal/templates/_article_tag_picker.html:13
+msgid "Find or add a tag"
+msgstr "Busca o añade una etiqueta"
+
+#: journal/templates/_article_tag_picker.html:18
+msgid "Choose a tag below, or type a new one and press Enter."
+msgstr "Elige una etiqueta de abajo o escribe una nueva y pulsa Intro."
+
+#: journal/templates/article_edit.html:20
+msgid "My articles"
+msgstr "Mis artículos"
+
+#: journal/templates/article_edit.html:25 journal/templates/review_edit.html:24
+msgid "Not published"
+msgstr "No publicado"
+
+#: journal/templates/article_edit.html:32 journal/templates/review_edit.html:31
+msgid "Write"
+msgstr "Escribir"
+
+#: journal/templates/article_edit.html:33
+#: journal/templates/article_edit.html:35 journal/templates/review_edit.html:32
+#: journal/templates/review_edit.html:34
+msgid "Preview"
+msgstr "Previsualizar"
+
+#: journal/templates/article_edit.html:39
+#: journal/templates/article_edit.html:82 journal/templates/review_edit.html:38
+#: journal/templates/review_edit.html:74
+msgid "Save changes"
+msgstr "Guardar cambios"
+
+#: journal/templates/article_edit.html:39 journal/templates/review_edit.html:38
+msgid "Continue to publish"
+msgstr "Continuar para publicar"
+
+#: journal/templates/article_edit.html:49
+msgid "Featured image"
+msgstr "Imagen destacada"
+
+#: journal/templates/article_edit.html:51
+msgid "Add a cover image"
+msgstr "Añadir una imagen de portada"
+
+#: journal/templates/article_edit.html:63
+msgid ""
+"Markdown supported. Add images using the toolbar or paste them into your "
+"article."
+msgstr ""
+"Se admite Markdown. Añade imágenes con la barra de herramientas o pégalas en "
+"tu artículo."
+
+#: journal/templates/article_edit.html:68 journal/templates/review_edit.html:54
+msgid "Publishing settings"
+msgstr "Configuración de publicación"
+
+#: journal/templates/article_edit.html:78 journal/templates/review_edit.html:63
+msgid "More options"
+msgstr "Más opciones"
+
+#: journal/templates/article_edit.html:84
+msgid "Publish article"
+msgstr "Publicar artículo"
+
+#: journal/templates/profile_articles.html:9
+msgid "View all"
+msgstr "Ver todo"
+
+#: journal/templates/review_edit.html:22
+msgid "Edit review"
+msgstr "Editar reseña"
+
+#: journal/templates/review_edit.html:49
+msgid ""
+"Markdown supported. Add images using the toolbar or paste them into your "
+"review."
+msgstr ""
+"Se admite Markdown. Añade imágenes con la barra de herramientas o pégalas en "
+"tu revisión."
+
+#: journal/templates/review_edit.html:76
+msgid "Publish review"
+msgstr "Publicar reseña"
+
+#: journal/templates/user_article_list.html:43
+msgid "Browse by tag"
+msgstr "Explorar por etiqueta"
+
+#: journal/templates/user_article_list.html:45
+msgid "All tags"
+msgstr "Todas las etiquetas"
+
+#: journal/templates/user_article_list.html:56
+msgid "All articles"
+msgstr "Todos los artículos"
+
+#: journal/templates/user_article_list.html:59
+msgid "Clear filters"
+msgstr "Limpiar filtros"
+
+#: journal/templates/user_article_list.html:63
+#: journal/templates/user_article_list.html:66
+msgid "All dates"
+msgstr "Todas las fechas"
+
+#: journal/templates/user_article_list.html:64
+msgid "Browse by date"
+msgstr "Explorar por fecha"
+
+#: journal/templates/user_article_list.html:72
+#, python-format
+msgid "Months in %(year)s"
+msgstr "Meses de %(year)s"
+
+#: journal/templates/user_article_list.html:72
+msgid "Months"
+msgstr "Meses"
+
+#: journal/templates/user_article_list.html:95
+msgid "Latest article"
+msgstr "Último artículo"
+
+#: journal/templates/user_article_list.html:125
+msgid "No articles match these filters."
+msgstr "Ningún artículo coincide con estos filtros."
+
+#: journal/templates/user_article_list.html:126
+msgid "View all articles"
+msgstr "Ver todos los artículos"
+
+#: journal/templates/user_article_list.html:128
+msgid "A home for your words"
+msgstr "Un hogar para tus palabras"
+
+#: journal/templates/user_article_list.html:129
+msgid "Write about a book, a film, or whatever is on your mind."
+msgstr "Escribe sobre un libro, una película o lo que tengas en mente."
+
+#: journal/templates/mark.html:122
+msgid ""
+"Mastodon can only boost public posts. Make this mark public, or post a copy "
+"to Mastodon with the same visibility."
+msgstr ""
+"Mastodon solo puede impulsar publicaciones públicas. Haz público este "
+"registro o publica una copia en Mastodon con la misma visibilidad."
+
+#: journal/templates/mark.html:126
+msgid "Make public"
+msgstr "Hacer pública"
+
+#: journal/templates/mark.html:131
+msgid "Post a copy"
+msgstr "Publicar una copia"
+
+#: journal/templates/action_delete_post.html:7
+msgid "Are you sure to delete this note and its post?"
+msgstr "¿Seguro que quieres eliminar esta nota y su publicación?"
+
+#: journal/templates/user_follow_list.html:35 journal/views/profile.py:560
+msgid "Groups"
+msgstr "Grupos"
+
+#: journal/templates/user_follow_list_items.html:22
+msgid "Group"
+msgstr "Grupo"
+
 #: journal/templates/wrapped.html:9 journal/templates/wrapped.html:18
 #, python-format
 msgid "%(year)s annual summary"
@@ -12340,6 +12618,76 @@ msgstr "No se pudieron crear tus tarjetas. Inténtalo de nuevo."
 msgid "Refreshing the card data"
 msgstr "Actualizando los datos de las tarjetas"
 
+#: journal/templates/mark.html:67
+#, python-format
+msgid "Time zone: %(time_zone)s"
+msgstr "Zona horaria: %(time_zone)s"
+
+#: journal/templates/mark.html:76
+#, python-format
+msgid "%(n)s time"
+msgid_plural "%(n)s times"
+msgstr[0] "%(n)s vez"
+msgstr[1] "%(n)s veces"
+
+#: journal/templates/mark.html:82 journal/templates/mark.html:108
+msgid "Again"
+msgstr "De nuevo"
+
+#: journal/templates/mark.html:87
+msgid "Just now"
+msgstr "Ahora mismo"
+
+#: journal/templates/mark.html:91
+msgid "Yesterday"
+msgstr "Ayer"
+
+#: journal/templates/mark.html:94
+msgid "Earlier"
+msgstr "Antes"
+
+#: journal/templates/mark.html:104
+msgid "Change date"
+msgstr "Cambiar fecha"
+
+#: journal/templates/mark.html:116
+msgid "Moves this entry to the new date."
+msgstr "Mueve esta entrada a la nueva fecha."
+
+#: journal/templates/mark.html:117
+msgid "Adds a new entry. The current one stays in your mark history."
+msgstr ""
+"Añade una nueva entrada. La actual permanece en tu historial de registros."
+
+#: journal/templates/mark.html:118
+msgid ""
+"Adds a new entry. A date before the current one goes to your mark history "
+"only."
+msgstr ""
+"Añade una nueva entrada. Una fecha anterior a la actual solo va a tu "
+"historial de registros."
+
+#: journal/templates/mark.html:119
+msgid "Starts a new entry. The current one stays in your mark history."
+msgstr ""
+"Inicia una nueva entrada. La actual permanece en tu historial de registros."
+
+#: journal/views/mark.py:289
+msgid "This date is already in your mark history."
+msgstr "Esta fecha ya está en tu historial de registros."
+
+#: journal/templates/user_post_list.html:29 journal/views/profile.py:319
+msgid "Boosts"
+msgstr "Impulsos"
+
+#: journal/templates/user_post_list.html:33 journal/views/profile.py:320
+msgid "Likes"
+msgstr "Me gusta"
+
+#: journal/templates/user_post_list.html:36 journal/views/profile.py:321
+msgid "Bookmarks"
+msgstr "Marcadores"
+
 #: journal/wrapped_text.py:39
 #, python-brace-format
 msgid "your marks go back to {year}"
@@ -12726,6 +13074,10 @@ msgstr[1] "%(name)s ha terminado %(n)d títulos hasta ahora en %(year)d."
 msgid "{last} to {date}: {a}. {year} so far: {b}."
 msgstr "de {last} a {date}: {a}. {year} hasta ahora: {b}."
 
+#: journal/templates/search_journal.html:29
+msgid "No articles matching your search query."
+msgstr "No hay artículos que coincidan con tu consulta de búsqueda."
+
 #: common/templates/_header.html:183
 msgid "Title or content  tag:scifi  date:2021-09-11..2022-02"
 msgstr "Título o contenido  tag:scifi  date:2021-09-11..2022-02"
@@ -12744,6 +13096,91 @@ msgid "You finished %(counter)s title in %(year)s."
 msgid_plural "You finished %(counter)s titles in %(year)s."
 msgstr[0] "Has terminado %(counter)s título en %(year)s."
 msgstr[1] "Has terminado %(counter)s títulos en %(year)s."
+
+#: journal/templates/search_results_collections.html:29
+msgid "No collections matching your search query."
+msgstr "No hay colecciones que coincidan con tu consulta de búsqueda."
+
+#: journal/jobs/make_private.py:101
+msgid "Starting."
+msgstr "Iniciando."
+
+#: journal/jobs/make_private.py:137
+msgid "Failed. Try again later."
+msgstr "Error. Vuelve a intentarlo más tarde."
+
+#: journal/jobs/make_private.py:170
+msgid "Waiting for other servers to receive earlier changes."
+msgstr "Esperando a que otros servidores reciban los cambios anteriores."
+
+#: journal/jobs/make_private.py:190
+#, python-brace-format
+msgid ""
+"Done. Posts made private: {posts}. Marks, reviews, collections and notes "
+"made private: {pieces}."
+msgstr ""
+"Hecho. Publicaciones convertidas en privadas: {posts}. Registros, reseñas, "
+"colecciones y notas convertidos en privados: {pieces}."
+
+#: journal/jobs/make_private.py:194
+#, python-brace-format
+msgid ""
+"Posts still being sent at that time and left as they are: {skipped}. Try "
+"again later."
+msgstr ""
+"Publicaciones que aún se estaban enviando en ese momento y se dejaron tal "
+"cual: {skipped}. Vuelve a intentarlo más tarde."
+
+#: journal/jobs/make_private.py:199
+#, python-brace-format
+msgid ""
+"Checked {processed} of {total} marks, reviews, collections and notes. Posts "
+"made private: {posts}."
+msgstr ""
+"Revisados {processed} de {total} registros, reseñas, colecciones y notas. "
+"Publicaciones convertidas en privadas: {posts}."
+
+#: journal/jobs/make_private.py:203
+#, python-brace-format
+msgid "Checked {processed} of {total} posts. Posts made private: {posts}."
+msgstr ""
+"Revisadas {processed} de {total} publicaciones. Publicaciones convertidas en "
+"privadas: {posts}."
+
+#: journal/templates/action_make_private_post.html:3
+msgid "Making it private now"
+msgstr "Convirtiéndola en privada ahora"
+
+#: journal/templates/action_make_private_post.html:9
+msgid "This post is still being sent to other servers. Try again in a minute."
+msgstr ""
+"Esta publicación aún se está enviando a otros servidores. Vuelve a "
+"intentarlo en un minuto."
+
+#: journal/templates/action_make_private_post.html:12
+msgid ""
+"Make this post private, together with the mark, review or collection it "
+"belongs to? Its posts are removed from other servers and from the timelines "
+"of your followers, and copies posted to your linked accounts are deleted, "
+"except those on Threads. You cannot undo this: if you make it public again, "
+"it is published as a new post."
+msgstr ""
+"¿Convertir esta publicación en privada junto con el registro, reseña o "
+"colección a la que pertenece? Sus publicaciones se eliminan de otros "
+"servidores y de las cronologías de tus seguidores, y las copias publicadas "
+"en tus cuentas vinculadas se borran, excepto las de Threads. No puedes "
+"deshacer esto: si vuelves a hacerlo público, se publicará como una "
+"publicación nueva."
+
+#: journal/templates/action_make_private_post.html:12
+msgid ""
+"Make this post private? It is removed from other servers and from the "
+"timelines of your followers, and boosts of it are undone. You cannot undo "
+"this."
+msgstr ""
+"¿Convertir esta publicación en privada? Se elimina de otros servidores y de "
+"las cronologías de tus seguidores, y se deshacen sus impulsos. No puedes "
+"deshacer esto."
 
 #: journal/templates/action_make_private_post.html:13
 #: users/templates/users/_make_private_section.html:22
@@ -12788,3 +13225,9 @@ msgstr "Todas las publicaciones"
 
 #~ msgid "followers"
 #~ msgstr "seguidores"
+
+#, python-format
+#~ msgid "%(counter)s article"
+#~ msgid_plural "%(counter)s articles"
+#~ msgstr[0] "%(counter)s artículo"
+#~ msgstr[1] "%(counter)s artículos"
