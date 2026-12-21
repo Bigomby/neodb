@@ -8,15 +8,16 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-03 13:46-0400\n"
-"PO-Revision-Date: 2026-08-09 06:31+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
-"Language-Team: Spanish <https://hosted.weblate.org/projects/neodb/neodb/es/>\n"
+"PO-Revision-Date: 2026-12-21 16:48+0000\n"
+"Last-Translator: Diego <om.vorbis@proton.me>\n"
+"Language-Team: Spanish <https://weblate.gonebe.internal/projects/neodb/neodb/"
+"es/>\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.9.dev0\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #: boofilsic/settings.py:504 common/models/lang.py:232
 msgid "English"
@@ -2635,12 +2636,12 @@ msgstr ""
 #: common/models/game_platform.py:30
 msgctxt "platform"
 msgid "Web"
-msgstr ""
+msgstr "Web"
 
 #: common/models/game_platform.py:63
 msgctxt "platform"
 msgid "Arcade"
-msgstr ""
+msgstr "Arcade"
 
 #: common/models/game_platform.py:64
 msgctxt "platform"
@@ -2655,22 +2656,22 @@ msgstr "Acción"
 #: common/models/genre.py:22
 msgctxt "genre"
 msgid "Adventure"
-msgstr ""
+msgstr "Aventura"
 
 #: common/models/genre.py:23
 msgctxt "genre"
 msgid "Comedy"
-msgstr ""
+msgstr "Comedia"
 
 #: common/models/genre.py:24
 msgctxt "genre"
 msgid "Drama"
-msgstr ""
+msgstr "Drama"
 
 #: common/models/genre.py:25
 msgctxt "genre"
 msgid "Fantasy"
-msgstr ""
+msgstr "Fantasía"
 
 #: common/models/genre.py:26
 msgctxt "genre"
@@ -2680,7 +2681,7 @@ msgstr "Terror"
 #: common/models/genre.py:27
 msgctxt "genre"
 msgid "Mystery"
-msgstr ""
+msgstr "Misterio"
 
 #: common/models/genre.py:28
 msgctxt "genre"
@@ -2690,12 +2691,12 @@ msgstr "Romance"
 #: common/models/genre.py:29
 msgctxt "genre"
 msgid "Sci-Fi"
-msgstr ""
+msgstr "Ciencia ficción"
 
 #: common/models/genre.py:30
 msgctxt "genre"
 msgid "Thriller"
-msgstr ""
+msgstr "Thriller"
 
 #: common/models/genre.py:31
 msgctxt "genre"
@@ -2705,7 +2706,7 @@ msgstr "Animación"
 #: common/models/genre.py:32
 msgctxt "genre"
 msgid "Documentary"
-msgstr ""
+msgstr "Documental"
 
 #: common/models/genre.py:33
 msgctxt "genre"
@@ -2720,12 +2721,12 @@ msgstr "Historia"
 #: common/models/genre.py:35
 msgctxt "genre"
 msgid "Biographical"
-msgstr ""
+msgstr "Biográfico"
 
 #: common/models/genre.py:36
 msgctxt "genre"
 msgid "War"
-msgstr ""
+msgstr "Guerra"
 
 #: common/models/genre.py:37
 msgctxt "genre"
@@ -2735,12 +2736,12 @@ msgstr "Wéstern"
 #: common/models/genre.py:38
 msgctxt "genre"
 msgid "Crime"
-msgstr ""
+msgstr "Crimen"
 
 #: common/models/genre.py:39
 msgctxt "genre"
 msgid "Sports"
-msgstr ""
+msgstr "Deportes"
 
 #: common/models/genre.py:40
 msgctxt "genre"
@@ -2750,7 +2751,7 @@ msgstr "Música"
 #: common/models/genre.py:42
 msgctxt "genre"
 msgid "Film Noir"
-msgstr ""
+msgstr "Cine negro"
 
 #: common/models/genre.py:43
 msgctxt "genre"
@@ -2760,7 +2761,7 @@ msgstr "Musical"
 #: common/models/genre.py:44
 msgctxt "genre"
 msgid "Reality"
-msgstr ""
+msgstr "Reality"
 
 #: common/models/genre.py:45
 msgctxt "genre"
@@ -2770,7 +2771,7 @@ msgstr "Programa de entrevistas"
 #: common/models/genre.py:46
 msgctxt "genre"
 msgid "News"
-msgstr ""
+msgstr "Noticias"
 
 #: common/models/genre.py:47
 msgctxt "genre"
@@ -2780,17 +2781,17 @@ msgstr "Concurso"
 #: common/models/genre.py:48
 msgctxt "genre"
 msgid "Martial Arts"
-msgstr ""
+msgstr "Artes marciales"
 
 #: common/models/genre.py:49
 msgctxt "genre"
 msgid "Period Drama"
-msgstr ""
+msgstr "Drama de época"
 
 #: common/models/genre.py:50
 msgctxt "genre"
 msgid "Superhero"
-msgstr ""
+msgstr "Superhéroes"
 
 #: common/models/genre.py:51
 msgctxt "genre"
@@ -2800,17 +2801,17 @@ msgstr "Catástrofes"
 #: common/models/genre.py:52
 msgctxt "genre"
 msgid "Erotic"
-msgstr ""
+msgstr "Erótico"
 
 #: common/models/genre.py:53
 msgctxt "genre"
 msgid "Short Film"
-msgstr ""
+msgstr "Cortometraje"
 
 #: common/models/genre.py:54
 msgctxt "genre"
 msgid "LGBTQ"
-msgstr ""
+msgstr "LGBTQ"
 
 #: common/models/genre.py:55
 msgctxt "genre"
@@ -2820,17 +2821,17 @@ msgstr "Película para televisión"
 #: common/models/genre.py:57
 msgctxt "genre"
 msgid "Rock"
-msgstr ""
+msgstr "Rock"
 
 #: common/models/genre.py:58
 msgctxt "genre"
 msgid "Pop"
-msgstr ""
+msgstr "Pop"
 
 #: common/models/genre.py:59
 msgctxt "genre"
 msgid "Hip Hop"
-msgstr ""
+msgstr "Hip hop"
 
 #: common/models/genre.py:60
 msgctxt "genre"
@@ -2840,52 +2841,52 @@ msgstr "Electrónica"
 #: common/models/genre.py:61
 msgctxt "genre"
 msgid "Jazz"
-msgstr ""
+msgstr "Jazz"
 
 #: common/models/genre.py:62
 msgctxt "genre"
 msgid "Classical"
-msgstr ""
+msgstr "Clásica"
 
 #: common/models/genre.py:63
 msgctxt "genre"
 msgid "Blues"
-msgstr ""
+msgstr "Blues"
 
 #: common/models/genre.py:64
 msgctxt "genre"
 msgid "Country"
-msgstr ""
+msgstr "Country"
 
 #: common/models/genre.py:65
 msgctxt "genre"
 msgid "Folk"
-msgstr ""
+msgstr "Folk"
 
 #: common/models/genre.py:66
 msgctxt "genre"
 msgid "R&B"
-msgstr ""
+msgstr "R&B"
 
 #: common/models/genre.py:67
 msgctxt "genre"
 msgid "Metal"
-msgstr ""
+msgstr "Metal"
 
 #: common/models/genre.py:68
 msgctxt "genre"
 msgid "Punk"
-msgstr ""
+msgstr "Punk"
 
 #: common/models/genre.py:69
 msgctxt "genre"
 msgid "Soul"
-msgstr ""
+msgstr "Soul"
 
 #: common/models/genre.py:70
 msgctxt "genre"
 msgid "Reggae"
-msgstr ""
+msgstr "Reggae"
 
 #: common/models/genre.py:71
 msgctxt "genre"
@@ -2900,22 +2901,22 @@ msgstr "Músicas del mundo"
 #: common/models/genre.py:73
 msgctxt "genre"
 msgid "Ambient"
-msgstr ""
+msgstr "Ambient"
 
 #: common/models/genre.py:74
 msgctxt "genre"
 msgid "New Age"
-msgstr ""
+msgstr "New Age"
 
 #: common/models/genre.py:75
 msgctxt "genre"
 msgid "Indie"
-msgstr ""
+msgstr "Indie"
 
 #: common/models/genre.py:76
 msgctxt "genre"
 msgid "Alternative"
-msgstr ""
+msgstr "Alternativo"
 
 #: common/models/genre.py:77
 msgctxt "genre"
@@ -2925,12 +2926,12 @@ msgstr "Dance"
 #: common/models/genre.py:78
 msgctxt "genre"
 msgid "Funk"
-msgstr ""
+msgstr "Funk"
 
 #: common/models/genre.py:79
 msgctxt "genre"
 msgid "Gospel"
-msgstr ""
+msgstr "Góspel"
 
 #: common/models/genre.py:80
 msgctxt "genre"
@@ -2940,7 +2941,7 @@ msgstr "Banda sonora"
 #: common/models/genre.py:81
 msgctxt "genre"
 msgid "K-Pop"
-msgstr ""
+msgstr "K-Pop"
 
 #: common/models/genre.py:82
 msgctxt "genre"
@@ -2950,12 +2951,12 @@ msgstr "Easy listening"
 #: common/models/genre.py:84
 msgctxt "genre"
 msgid "RPG"
-msgstr ""
+msgstr "RPG"
 
 #: common/models/genre.py:85
 msgctxt "genre"
 msgid "Strategy"
-msgstr ""
+msgstr "Estrategia"
 
 #: common/models/genre.py:86
 msgctxt "genre"
@@ -2965,12 +2966,12 @@ msgstr "Simulación"
 #: common/models/genre.py:87
 msgctxt "genre"
 msgid "Racing"
-msgstr ""
+msgstr "Carreras"
 
 #: common/models/genre.py:88
 msgctxt "genre"
 msgid "Puzzle"
-msgstr ""
+msgstr "Puzle"
 
 #: common/models/genre.py:89
 msgctxt "genre"
@@ -2980,32 +2981,32 @@ msgstr "Plataformas"
 #: common/models/genre.py:90
 msgctxt "genre"
 msgid "Shooter"
-msgstr ""
+msgstr "Disparos"
 
 #: common/models/genre.py:91
 msgctxt "genre"
 msgid "Fighting"
-msgstr ""
+msgstr "Lucha"
 
 #: common/models/genre.py:92
 msgctxt "genre"
 msgid "Survival"
-msgstr ""
+msgstr "Supervivencia"
 
 #: common/models/genre.py:93
 msgctxt "genre"
 msgid "Sandbox"
-msgstr ""
+msgstr "Sandbox"
 
 #: common/models/genre.py:94
 msgctxt "genre"
 msgid "Roguelike"
-msgstr ""
+msgstr "Roguelike"
 
 #: common/models/genre.py:95
 msgctxt "genre"
 msgid "Visual Novel"
-msgstr ""
+msgstr "Novela visual"
 
 #: common/models/genre.py:96
 msgctxt "genre"
@@ -3020,77 +3021,77 @@ msgstr "Juego de mesa"
 #: common/models/genre.py:98
 msgctxt "genre"
 msgid "Arcade"
-msgstr ""
+msgstr "Arcade"
 
 #: common/models/genre.py:99
 msgctxt "genre"
 msgid "MMO"
-msgstr ""
+msgstr "MMO"
 
 #: common/models/genre.py:100
 msgctxt "genre"
 msgid "MOBA"
-msgstr ""
+msgstr "MOBA"
 
 #: common/models/genre.py:101
 msgctxt "genre"
 msgid "Pinball"
-msgstr ""
+msgstr "Pinball"
 
 #: common/models/genre.py:102
 msgctxt "genre"
 msgid "Point-and-Click"
-msgstr ""
+msgstr "Señalar y hacer clic"
 
 #: common/models/genre.py:103
 msgctxt "genre"
 msgid "Casual"
-msgstr ""
+msgstr "Casual"
 
 #: common/models/genre.py:105
 msgctxt "genre"
 msgid "Opera"
-msgstr ""
+msgstr "Ópera"
 
 #: common/models/genre.py:106
 msgctxt "genre"
 msgid "Ballet"
-msgstr ""
+msgstr "Ballet"
 
 #: common/models/genre.py:107
 msgctxt "genre"
 msgid "Play"
-msgstr ""
+msgstr "Teatro"
 
 #: common/models/genre.py:108
 msgctxt "genre"
 msgid "Huaju"
-msgstr ""
+msgstr "Huaju"
 
 #: common/models/genre.py:109
 msgctxt "genre"
 msgid "Xiqu"
-msgstr ""
+msgstr "Xiqu"
 
 #: common/models/genre.py:111
 msgctxt "genre"
 msgid "True Crime"
-msgstr ""
+msgstr "Crímenes reales"
 
 #: common/models/genre.py:112
 msgctxt "genre"
 msgid "Self-Help"
-msgstr ""
+msgstr "Autoayuda"
 
 #: common/models/genre.py:113
 msgctxt "genre"
 msgid "Business"
-msgstr ""
+msgstr "Negocios"
 
 #: common/models/genre.py:114
 msgctxt "genre"
 msgid "Technology"
-msgstr ""
+msgstr "Tecnología"
 
 #: common/models/genre.py:115
 msgctxt "genre"
@@ -3105,12 +3106,12 @@ msgstr "Religión"
 #: common/models/genre.py:117
 msgctxt "genre"
 msgid "Leisure"
-msgstr ""
+msgstr "Ocio"
 
 #: common/models/genre.py:118
 msgctxt "genre"
 msgid "Health"
-msgstr ""
+msgstr "Salud"
 
 #: common/models/lang.py:56
 msgid "Afar"
@@ -3876,12 +3877,12 @@ msgstr "Álbum"
 #: common/models/music_format.py:19
 msgctxt "album_type"
 msgid "Single"
-msgstr ""
+msgstr "Sencillo"
 
 #: common/models/music_format.py:20
 msgctxt "album_type"
 msgid "EP"
-msgstr ""
+msgstr "EP"
 
 #: common/models/music_format.py:21
 msgctxt "album_type"
@@ -3896,32 +3897,32 @@ msgstr "Banda sonora"
 #: common/models/music_format.py:23
 msgctxt "album_type"
 msgid "Live"
-msgstr ""
+msgstr "En directo"
 
 #: common/models/music_format.py:24
 msgctxt "album_type"
 msgid "Remix"
-msgstr ""
+msgstr "Remezcla"
 
 #: common/models/music_format.py:25
 msgctxt "album_type"
 msgid "DJ-Mix"
-msgstr ""
+msgstr "Mezcla de DJ"
 
 #: common/models/music_format.py:26
 msgctxt "album_type"
 msgid "Mixtape"
-msgstr ""
+msgstr "Mixtape"
 
 #: common/models/music_format.py:27
 msgctxt "album_type"
 msgid "Demo"
-msgstr ""
+msgstr "Demo"
 
 #: common/models/music_format.py:28
 msgctxt "album_type"
 msgid "Spoken Word"
-msgstr ""
+msgstr "Palabra hablada"
 
 #: common/models/music_format.py:29
 msgctxt "album_type"
@@ -3946,103 +3947,132 @@ msgstr "Emisión"
 #: common/models/music_format.py:33
 msgctxt "album_type"
 msgid "Field Recording"
-msgstr ""
+msgstr "Grabación de campo"
 
 #: common/models/music_format.py:37
 msgctxt "media_format"
 msgid "CD"
-msgstr ""
+msgstr "CD"
 
 #: common/models/music_format.py:38
 msgctxt "media_format"
 msgid "Vinyl"
-msgstr ""
+msgstr "Vinilo"
 
 #: common/models/music_format.py:39
 msgctxt "media_format"
 msgid "Cassette"
-msgstr ""
+msgstr "Casete"
 
 #: common/models/music_format.py:40
 msgctxt "media_format"
 msgid "Digital"
-msgstr ""
+msgstr "Digital"
 
 #: common/models/music_format.py:41
 msgctxt "media_format"
 msgid "SACD"
-msgstr ""
+msgstr "SACD"
 
 #: common/models/music_format.py:42
 msgctxt "media_format"
 msgid "DVD"
-msgstr ""
+msgstr "DVD"
 
 #: common/models/music_format.py:43
 msgctxt "media_format"
 msgid "Blu-ray"
-msgstr ""
+msgstr "Blu-ray"
 
 #: common/models/music_format.py:44
 msgctxt "media_format"
 msgid "MiniDisc"
-msgstr ""
+msgstr "MiniDisc"
 
 #: common/models/music_format.py:45
 msgctxt "media_format"
 msgid "VCD"
-msgstr ""
+msgstr "VCD"
 
 #: common/templates/400.html:23
-msgid "You may have submitted invalid data, or the content may have been deleted by the author."
-msgstr "Parece que has introducido algún dato incorrecto. También es posible que el contenido haya sido eliminado por su autor(a)."
+msgid ""
+"You may have submitted invalid data, or the content may have been deleted by "
+"the author."
+msgstr ""
+"Parece que has introducido algún dato incorrecto. También es posible que el "
+"contenido haya sido eliminado por su autor(a)."
 
 #: common/templates/400.html:25 common/templates/403.html:24
 #: common/templates/404.html:24
-msgid "If you believe this is our mistake, please contact us through the link at the bottom of the page."
-msgstr "Si crees que se trata de un error nuestro, contáctanos a través del hipervínculo al final de la página."
+msgid ""
+"If you believe this is our mistake, please contact us through the link at "
+"the bottom of the page."
+msgstr ""
+"Si crees que se trata de un error nuestro, contáctanos a través del enlace "
+"al final de la página."
 
 #: common/templates/403.html:22
-msgid "Author may require you to log in before accessing this content, or you do not have permission to view it."
-msgstr "Puede que se te pida iniciar sesión para acceder a este contenido. También es posible que no tengas los permisos necesarios para verlo."
+msgid ""
+"Author may require you to log in before accessing this content, or you do "
+"not have permission to view it."
+msgstr ""
+"Puede que se te pida iniciar sesión para acceder a este contenido. También "
+"es posible que no tengas los permisos necesarios para verlo."
 
 #: common/templates/404.html:20
 msgid "Something is missing"
 msgstr "Falta algo"
 
 #: common/templates/404.html:22
-msgid "You may have visited an incorrect URL, or the content you are looking for has been deleted by the author."
-msgstr "La dirección URL no es correcta o el contenido que buscas ha sido eliminado."
+msgid ""
+"You may have visited an incorrect URL, or the content you are looking for "
+"has been deleted by the author."
+msgstr ""
+"La dirección URL no es correcta o el contenido que buscas ha sido eliminado."
 
 #: common/templates/404.html:26
 msgid "Go to Home"
 msgstr "Ir al inicio"
 
 #: common/templates/500.html:22
-msgid "An internal error occurred. If this error occurs repeatedly, it will be recorded and handled by a human."
-msgstr "Se ha producido un error interno. Si este error se vuelve recurrente, será registrado y un humano se ocupará de él."
+msgid ""
+"An internal error occurred. If this error occurs repeatedly, it will be "
+"recorded and handled by a human."
+msgstr ""
+"Se ha producido un error interno. Si este error se vuelve recurrente, será "
+"registrado y un humano se ocupará de él."
 
 #: common/templates/500.html:24
-msgid "If you have an urgent situation or any questions, please contact us through the link at the bottom of the page."
-msgstr "Si tu situación es urgente o si tienes alguna pregunta, por favor, contáctanos a través del vínculo al final de la página."
+msgid ""
+"If you have an urgent situation or any questions, please contact us through "
+"the link at the bottom of the page."
+msgstr ""
+"Si tu situación es urgente o si tienes alguna pregunta, por favor, "
+"contáctanos a través del vínculo al final de la página."
 
 #: common/templates/_footer.html:6 common/templates/common/about.html:12
 #: common/templates/common/about.html:14
 msgid "About"
-msgstr ""
+msgstr "Acerca de"
 
 #: common/templates/_footer.html:7
 msgid "API"
-msgstr ""
+msgstr "API"
 
 #: common/templates/_footer.html:8
 msgid "Apps"
-msgstr ""
+msgstr "Apps"
 
 #: common/templates/_footer.html:11 users/templates/users/login.html:245
 #, python-format
-msgid "You are visiting an alternative domain for %(site_name)s, please always use <a href=\"%(site_url)s%(request.get_full_path)s\">original version</a> if possible."
-msgstr "Estás viendo un dominio alternativo para %(site_name)s; por favor, intenta utilizar la <a href=\"%(site_url)s%(request.get_full_path)s\">versión original</a> siempre que sea posible."
+msgid ""
+"You are visiting an alternative domain for %(site_name)s, please always use "
+"<a href=\"%(site_url)s%(request.get_full_path)s\">original version</a> if "
+"possible."
+msgstr ""
+"Estás viendo un dominio alternativo para %(site_name)s; por favor, intenta "
+"utilizar la <a href=\"%(site_url)s%(request.get_full_path)s\">versión "
+"original</a> siempre que sea posible."
 
 #: common/templates/_header.html:19 common/templates/_header.html:177
 msgid "Title, creator, ISBN, item url, @user, @user@instance"
@@ -4051,10 +4081,6 @@ msgstr "Buscar por título, creador(a), ISBN, URL, @usuario, @usuario@instancia"
 #: common/templates/_header.html:34
 msgid "All items"
 msgstr "Todas las obras"
-
-#: common/templates/_header.html:62
-msgid "Journal"
-msgstr "Diario"
 
 #: common/templates/_header.html:102
 msgid "Explore"
@@ -4074,14 +4100,10 @@ msgstr "Inicio"
 msgid "Scan barcode"
 msgstr "Escanear código de barras"
 
-#: common/templates/_header.html:131
-msgid "Notification"
-msgstr "Notificaciones"
-
 #: common/templates/_header.html:135 users/models/task.py:26
 #: users/templates/users/account.html:219
 msgid "Pending"
-msgstr ""
+msgstr "Pendiente"
 
 #: common/templates/_header.html:138
 msgid "Data"
@@ -4111,12 +4133,16 @@ msgid "Sign up or login"
 msgstr "Crear cuenta o Iniciar sesión"
 
 #: common/templates/_header.html:173
-msgid "Title or content  category:tv  status:complete  rating:8..10  date:2021-09-11..2022-02"
-msgstr "título o contenido. También puedes utilizar filtros, p. ej., category:tv, status:complete, rating:8..10, date:2021-09-11..2022-02"
+msgid ""
+"Title or content  category:tv  status:complete  rating:8..10  "
+"date:2021-09-11..2022-02"
+msgstr ""
+"Título o contenido  category:tv  status:complete  rating:8..10  date:2021-09-"
+"11..2022-02"
 
 #: common/templates/_header.html:175
 msgid "Name of a person or company"
-msgstr ""
+msgstr "Nombre de una persona o empresa"
 
 #: common/templates/_header.html:192
 msgid "Open"
@@ -4124,15 +4150,19 @@ msgstr "Abrir"
 
 #: common/templates/_layout_editor.html:5
 msgid "Edit layout"
-msgstr "editar disposición"
+msgstr "Editar disposición"
 
 #: common/templates/_layout_editor.html:17
 msgid "Page layout"
 msgstr "Diseño de página"
 
 #: common/templates/_layout_editor.html:19
-msgid "Switch sections on or off and move them up or down. The order applies on every device."
+msgid ""
+"Switch sections on or off and move them up or down. The order applies on "
+"every device."
 msgstr ""
+"Active o desactive secciones y muévalas hacia arriba o hacia abajo. El orden "
+"se aplica en todos los dispositivos."
 
 #: common/templates/_layout_editor.html:40
 msgid "Move up"
@@ -4148,33 +4178,29 @@ msgstr "Paginación"
 
 #: common/templates/_pagination.html:9 common/templates/_pagination.html:13
 msgid "Previous page"
-msgstr ""
+msgstr "Página anterior"
 
 #: common/templates/_pagination.html:9 common/templates/_pagination.html:13
 msgid "Previous"
-msgstr ""
+msgstr "Anterior"
 
 #: common/templates/_pagination.html:32
 #, python-format
 msgid "%(current)s of %(total)s"
-msgstr ""
+msgstr "%(current)s de %(total)s"
 
 #: common/templates/_pagination.html:38 common/templates/_pagination.html:42
 msgid "Next page"
-msgstr ""
+msgstr "Página siguiente"
 
 #: common/templates/_pagination.html:38 common/templates/_pagination.html:42
 msgid "Next"
-msgstr ""
+msgstr "Siguiente"
 
 #: common/templates/_sidebar.html:59
 #: users/templates/users/profile_actions.html:36
 msgid "Approving followers manually"
 msgstr "aprobar manualmente las solicitudes de seguidores"
-
-#: common/templates/_sidebar.html:78 common/templates/_sidebar.html:83
-msgid "followers"
-msgstr "seguidores"
 
 #: common/templates/_sidebar.html:109
 msgid "Current targets"
@@ -4228,25 +4254,83 @@ msgid ""
 "\n"
 "        <h3>Welcome 🙋🏻‍♀️ 🙋🏻 🙋🏻‍♂️</h3>\n"
 "        <p>\n"
-"          <i class=\"fa-solid fa-puzzle-piece\"></i> &nbsp; %(site_name)s is committed to creating a free, open, and interconnected space for collecting and reviewing books, movies, music, games, and podcasts. Here, you can manage your collections, share your thoughts, discover new content, and connect with others.\n"
+"          <i class=\"fa-solid fa-puzzle-piece\"></i> &nbsp; %(site_name)s is "
+"committed to creating a free, open, and interconnected space for collecting "
+"and reviewing books, movies, music, games, and podcasts. Here, you can "
+"manage your collections, share your thoughts, discover new content, and "
+"connect with others.\n"
 "        </p>\n"
 "        <p>\n"
-"          <i class=\"fa-solid fa-globe\"></i> &nbsp; The best way to log in to %(site_name)s is through a Fediverse (a distributed social network, including Mastodon/Pleroma/etc) instance account. If you haven’t registered yet, you can <a href=\"https://joinmastodon.org/en/servers\" target=\"_blank\">choose a Fediverse instance and sign up</a>.\n"
+"          <i class=\"fa-solid fa-globe\"></i> &nbsp; The best way to log in "
+"to %(site_name)s is through a Fediverse (a distributed social network, "
+"including Mastodon/Pleroma/etc) instance account. If you haven’t registered "
+"yet, you can <a href=\"https://joinmastodon.org/en/servers\" "
+"target=\"_blank\">choose a Fediverse instance and sign up</a>.\n"
 "        </p>\n"
 "        <p>\n"
-"          <i class=\"fa-brands fa-bluesky\"></i> &nbsp; Another way to log in is through a Bluesky (another distributed social network, also called ATProto) account. If you haven’t registered yet, you may <a href=\"https://bsky.app\" target=\"_blank\">sign up via bsky.app</a>.\n"
+"          <i class=\"fa-brands fa-bluesky\"></i> &nbsp; Another way to log "
+"in is through a Bluesky (another distributed social network, also called "
+"ATProto) account. If you haven’t registered yet, you may <a href=\"https://"
+"bsky.app\" target=\"_blank\">sign up via bsky.app</a>.\n"
 "        </p>\n"
 "        <p>\n"
-"          <i class=\"fa-solid fa-envelope\"></i> &nbsp; If you’re not ready to join either Fediverse or Bluesky, that’s perfectly fine. You can create an account here using your email address, and link it to the Fediverse and Bluesky in settings whenever you’re ready.\n"
+"          <i class=\"fa-solid fa-envelope\"></i> &nbsp; If you’re not ready "
+"to join either Fediverse or Bluesky, that’s perfectly fine. You can create "
+"an account here using your email address, and link it to the Fediverse and "
+"Bluesky in settings whenever you’re ready.\n"
 "        </p>\n"
 "        <p>\n"
-"          <i class=\"fa-solid fa-circle-question\"></i> &nbsp; If you have any questions or suggestions, please feel free to contact us via <a href=\"https://mastodon.social/@neodb\">Fediverse</a> or <a href=\"https://discord.gg/uprvcH8gqD\">Discord</a>.\n"
+"          <i class=\"fa-solid fa-circle-question\"></i> &nbsp; If you have "
+"any questions or suggestions, please feel free to contact us via <a "
+"href=\"https://mastodon.social/@neodb\">Fediverse</a> or <a href=\"https://"
+"discord.gg/uprvcH8gqD\">Discord</a>.\n"
 "        </p>\n"
 "        <p>\n"
-"          <i class=\"fa-solid fa-door-open\"></i> &nbsp; <a href=\"%(login_url)s\">Click here</a> to register or log in.\n"
+"          <i class=\"fa-solid fa-door-open\"></i> &nbsp; <a "
+"href=\"%(login_url)s\">Click here</a> to register or log in.\n"
 "        </p>\n"
 "        "
 msgstr ""
+"\n"
+"        <h3>Te damos la bienvenida 🙋🏽‍♀️ 🙋🏽 🙋🏽‍♂️</h3>\n"
+"        <p>\n"
+"          <i class=\"fa-solid fa-puzzle-piece\"></i> &nbsp; %(site_name)s se "
+"compromete a crear un espacio libre, abierto e interconectado para recopilar "
+"y reseñar libros, películas, música, juegos y pódcasts. Aquí puedes "
+"gestionar tus colecciones, compartir tus opiniones, descubrir nuevo "
+"contenido y conectar con otras personas.\n"
+"        </p>\n"
+"        <p>\n"
+"          <i class=\"fa-solid fa-globe\"></i> &nbsp; La mejor forma de "
+"iniciar sesión en %(site_name)s es mediante una cuenta de instancia de "
+"Fediverse (una red social distribuida, que incluye Mastodon/Pleroma/etc.). "
+"Si aún no te has registrado, puedes <a href=\"https://joinmastodon.org/en/"
+"servers\" target=\"_blank\">elegir una instancia de Fediverse y registrarte</"
+"a>.\n"
+"        </p>\n"
+"        <p>\n"
+"          <i class=\"fa-brands fa-bluesky\"></i> &nbsp; Otra forma de "
+"iniciar sesión es mediante una cuenta de Bluesky (otra red social "
+"distribuida, también llamada ATProto). Si aún no te has registrado, puedes "
+"<a href=\"https://bsky.app\" target=\"_blank\">registrarte en bsky.app</a>.\n"
+"        </p>\n"
+"        <p>\n"
+"          <i class=\"fa-solid fa-envelope\"></i> &nbsp; Si todavía no "
+"quieres unirte a Fediverse ni a Bluesky, no hay problema. Puedes crear una "
+"cuenta aquí con tu dirección de correo electrónico y vincularla a Fediverse "
+"y Bluesky en la configuración cuando quieras.\n"
+"        </p>\n"
+"        <p>\n"
+"          <i class=\"fa-solid fa-circle-question\"></i> &nbsp; Si tienes "
+"alguna pregunta o sugerencia, no dudes en contactarnos a través de <a "
+"href=\"https://mastodon.social/@neodb\">Fediverse</a> o <a href=\"https://"
+"discord.gg/uprvcH8gqD\">Discord</a>.\n"
+"        </p>\n"
+"        <p>\n"
+"          <i class=\"fa-solid fa-door-open\"></i> &nbsp; <a href=\"%"
+"(login_url)s\">Haz clic aquí</a> para registrarte o iniciar sesión.\n"
+"        </p>\n"
+"        "
 
 #: common/templates/common/about.html:45
 msgid "Statistics"
@@ -4254,23 +4338,24 @@ msgstr "Estadísticas"
 
 #: common/templates/common/about.html:57
 msgid "Users"
-msgstr ""
+msgstr "Usuarios"
 
 #: common/templates/common/about.html:61
 msgid "Statuses"
-msgstr ""
+msgstr "Estados"
 
 #: common/templates/common/about.html:65
 msgid "Known Fediverse instances"
-msgstr ""
+msgstr "Instancias conocidas de Fediverse"
 
 #: common/templates/common/about.html:70 common/templates/common/about.html:165
 msgid "Known NeoDB instances"
-msgstr ""
+msgstr "Instancias conocidas de NeoDB"
 
 #: common/templates/common/about.html:74
 msgid "Statistics are being calculated. Please check back in a few minutes."
 msgstr ""
+"Las estadísticas se están calculando. Vuelve a consultar en unos minutos."
 
 #: common/templates/common/about.html:80
 msgid "This instance"
@@ -4278,7 +4363,7 @@ msgstr "Esta instancia"
 
 #: common/templates/common/about.html:83
 msgid "Instance domain"
-msgstr ""
+msgstr "Dominio de la instancia"
 
 #: common/templates/common/about.html:87
 msgid "Software version"
@@ -4298,7 +4383,7 @@ msgstr "Solo por invitación"
 
 #: common/templates/common/about.html:99
 msgid "Open registration"
-msgstr ""
+msgstr "Registro abierto"
 
 #: common/templates/common/about.html:102 common/views_manage.py:796
 msgid "Preferred languages"
@@ -4306,123 +4391,172 @@ msgstr "Idiomas preferidos"
 
 #: common/templates/common/about.html:107
 msgid "Not specified"
-msgstr ""
+msgstr "No especificado"
 
 #: common/templates/common/about.html:115
 msgid "Team"
-msgstr ""
+msgstr "Equipo"
 
 #: common/templates/common/about.html:116
 msgid "The people who run this instance and keep the catalog tidy."
 msgstr ""
+"Las personas que administran esta instancia y mantienen el catálogo ordenado."
 
 #: common/templates/common/about.html:121
 msgid "Site administrators"
-msgstr ""
+msgstr "Administradores del sitio"
 
 #: common/templates/common/about.html:141
 msgid "Catalog moderators"
-msgstr ""
+msgstr "Moderadores del catálogo"
 
 #: common/templates/common/about.html:166
-msgid "Other communities running the same software. Follow people there from here."
+msgid ""
+"Other communities running the same software. Follow people there from here."
 msgstr ""
+"Otras comunidades que ejecutan el mismo software. Sigue a personas de allí "
+"desde aquí."
 
 #: common/templates/common/about.html:181
 msgid "Copyrights and attributions"
-msgstr ""
+msgstr "Derechos de autor y atribuciones"
 
 #: common/templates/common/about.html:185
-msgid "This website is powered by <a href=\"https://neodb.net\" target=\"_blank\">NeoDB</a>, a free and open-source software licensed under the AGPL-v3. All modifications to the software must be made available under the same license."
+msgid ""
+"This website is powered by <a href=\"https://neodb.net\" "
+"target=\"_blank\">NeoDB</a>, a free and open-source software licensed under "
+"the AGPL-v3. All modifications to the software must be made available under "
+"the same license."
 msgstr ""
+"Este sitio web funciona con <a href=\"https://neodb.net\" target=\"_blank\">"
+"NeoDB</a>, un software libre y de código abierto con licencia AGPL-v3. Todas "
+"las modificaciones al software deben ponerse a disposición bajo la misma "
+"licencia."
 
 #: common/templates/common/about.html:188
-msgid "This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB."
+msgid ""
+"This website uses TMDB and the TMDB APIs but is not endorsed, certified, or "
+"otherwise approved by TMDB."
 msgstr ""
+"Este sitio web utiliza TMDB y las API de TMDB, pero no está respaldado, "
+"certificado ni aprobado de ningún otro modo por TMDB."
 
 #: common/templates/common/about.html:191
-msgid "This website uses Discogs' API but is not affiliated with, sponsored or endorsed by Discogs. 'Discogs' is a trademark of Zink Media, LLC."
+msgid ""
+"This website uses Discogs' API but is not affiliated with, sponsored or "
+"endorsed by Discogs. 'Discogs' is a trademark of Zink Media, LLC."
 msgstr ""
+"Este sitio web utiliza la API de Discogs, pero no está afiliado, patrocinado "
+"ni respaldado por Discogs. 'Discogs' es una marca comercial de Zink Media, "
+"LLC."
 
 #: common/templates/common/about.html:194
-msgid "Metadata provided by <a href=\"https://thetvdb.com\" target=\"_blank\">TheTVDB</a>. Please consider adding missing information or subscribing."
+msgid ""
+"Metadata provided by <a href=\"https://thetvdb.com\" "
+"target=\"_blank\">TheTVDB</a>. Please consider adding missing information or "
+"subscribing."
 msgstr ""
+"Metadatos proporcionados por <a href=\"https://thetvdb.com\" "
+"target=\"_blank\">TheTVDB</a>. Considere añadir la información que falte o "
+"suscribirse."
 
 #: common/templates/common/about.html:197
-msgid "Bibliographic data from the <a href=\"https://catalogue.bnf.fr\" target=\"_blank\">BnF catalogue général</a>, under the Licence Ouverte (Etalab)."
+msgid ""
+"Bibliographic data from the <a href=\"https://catalogue.bnf.fr\" "
+"target=\"_blank\">BnF catalogue général</a>, under the Licence Ouverte "
+"(Etalab)."
 msgstr ""
+"Datos bibliográficos del <a href=\"https://catalogue.bnf.fr\" "
+"target=\"_blank\">catálogo general de la BnF</a>, bajo la Licence Ouverte "
+"(Etalab)."
 
 #: common/templates/common/about.html:200
-msgid "This website may get catalog data from the sources below. These sources are not affiliated with this website."
+msgid ""
+"This website may get catalog data from the sources below. These sources are "
+"not affiliated with this website."
 msgstr ""
+"Este sitio web puede obtener datos de catálogo de las fuentes que se indican "
+"a continuación. Estas fuentes no están afiliadas a este sitio web."
 
 #: common/templates/common/error.html:12 journal/models/crosspost.py:13
 msgid "Error"
 msgstr "Error"
 
 #: common/templates/common/scan.html:20
-msgid "Point the camera at a book ISBN or product barcode (EAN / UPC). You will be redirected to the search once a code is detected."
+msgid ""
+"Point the camera at a book ISBN or product barcode (EAN / UPC). You will be "
+"redirected to the search once a code is detected."
 msgstr ""
+"Apunte la cámara a un ISBN de libro o a un código de barras de producto "
+"(EAN / UPC). Se le redirigirá a la búsqueda en cuanto se detecte un código."
 
 #: common/templates/common/scan.html:25
 msgid "Requesting camera access..."
-msgstr ""
+msgstr "Solicitando acceso a la cámara..."
 
 #: common/templates/common/scan.html:32
 msgid "Or type barcode / ISBN manually"
-msgstr ""
+msgstr "O escriba el código de barras / ISBN manualmente"
 
 #: common/templates/common/scan.html:80
 msgid "Camera not supported on this device. Use manual entry below."
 msgstr ""
+"La cámara no es compatible con este dispositivo. Use la entrada manual de "
+"abajo."
 
 #: common/templates/common/scan.html:101 common/templates/common/scan.html:121
 msgid "Scanning..."
-msgstr ""
+msgstr "Escaneando..."
 
 #: common/templates/common/scan.html:118
 msgid "Loading scanner library..."
-msgstr ""
+msgstr "Cargando biblioteca del escáner..."
 
 #: common/templates/common/scan.html:132
 msgid "Could not load scanner. Use manual entry below."
-msgstr ""
+msgstr "No se pudo cargar el escáner. Use la entrada manual de abajo."
 
 #: common/templates/common/scan.html:140
 msgid "Camera permission denied. Use manual entry below."
-msgstr ""
+msgstr "Permiso de cámara denegado. Use la entrada manual de abajo."
 
 #: common/templates/common/scan.html:142
 msgid "No camera found. Use manual entry below."
-msgstr ""
+msgstr "No se encontró ninguna cámara. Use la entrada manual de abajo."
 
 #: common/templates/common/scan.html:144
 msgid "Camera unavailable. Use manual entry below."
-msgstr ""
+msgstr "Cámara no disponible. Use la entrada manual de abajo."
 
 #: common/templates/manage/base.html:9
 msgid "Site settings"
-msgstr ""
+msgstr "Configuración del sitio"
 
 #: common/templates/manage/base.html:29
 msgid "Takahe admin"
-msgstr ""
+msgstr "Administración de Takahe"
 
 #: common/templates/manage/base.html:32
 msgid "Database admin"
 msgstr "Administración de la base de datos"
 
 #: common/templates/manage/environment.html:6
-msgid "These settings come from environment variables and cannot be changed here. Edit .env and restart the server to change them. Passwords and keys are hidden."
+msgid ""
+"These settings come from environment variables and cannot be changed here. "
+"Edit .env and restart the server to change them. Passwords and keys are "
+"hidden."
 msgstr ""
+"Estos ajustes proceden de variables de entorno y no se pueden cambiar aquí. "
+"Edite .env y reinicie el servidor para cambiarlos. Las contraseñas y las "
+"claves están ocultas."
 
 #: common/templates/manage/environment.html:23
 msgid "(empty)"
-msgstr ""
+msgstr "(vacío)"
 
 #: common/templates/manage/environment.html:26
 msgid "Default"
-msgstr ""
+msgstr "Predeterminado"
 
 #: common/templatetags/duration.py:59
 msgid "just now"
@@ -4460,7 +4594,7 @@ msgstr "Acceso denegado"
 #: common/utils.py:236 common/utils.py:238 journal/views/article.py:211
 #: journal/views/profile.py:576 journal/views/review.py:200
 msgid "Login required"
-msgstr ""
+msgstr "Se requiere iniciar sesión"
 
 #: common/views_manage.py:34 common/views_manage.py:374
 msgid "Branding"
@@ -9819,3 +9953,27 @@ msgstr "Operación"
 #| msgid "You may not be able to undo this operation."
 msgid "You cannot send messages in this conversation."
 msgstr "Es posible que no puedas deshacer esta operación."
+
+#: common/templates/_sidebar.html:80 common/templates/_sidebar.html:85
+#, python-format
+msgid "%(counter)s follower"
+msgid_plural "%(counter)s followers"
+msgstr[0] "%(counter)s seguidor"
+msgstr[1] "%(counter)s seguidores"
+
+#: common/templates/_header.html:183
+msgid "Title or content  tag:scifi  date:2021-09-11..2022-02"
+msgstr "Título o contenido  tag:scifi  date:2021-09-11..2022-02"
+
+#: common/templates/_header.html:185
+msgid "Content  date:2021-09-11..2022-02"
+msgstr "Contenido  date:2021-09-11..2022-02"
+
+#~ msgid "Journal"
+#~ msgstr "Diario"
+
+#~ msgid "Notification"
+#~ msgstr "Notificaciones"
+
+#~ msgid "followers"
+#~ msgstr "seguidores"
