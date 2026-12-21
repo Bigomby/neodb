@@ -1208,7 +1208,7 @@ msgstr "Todos los programas originales"
 #: catalog/templates/_item_card_metadata_podcast.html:15
 #: social/templates/_event_post.html:38
 msgid "Play"
-msgstr ""
+msgstr "Reproducir"
 
 #: catalog/templates/_discover_originals.html:49
 #, python-format
@@ -5819,7 +5819,7 @@ msgstr "Inicio de sesión de terceros"
 #: social/templates/notification.html:11 social/templates/notification.html:19
 #: social/templates/notification.html:41
 msgid "Notifications"
-msgstr ""
+msgstr "Notificaciones"
 
 #: common/views_manage.py:1016
 msgid "Scraping providers"
@@ -7149,7 +7149,7 @@ msgstr "escribió una reseña"
 
 #: journal/templates/article.html:99 social/templates/_event_post.html:81
 msgid "wrote an article"
-msgstr ""
+msgstr "escribió un artículo"
 
 #: journal/templates/article.html:128
 msgid "This article may contain sensitive content. Click to reveal."
@@ -8000,39 +8000,39 @@ msgstr ""
 #, python-format
 msgid "%(counter)s word"
 msgid_plural "%(counter)s words"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(counter)s palabra"
+msgstr[1] "%(counter)s palabras"
 
 #: social/templates/_compose_menu.html:19
 msgid "New post"
-msgstr ""
+msgstr "Nueva publicación"
 
 #: social/templates/_compose_menu.html:20
 msgid "Share a short note"
-msgstr ""
+msgstr "Comparte una nota breve"
 
 #: social/templates/_compose_menu.html:30
 msgid "New article"
-msgstr ""
+msgstr "Nuevo artículo"
 
 #: social/templates/_compose_menu.html:31
 msgid "Write a longer piece with a title"
-msgstr ""
+msgstr "Escribe un texto más largo con un título"
 
 #: social/templates/_event_mark_group.html:26
 #, python-format
 msgid "marked %(counter)s item"
 msgid_plural "marked %(counter)s items"
-msgstr[0] "marcó %(counter)s elemento"
-msgstr[1] "marcó %(counter)s elementos"
+msgstr[0] "registró %(counter)s elemento"
+msgstr[1] "registró %(counter)s elementos"
 
 #: social/templates/_event_post.html:20
 msgid "boosted"
-msgstr ""
+msgstr "impulsado"
 
 #: social/templates/_event_post.html:77
 msgid "wrote a note"
-msgstr ""
+msgstr "escribió una nota"
 
 #: social/templates/_event_post.html:86
 msgid "replying to"
@@ -8040,16 +8040,16 @@ msgstr "en respuesta a"
 
 #: social/templates/_post_action_menu.html:5
 msgid "More"
-msgstr ""
+msgstr "Más"
 
 #: social/templates/_remote_article_teaser.html:11
 #: social/templates/_remote_article_teaser.html:30
 msgid "Untitled article"
-msgstr ""
+msgstr "Artículo sin título"
 
 #: social/templates/event/boosted.html:2
 msgid "boosted your post"
-msgstr ""
+msgstr "impulsó tu publicación"
 
 #: social/templates/event/boosted_article.html:2
 #, python-format
@@ -8057,6 +8057,8 @@ msgid ""
 "\n"
 "boosted your article <a href=\"%(piece_url)s\">%(piece_title)s</a>\n"
 msgstr ""
+"\n"
+"impulsó tu artículo <a href=\"%(piece_url)s\">%(piece_title)s</a>\n"
 
 #: social/templates/event/boosted_collection.html:2
 #, python-format
@@ -8064,6 +8066,8 @@ msgid ""
 "\n"
 "boosted your collection <a href=\"%(piece_url)s\">%(piece_title)s</a>\n"
 msgstr ""
+"\n"
+"impulsó tu colección <a href=\"%(piece_url)s\">%(piece_title)s</a>\n"
 
 #: social/templates/event/boosted_comment.html:3
 #, python-format
@@ -8071,6 +8075,8 @@ msgid ""
 "\n"
 "boosted your comment on <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 msgstr ""
+"\n"
+"impulsó tu comentario en <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 
 #: social/templates/event/boosted_note.html:3
 #, python-format
@@ -8078,6 +8084,8 @@ msgid ""
 "\n"
 "boosted your note on <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 msgstr ""
+"\n"
+"impulsó tu nota en <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 
 #: social/templates/event/boosted_rating.html:3
 #, python-format
@@ -8085,13 +8093,19 @@ msgid ""
 "\n"
 "boosted your rating on <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 msgstr ""
+"\n"
+"impulsó tu valoración en <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 
 #: social/templates/event/boosted_review.html:2
 #, python-format
 msgid ""
 "\n"
-"boosted your review <a href=\"%(piece_url)s\">%(piece_title)s</a> on <a href=\"%(item_url)s\">%(item_title)s</a>\n"
+"boosted your review <a href=\"%(piece_url)s\">%(piece_title)s</a> on <a "
+"href=\"%(item_url)s\">%(item_title)s</a>\n"
 msgstr ""
+"\n"
+"impulsó tu reseña <a href=\"%(piece_url)s\">%(piece_title)s</a> en <a "
+"href=\"%(item_url)s\">%(item_title)s</a>\n"
 
 #: social/templates/event/boosted_shelfmember.html:3
 #, python-format
@@ -8099,18 +8113,20 @@ msgid ""
 "\n"
 "boosted your mark on <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 msgstr ""
+"\n"
+"impulsó tu registro en <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 
 #: social/templates/event/follow_requested.html:3
 msgid "requested to follow you"
-msgstr ""
+msgstr "solicitó seguirte"
 
 #: social/templates/event/followed.html:3
 msgid "followed you"
-msgstr ""
+msgstr "te siguió"
 
 #: social/templates/event/liked.html:2
 msgid "liked your post"
-msgstr ""
+msgstr "le gustó tu publicación"
 
 #: social/templates/event/liked_article.html:2
 #, python-format
@@ -8118,6 +8134,8 @@ msgid ""
 "\n"
 "liked your article <a href=\"%(piece_url)s\">%(piece_title)s</a>\n"
 msgstr ""
+"\n"
+"le gustó tu artículo <a href=\"%(piece_url)s\">%(piece_title)s</a>\n"
 
 #: social/templates/event/liked_collection.html:2
 #, python-format
@@ -8125,6 +8143,8 @@ msgid ""
 "\n"
 "liked your collection <a href=\"%(piece_url)s\">%(piece_title)s</a>\n"
 msgstr ""
+"\n"
+"le gustó tu colección <a href=\"%(piece_url)s\">%(piece_title)s</a>\n"
 
 #: social/templates/event/liked_comment.html:3
 #, python-format
@@ -8132,6 +8152,8 @@ msgid ""
 "\n"
 "liked your comment on <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 msgstr ""
+"\n"
+"le gustó tu comentario en <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 
 #: social/templates/event/liked_note.html:3
 #, python-format
@@ -8139,6 +8161,8 @@ msgid ""
 "\n"
 "liked your note on <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 msgstr ""
+"\n"
+"le gustó tu nota en <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 
 #: social/templates/event/liked_rating.html:3
 #, python-format
@@ -8146,13 +8170,19 @@ msgid ""
 "\n"
 "liked your rating on <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 msgstr ""
+"\n"
+"le gustó tu valoración en <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 
 #: social/templates/event/liked_review.html:2
 #, python-format
 msgid ""
 "\n"
-"liked your review <a href=\"%(piece_url)s\">%(piece_title)s</a> on <a href=\"%(item_url)s\">%(item_title)s</a>\n"
+"liked your review <a href=\"%(piece_url)s\">%(piece_title)s</a> on <a "
+"href=\"%(item_url)s\">%(item_title)s</a>\n"
 msgstr ""
+"\n"
+"le gustó tu reseña <a href=\"%(piece_url)s\">%(piece_title)s</a> en <a "
+"href=\"%(item_url)s\">%(item_title)s</a>\n"
 
 #: social/templates/event/liked_shelfmember.html:3
 #, python-format
@@ -8160,10 +8190,12 @@ msgid ""
 "\n"
 "liked your mark on <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 msgstr ""
+"\n"
+"le gustó tu registro en <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 
 #: social/templates/event/mentioned.html:2
 msgid "mentioned you"
-msgstr ""
+msgstr "te mencionó"
 
 #: social/templates/event/mentioned_article.html:2
 #, python-format
@@ -8171,6 +8203,8 @@ msgid ""
 "\n"
 "replied to your article <a href=\"%(piece_url)s\">%(piece_title)s</a>\n"
 msgstr ""
+"\n"
+"respondió a tu artículo <a href=\"%(piece_url)s\">%(piece_title)s</a>\n"
 
 #: social/templates/event/mentioned_collection.html:2
 #, python-format
@@ -8178,6 +8212,8 @@ msgid ""
 "\n"
 "replied to your collection <a href=\"%(piece_url)s\">%(piece_title)s</a>\n"
 msgstr ""
+"\n"
+"respondió a tu colección <a href=\"%(piece_url)s\">%(piece_title)s</a>\n"
 
 #: social/templates/event/mentioned_comment.html:3
 #, python-format
@@ -8185,6 +8221,8 @@ msgid ""
 "\n"
 "replied to your comment on <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 msgstr ""
+"\n"
+"respondió a tu comentario en <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 
 #: social/templates/event/mentioned_note.html:3
 #, python-format
@@ -8192,6 +8230,8 @@ msgid ""
 "\n"
 "replied to your note on <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 msgstr ""
+"\n"
+"respondió a tu nota en <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 
 #: social/templates/event/mentioned_rating.html:3
 #, python-format
@@ -8199,13 +8239,19 @@ msgid ""
 "\n"
 "replied to your rating on <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 msgstr ""
+"\n"
+"respondió a tu valoración en <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 
 #: social/templates/event/mentioned_review.html:2
 #, python-format
 msgid ""
 "\n"
-"replied to your review <a href=\"%(piece_url)s\">%(piece_title)s</a> on <a href=\"%(item_url)s\">%(item_title)s</a>\n"
+"replied to your review <a href=\"%(piece_url)s\">%(piece_title)s</a> on <a "
+"href=\"%(item_url)s\">%(item_title)s</a>\n"
 msgstr ""
+"\n"
+"respondió a tu reseña <a href=\"%(piece_url)s\">%(piece_title)s</a> en <a "
+"href=\"%(item_url)s\">%(item_title)s</a>\n"
 
 #: social/templates/event/mentioned_shelfmember.html:3
 #, python-format
@@ -8213,11 +8259,13 @@ msgid ""
 "\n"
 "replied to your mark on <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 msgstr ""
+"\n"
+"respondió a tu registro en <a href=\"%(item_url)s\">%(item_title)s</a>\n"
 
 #: social/templates/feed.html:19 social/templates/notification.html:35
 #: users/templates/users/preferences.html:40
 msgid "Activities"
-msgstr ""
+msgstr "Actividades"
 
 #: social/templates/feed.html:34
 msgid "Feeds"
@@ -8225,7 +8273,7 @@ msgstr "Actividad"
 
 #: social/templates/feed.html:45 social/templates/feed.html:47
 msgid "Marks and reviews"
-msgstr "Marcas y reseñas"
+msgstr "Registros y reseñas"
 
 #: social/templates/feed.html:53 social/templates/feed.html:55
 msgid "Local"
@@ -8237,16 +8285,24 @@ msgstr "Global"
 
 #: social/templates/feed_events.html:27
 msgid "No matching activities."
-msgstr ""
+msgstr "No hay actividades que coincidan."
 
 #: social/templates/feed_events.html:29
 msgid "No public activities yet."
-msgstr ""
+msgstr "Aún no hay actividades públicas."
 
 #: social/templates/feed_events.html:34
 #, python-format
-msgid "Find and mark some books/movies/podcasts/games, <a href=\"%(import_url)s\">import your data</a> from Goodreads/Letterboxd/Douban, follow some fellow %(site_name)s users on the fediverse, so their recent activities and yours will show up here."
+msgid ""
+"Find and mark some books/movies/podcasts/games, <a "
+"href=\"%(import_url)s\">import your data</a> from Goodreads/Letterboxd/"
+"Douban, follow some fellow %(site_name)s users on the fediverse, so their "
+"recent activities and yours will show up here."
 msgstr ""
+"Encuentra y registra algunos libros/películas/podcasts/juegos, <a href=\"%"
+"(import_url)s\">importa tus datos</a> de Goodreads/Letterboxd/Douban, sigue "
+"a algunos otros usuarios de %(site_name)s en el fediverso, para que sus "
+"actividades recientes y las tuyas aparezcan aquí."
 
 #: social/templates/feed_events.html:43 users/templates/users/account.html:447
 #: users/templates/users/data.html:89 users/templates/users/data.html:141
@@ -8256,12 +8312,12 @@ msgstr ""
 #: users/templates/users/data.html:632
 #: users/templates/users/steam_import.html:140
 msgid "Import"
-msgstr ""
+msgstr "Importar"
 
 #: social/templates/notification.html:22
 #, python-format
 msgid "%(count)s unread"
-msgstr ""
+msgstr "%(count)s sin leer"
 
 #: social/templates/notification.html:52 social/templates/notification.html:54
 msgid "Mentions"
@@ -8277,25 +8333,25 @@ msgstr "Opciones de la encuesta"
 
 #: social/templates/post_question.html:21
 msgid "Poll has ended."
-msgstr ""
+msgstr "La encuesta ha finalizado."
 
 #: social/templates/post_question.html:25
 msgid "Log in to vote."
-msgstr ""
+msgstr "Inicia sesión para votar."
 
 #: social/templates/post_question.html:31
 #, python-format
 msgid "Poll ended at %(end_time)s"
-msgstr ""
+msgstr "La encuesta finalizó en %(end_time)s"
 
 #: social/templates/post_question.html:33
 #, python-format
 msgid "Poll ending at %(end_time)s"
-msgstr ""
+msgstr "La encuesta finaliza en %(end_time)s"
 
 #: social/templates/search_feed.html:11 social/views.py:66 social/views.py:67
 msgid "Activities from those you follow"
-msgstr ""
+msgstr "Actividades de las personas que sigues"
 
 #: social/templates/single_post.html:12 social/templates/single_post.html:31
 msgid "Post"
@@ -8303,19 +8359,19 @@ msgstr "Publicación"
 
 #: social/templates/single_post.html:25
 msgid "Article"
-msgstr ""
+msgstr "Artículo"
 
 #: social/templates/single_post.html:28
 msgid "Poll"
-msgstr ""
+msgstr "Encuesta"
 
 #: social/views.py:68
 msgid "Activities on this site"
-msgstr ""
+msgstr "Actividades en este sitio"
 
 #: social/views.py:69
 msgid "Activities from the fediverse"
-msgstr ""
+msgstr "Actividades del fediverso"
 
 #: takahe/models.py:446
 msgid "Display Name"
@@ -10836,130 +10892,125 @@ msgstr "El nombre es obligatorio"
 #: social/templates/conversation.html:18
 #: social/templates/conversation_new.html:17
 #: social/templates/conversations.html:9 social/templates/conversations.html:17
-#, fuzzy
-#| msgid "pages"
 msgid "Messages"
-msgstr "páginas"
+msgstr "Mensajes"
 
 #: social/conversations.py:105
 #, python-brace-format
 msgid "@{handle} is not known here yet, try again in a moment."
-msgstr ""
+msgstr "@{handle} aún no se conoce aquí; inténtalo de nuevo en un momento."
 
 #: social/conversations.py:114
 #, python-brace-format
 msgid "@{handle} was not found."
-msgstr ""
+msgstr "@{handle} no se encontró."
 
 #: social/conversations.py:121
 #, python-brace-format
 msgid "You cannot send messages to @{handle}."
-msgstr ""
+msgstr "No se pueden enviar mensajes a @{handle}."
 
 #: social/conversations.py:133
-#, fuzzy
-#| msgid "Category not found"
 msgid "Conversation not found"
-msgstr "Categoría no encontrada"
+msgstr "Conversación no encontrada"
 
 #: social/conversations.py:171 social/conversations.py:232
-#, fuzzy
-#| msgid "Content cannot be empty."
 msgid "Message cannot be empty."
-msgstr "El contenido no puede estar vacío."
+msgstr "El mensaje no puede estar vacío."
 
 #: social/conversations.py:173
 msgid "Add at least one recipient."
-msgstr ""
+msgstr "Añade al menos un destinatario."
 
 #: social/templates/conversation.html:32
-#, fuzzy
-#| msgid "Mark all as read"
 msgid "Mark as unread"
-msgstr "marcar todo como leído"
+msgstr "Marcar como no leído"
 
 #: social/templates/conversation.html:41
-#, fuzzy
-#| msgid "Remove item"
 msgid "Remove from list"
-msgstr "eliminar elemento"
+msgstr "Quitar de la lista"
 
 #: social/templates/conversation.html:50
 msgid "Earlier messages"
-msgstr ""
+msgstr "Mensajes anteriores"
 
 #: social/templates/conversation.html:101
-#, fuzzy
-#| msgid "Write a review"
 msgid "Write a message"
-msgstr "Escribir una reseña"
+msgstr "Escribir un mensaje"
 
 #: social/templates/conversation.html:102
 #: social/templates/conversation_new.html:45
 msgid "Message"
-msgstr ""
+msgstr "Mensaje"
 
 #: social/templates/conversation.html:106
 #, python-format
-msgid "Pixelfed users do not receive messages sent to more than %(count)s people."
+msgid ""
+"Pixelfed users do not receive messages sent to more than %(count)s people."
 msgstr ""
+"Los usuarios de Pixelfed no reciben mensajes enviados a más de %(count)s "
+"personas."
 
 #: social/templates/conversation.html:111
 #: social/templates/conversation_new.html:50
 msgid "Send"
-msgstr ""
+msgstr "Enviar"
 
 #: social/templates/conversation_new.html:8
 #: social/templates/conversation_new.html:19
 #: social/templates/conversations.html:21
 #: social/templates/conversations.html:70
 msgid "New message"
-msgstr ""
+msgstr "Nuevo mensaje"
 
 #: social/templates/conversation_new.html:39
 #, python-format
-msgid "Separate people with spaces. Pixelfed users do not receive messages sent to more than %(count)s people."
+msgid ""
+"Separate people with spaces. Pixelfed users do not receive messages sent to "
+"more than %(count)s people."
 msgstr ""
+"Separa a las personas con espacios. Los usuarios de Pixelfed no reciben "
+"mensajes enviados a más de %(count)s personas."
 
 #: social/templates/conversation_new.html:49
-msgid "Only the people in a conversation can see its messages, but messages are not end-to-end encrypted."
+msgid ""
+"Only the people in a conversation can see its messages, but messages are not "
+"end-to-end encrypted."
 msgstr ""
+"Solo las personas de una conversación pueden ver sus mensajes, pero los "
+"mensajes no están cifrados de extremo a extremo."
 
 #: social/templates/conversations.html:45
 msgid "You:"
-msgstr ""
+msgstr "Tú:"
 
 #: social/templates/conversations.html:53
-#, fuzzy
-#| msgid "read"
 msgid "Unread"
-msgstr "leído"
+msgstr "Sin leer"
 
 #: social/templates/conversations.html:63
-#, fuzzy
-#| msgid "Other editions"
 msgid "Older conversations"
-msgstr "otras ediciones"
+msgstr "Conversaciones antiguas"
 
 #: social/templates/conversations.html:68
-msgid "No messages yet. Only the people in a conversation can see its messages, but messages are not end-to-end encrypted."
+msgid ""
+"No messages yet. Only the people in a conversation can see its messages, but "
+"messages are not end-to-end encrypted."
 msgstr ""
+"Aún no hay mensajes. Solo las personas de una conversación pueden ver sus "
+"mensajes, pero los mensajes no están cifrados de extremo a extremo."
 
 #: social/templates/event/mentioned.html:3
 msgid "sent you a message"
-msgstr ""
+msgstr "te envió un mensaje"
 
 #: social/templates/event/mentioned.html:4
-#, fuzzy
-#| msgid "Operational"
 msgid "Open conversation"
-msgstr "Operación"
+msgstr "Conversación abierta"
 
 #: social/conversations.py:254 social/templates/conversation.html:123
-#, fuzzy
-#| msgid "You may not be able to undo this operation."
 msgid "You cannot send messages in this conversation."
-msgstr "Es posible que no puedas deshacer esta operación."
+msgstr "No puedes enviar mensajes en esta conversación."
 
 #: common/templates/_sidebar.html:80 common/templates/_sidebar.html:85
 #, python-format
@@ -11188,6 +11239,28 @@ msgstr "Publicar una copia"
 msgid "Are you sure to delete this note and its post?"
 msgstr "¿Seguro que quieres eliminar esta nota y su publicación?"
 
+#: social/templates/_converted_object_card.html:11
+msgid "Duration"
+msgstr "Duración"
+
+#: social/templates/_converted_object_card.html:29
+msgid "Time"
+msgstr "Tiempo"
+
+#: social/templates/_converted_object_card.html:44
+#: social/templates/_converted_object_card.html:52
+msgid "Location"
+msgstr "Ubicación"
+
+#: social/templates/_converted_object_card.html:47
+msgid "Online"
+msgstr "En línea"
+
+#: social/templates/_converted_object_card.html:66
+msgctxt "posted in a community"
+msgid "in"
+msgstr "en"
+
 #: catalog/models/common.py:47 catalog/models/common.py:126
 msgid "BookWyrm"
 msgstr "BookWyrm"
@@ -11199,6 +11272,11 @@ msgstr "Grupos"
 #: journal/templates/user_follow_list_items.html:22
 msgid "Group"
 msgstr "Grupo"
+
+#: social/templates/_event_post.html:18
+msgctxt "a post in a group"
+msgid "posted in"
+msgstr "publicado en"
 
 #: journal/templates/wrapped.html:9 journal/templates/wrapped.html:18
 #, python-format
