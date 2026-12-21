@@ -5577,7 +5577,7 @@ msgstr "Métodos de inicio de sesión"
 #: users/templates/users/account.html:45 users/templates/users/account.html:55
 #: users/templates/users/login.html:62
 msgid "Email"
-msgstr ""
+msgstr "Correo electrónico"
 
 #: common/views_manage.py:822
 msgid "Data import"
@@ -7057,7 +7057,7 @@ msgstr "¿Impulsar esta publicación?"
 
 #: journal/templates/action_boost_post.html:10 mastodon/models/mastodon.py:724
 msgid "Boost"
-msgstr ""
+msgstr "Impulsar"
 
 #: journal/templates/action_delete_post.html:7
 msgid "Are you sure to delete this post and the mark or note related with it?"
@@ -7734,26 +7734,33 @@ msgstr "Etiqueta actualizada."
 
 #: mastodon/models/common.py:31
 msgid "Mastodon"
-msgstr ""
+msgstr "Mastodon"
 
 #: mastodon/models/common.py:32 users/templates/users/login.html:101
 msgid "Threads"
-msgstr ""
+msgstr "Threads"
 
 #: mastodon/models/common.py:33
 msgid "Bluesky"
-msgstr ""
+msgstr "Bluesky"
 
 #: mastodon/models/email.py:87
 msgid ""
 "\n"
 "\n"
-"If you did not mean to register or login, please ignore this email. If you are concerned with your account security, please change the email linked with your account, or contact us."
+"If you did not mean to register or login, please ignore this email. If you "
+"are concerned with your account security, please change the email linked "
+"with your account, or contact us."
 msgstr ""
+"\n"
+"\n"
+"Si no pretendía registrarse o iniciar sesión, ignore este correo "
+"electrónico. Si le preocupa la seguridad de su cuenta, cambie el correo "
+"electrónico vinculado a su cuenta o póngase en contacto con nosotros."
 
 #: mastodon/models/email.py:92 mastodon/models/email.py:97
 msgid "Verification Code"
-msgstr ""
+msgstr "Código de verificación"
 
 #: mastodon/models/email.py:94
 #, python-brace-format
@@ -7762,6 +7769,9 @@ msgid ""
 "\n"
 "{code}"
 msgstr ""
+"Use este código para verificar su dirección de correo electrónico {email}\n"
+"\n"
+"{code}"
 
 #: mastodon/models/email.py:98
 #, python-brace-format
@@ -7770,71 +7780,84 @@ msgid ""
 "\n"
 "{code}"
 msgstr ""
+"Use este código para iniciar sesión como {email}\n"
+"\n"
+"{code}"
 
 #: mastodon/models/email.py:102 users/templates/users/captcha.html:13
 #: users/templates/users/captcha_solved.html:9
 #: users/templates/users/login.html:20 users/templates/users/register.html:9
 #: users/templates/users/welcome.html:10
 msgid "Register"
-msgstr ""
+msgstr "Registrarse"
 
 #: mastodon/models/email.py:104
 #, python-brace-format
 msgid ""
 "There is no account registered with this email address yet: {email}\n"
 "\n"
-"If you already have an account with us, just login and add this email to you account.\n"
+"If you already have an account with us, just login and add this email to you "
+"account.\n"
 "\n"
-"If you prefer to register a new account with this email, please use this verification code: {code}"
+"If you prefer to register a new account with this email, please use this "
+"verification code: {code}"
 msgstr ""
+"Todavía no hay ninguna cuenta registrada con esta dirección de correo "
+"electrónico: {email}\n"
+"\n"
+"Si ya tiene una cuenta con nosotros, simplemente inicie sesión y añada este "
+"correo electrónico a su cuenta.\n"
+"\n"
+"Si prefiere registrar una cuenta nueva con este correo electrónico, utilice "
+"este código de verificación: {code}"
 
 #: mastodon/models/mastodon.py:588
 msgid "site domain name"
-msgstr ""
+msgstr "nombre de dominio del sitio"
 
 #: mastodon/models/mastodon.py:589
 msgid "domain for api call"
-msgstr ""
+msgstr "dominio para llamadas a la API"
 
 #: mastodon/models/mastodon.py:590
 msgid "type and verion"
-msgstr ""
+msgstr "tipo y versión"
 
 #: mastodon/models/mastodon.py:591
 msgid "in-site app id"
-msgstr ""
+msgstr "id de aplicación in-site"
 
 #: mastodon/models/mastodon.py:592
 msgid "client id"
-msgstr ""
+msgstr "id de cliente"
 
 #: mastodon/models/mastodon.py:593
 msgid "client secret"
-msgstr ""
+msgstr "secreto de cliente"
 
 #: mastodon/models/mastodon.py:594
 msgid "vapid key"
-msgstr ""
+msgstr "clave vapid"
 
 #: mastodon/models/mastodon.py:596
 msgid "0: unicode moon; 1: custom emoji"
-msgstr ""
+msgstr "0: luna unicode; 1: emoji personalizado"
 
 #: mastodon/models/mastodon.py:599
 msgid "max toot len"
-msgstr ""
+msgstr "longitud máx. de toot"
 
 #: mastodon/models/mastodon.py:725
 msgid "New Post"
-msgstr ""
+msgstr "Nueva publicación"
 
 #: mastodon/views/bluesky.py:32 mastodon/views/bluesky.py:93
 msgid "Bluesky login is disabled."
-msgstr ""
+msgstr "El inicio de sesión de Bluesky está deshabilitado."
 
 #: mastodon/views/threads.py:31 mastodon/views/threads.py:56
 msgid "Threads login is disabled."
-msgstr ""
+msgstr "El inicio de sesión de Threads está deshabilitado."
 
 #: mastodon/views/bluesky.py:47 mastodon/views/bluesky.py:59
 #: mastodon/views/bluesky.py:65 mastodon/views/bluesky.py:98
@@ -7846,17 +7869,17 @@ msgstr ""
 #: mastodon/views/threads.py:71 users/views/account.py:278
 #: users/views/account.py:397
 msgid "Authentication failed"
-msgstr ""
+msgstr "Error de autenticación"
 
 #: mastodon/views/bluesky.py:47 mastodon/views/common.py:103
 msgid "Identity not found."
-msgstr ""
+msgstr "Identidad no encontrada."
 
 #: mastodon/views/bluesky.py:53 mastodon/views/email.py:35
 #: mastodon/views/mastodon.py:36 mastodon/views/threads.py:31
 #: users/templates/users/login.html:6 users/views/webauthn.py:142
 msgid "Security check failed. Please try again."
-msgstr ""
+msgstr "Error en la comprobación de seguridad. Inténtelo de nuevo."
 
 #: mastodon/views/bluesky.py:60 mastodon/views/email.py:74
 msgid "Too many attempts, please try again later."
@@ -7864,137 +7887,142 @@ msgstr "Demasiados intentos, inténtalo de nuevo más tarde."
 
 #: mastodon/views/bluesky.py:65
 msgid "ATProto handle is required."
-msgstr ""
+msgstr "El identificador de ATProto es obligatorio."
 
 #: mastodon/views/bluesky.py:84
 msgid "Error connecting to your ATProto server"
-msgstr ""
+msgstr "Error al conectar con tu servidor de ATProto"
 
 #: mastodon/views/bluesky.py:107
 msgid "Invalid response from ATProto authorization server."
-msgstr ""
+msgstr "Respuesta no válida del servidor de autorización de ATProto."
 
 #: mastodon/views/bluesky.py:112
 msgid "Invalid account data from Bluesky."
-msgstr ""
+msgstr "Datos de cuenta no válidos de Bluesky."
 
 #: mastodon/views/common.py:36 mastodon/views/common.py:107
 msgid "Invalid user."
-msgstr ""
+msgstr "Usuario no válido."
 
 #: mastodon/views/common.py:52 users/views/account.py:438
 msgid "Registration failed"
-msgstr ""
+msgstr "Error en el registro"
 
 #: mastodon/views/common.py:52
 msgid "User already logged in."
-msgstr ""
+msgstr "El usuario ya ha iniciado sesión."
 
 #: mastodon/views/common.py:70
 #, python-brace-format
 msgid "Continue login as {handle}."
-msgstr ""
+msgstr "Continuar el inicio de sesión como {handle}."
 
 #: mastodon/views/common.py:76
 msgid "Unable to update login information"
-msgstr ""
+msgstr "No se pudo actualizar la información de inicio de sesión"
 
 #: mastodon/views/common.py:77
 #, python-brace-format
 msgid "Identity {handle} in use by a different user."
-msgstr ""
+msgstr "La identidad {handle} está en uso por otro usuario."
 
 #: mastodon/views/common.py:93
 #, python-brace-format
 msgid "Login information updated as {handle}."
-msgstr ""
+msgstr "La información de inicio de sesión se ha actualizado como {handle}."
 
 #: mastodon/views/common.py:103 mastodon/views/common.py:107
 #: mastodon/views/common.py:116
 msgid "Disconnect identity failed"
-msgstr ""
+msgstr "Error al desconectar la identidad"
 
 #: mastodon/views/common.py:117
 msgid "You cannot disconnect last login identity."
-msgstr ""
+msgstr "No puedes desconectar la última identidad de inicio de sesión."
 
 #: mastodon/views/common.py:126
 #, python-brace-format
 msgid "Login information about {handle} has been removed."
-msgstr ""
+msgstr "Se ha eliminado la información de inicio de sesión sobre {handle}."
 
 #: mastodon/views/email.py:39
 msgid "Invalid email address"
-msgstr ""
+msgstr "Dirección de correo electrónico no válida"
 
 #: mastodon/views/email.py:46
 msgid "Unable to register with this email address"
-msgstr ""
+msgstr "No se puede registrar con esta dirección de correo electrónico"
 
 #: mastodon/views/email.py:47
 msgid "Please use a different email address."
-msgstr ""
+msgstr "Usa otra dirección de correo electrónico."
 
 #: mastodon/views/email.py:54
 msgid "Verification"
-msgstr ""
+msgstr "Verificación"
 
 #: mastodon/views/email.py:56 users/templates/users/verify.html:20
 msgid "Verification email is being sent, please check your inbox."
 msgstr ""
+"Se está enviando el correo de verificación; revisa tu bandeja de entrada."
 
 #: mastodon/views/email.py:88
 msgid "Invalid verification code"
-msgstr ""
+msgstr "Código de verificación no válido"
 
 #: mastodon/views/mastodon.py:25 mastodon/views/mastodon.py:57
 msgid "Mastodon login is disabled."
-msgstr ""
+msgstr "El inicio de sesión de Mastodon está desactivado."
 
 #: mastodon/views/mastodon.py:28
 msgid "Missing instance domain"
-msgstr ""
+msgstr "Falta el dominio de la instancia"
 
 #: mastodon/views/mastodon.py:46
 msgid "Error connecting to instance"
-msgstr ""
+msgstr "Error al conectar con la instancia"
 
 #: mastodon/views/mastodon.py:63
 msgid "Invalid response from Fediverse instance."
-msgstr ""
+msgstr "Respuesta no válida de la instancia de Fediverso."
 
 #: mastodon/views/mastodon.py:71 mastodon/views/threads.py:66
 msgid "Invalid OAuth state. Please try again."
-msgstr ""
+msgstr "Estado OAuth no válido. Inténtalo de nuevo."
 
 #: mastodon/views/mastodon.py:78
 msgid "Invalid cookie data."
-msgstr ""
+msgstr "Datos de cookie no válidos."
 
 #: mastodon/views/mastodon.py:83
 msgid "Invalid instance domain"
-msgstr ""
+msgstr "Dominio de instancia no válido"
 
 #: mastodon/views/mastodon.py:88
 msgid "Invalid token from Fediverse instance."
-msgstr ""
+msgstr "Token no válido de la instancia de Fediverso."
 
 #: mastodon/views/mastodon.py:95
 msgid "Invalid account data from Fediverse instance."
-msgstr ""
+msgstr "Datos de cuenta no válidos de la instancia de Fediverso."
 
 #: mastodon/views/threads.py:71
 msgid "Invalid account data from Threads."
-msgstr ""
+msgstr "Datos de cuenta no válidos de Threads."
 
 #: mastodon/views/threads.py:149
 msgid "Data deletion completed"
-msgstr ""
+msgstr "Eliminación de datos completada"
 
 #: mastodon/views/threads.py:151
 #, python-brace-format
-msgid "Data linked to your Threads account has been deleted. Confirmation code: {code}"
+msgid ""
+"Data linked to your Threads account has been deleted. Confirmation code: "
+"{code}"
 msgstr ""
+"Se han eliminado los datos vinculados a tu cuenta de Threads. Código de "
+"confirmación: {code}"
 
 #: social/templates/_article_teaser.html:10
 #, python-format
@@ -11234,6 +11262,41 @@ msgstr "Hacer pública"
 #: journal/templates/mark.html:131
 msgid "Post a copy"
 msgstr "Publicar una copia"
+
+#: mastodon/models/mastodon.py:148
+#, python-brace-format
+msgid "Unable to search the post on {domain}: {error}"
+msgstr "No se pudo buscar la publicación en {domain}: {error}"
+
+#: mastodon/models/mastodon.py:162
+#, python-brace-format
+msgid "{domain} returned a different post."
+msgstr "{domain} devolvió una publicación diferente."
+
+#: mastodon/models/mastodon.py:181 mastodon/models/mastodon.py:190
+#, python-brace-format
+msgid "Unable to boost the post on {domain}: {error}"
+msgstr "No se pudo impulsar la publicación en {domain}: {error}"
+
+#: mastodon/models/mastodon.py:187
+#, python-brace-format
+msgid "Post not found on {domain}."
+msgstr "No se encontró la publicación en {domain}."
+
+#: mastodon/models/mastodon.py:1083
+#, python-brace-format
+msgid "{domain} returned an unexpected response."
+msgstr "{domain} devolvió una respuesta inesperada."
+
+#: mastodon/models/mastodon.py:1091
+#, python-brace-format
+msgid "Unable to post to {domain}: {error}"
+msgstr "No se pudo publicar en {domain}: {error}"
+
+#: mastodon/models/mastodon.py:1096
+#, python-brace-format
+msgid "Unable to connect to {domain}."
+msgstr "No se pudo conectar con {domain}."
 
 #: journal/templates/action_delete_post.html:7
 msgid "Are you sure to delete this note and its post?"
