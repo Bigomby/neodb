@@ -4618,7 +4618,7 @@ msgstr "Catálogo"
 
 #: common/views_manage.py:41
 msgid "API keys"
-msgstr ""
+msgstr "Claves de API"
 
 #: common/views_manage.py:42
 msgid "Downloader"
@@ -4627,11 +4627,11 @@ msgstr "Descargador"
 #: common/views_manage.py:43 common/views_manage.py:382
 #: users/templates/users/steam_import.html:113
 msgid "Advanced"
-msgstr ""
+msgstr "Avanzado"
 
 #: common/views_manage.py:44
 msgid "Environment"
-msgstr ""
+msgstr "Entorno"
 
 #: common/views_manage.py:281
 msgid "Invalid value."
@@ -4639,15 +4639,15 @@ msgstr "Valor no válido."
 
 #: common/views_manage.py:285
 msgid "Invalid configuration. Please check your input."
-msgstr ""
+msgstr "Configuración no válida. Revise los datos introducidos."
 
 #: common/views_manage.py:290
 msgid "Settings have been saved."
-msgstr ""
+msgstr "La configuración se ha guardado."
 
 #: common/views_manage.py:310
 msgid "Site name"
-msgstr ""
+msgstr "Nombre del sitio"
 
 #: common/views_manage.py:313
 msgid "Site description"
@@ -4656,38 +4656,39 @@ msgstr "Descripción del sitio"
 #: common/views_manage.py:314
 msgid "Short description shown in metadata and about page."
 msgstr ""
+"Descripción breve que se muestra en los metadatos y en la página Acerca de."
 
 #: common/views_manage.py:317
 msgid "Site logo URL"
-msgstr ""
+msgstr "URL del logotipo del sitio"
 
 #: common/views_manage.py:318
 msgid "URL path to the site logo image."
-msgstr ""
+msgstr "Ruta URL de la imagen del logotipo del sitio."
 
 #: common/views_manage.py:321
 msgid "Site icon URL"
-msgstr ""
+msgstr "URL del icono del sitio"
 
 #: common/views_manage.py:322
 msgid "URL path to the site icon/favicon."
-msgstr ""
+msgstr "Ruta URL del icono/favicon del sitio."
 
 #: common/views_manage.py:325
 msgid "Default user avatar URL"
-msgstr ""
+msgstr "URL del avatar predeterminado del usuario"
 
 #: common/views_manage.py:326
 msgid "URL path to the default user avatar."
-msgstr ""
+msgstr "Ruta URL del avatar predeterminado del usuario."
 
 #: common/views_manage.py:329
 msgid "Site color theme"
-msgstr ""
+msgstr "Tema de color del sitio"
 
 #: common/views_manage.py:330
 msgid "PicoCSS color theme."
-msgstr ""
+msgstr "Tema de color de PicoCSS."
 
 #: common/views_manage.py:355
 msgid "Site introduction"
@@ -4695,63 +4696,79 @@ msgstr "Presentación del sitio"
 
 #: common/views_manage.py:356
 msgid "URL path for the intro/welcome sidebar page."
-msgstr ""
+msgstr "Ruta URL de la página de introducción/bienvenida de la barra lateral."
 
 #: common/views_manage.py:359
 msgid "Custom HTML head"
-msgstr ""
+msgstr "Cabecera HTML personalizada"
 
 #: common/views_manage.py:360
 msgid "Extra HTML injected into the <head> of all pages."
-msgstr ""
+msgstr "HTML adicional inyectado en el <head> de todas las páginas."
 
 #: common/views_manage.py:364
 msgid "Footer links"
-msgstr ""
+msgstr "Enlaces del pie de página"
 
 #: common/views_manage.py:365
 msgid "Link title mapped to URL."
-msgstr ""
+msgstr "Título del enlace asociado a la URL."
 
 #: common/views_manage.py:394
 msgid "Minimum marks for Discover"
-msgstr ""
+msgstr "Registros mínimos para Descubrir"
 
 #: common/views_manage.py:396
 msgid "Number of marks required for an item to appear in discover."
 msgstr ""
+"Número de registros necesarios para que un elemento aparezca en Descubrir."
 
 #: common/views_manage.py:401
 msgid "Spotlight window (days)"
-msgstr ""
+msgstr "Ventana de destacados (días)"
 
 #: common/views_manage.py:403
-msgid "How many days of marks the spotlight ranks items by, and the number each spotlight card shows."
+msgid ""
+"How many days of marks the spotlight ranks items by, and the number each "
+"spotlight card shows."
 msgstr ""
+"Cuántos días de registros se usan para clasificar los elementos en "
+"destacados y cuántos muestra cada tarjeta de destacados."
 
 #: common/views_manage.py:409
 msgid "Update interval (minutes)"
-msgstr ""
+msgstr "Intervalo de actualización (minutos)"
 
 #: common/views_manage.py:410
 msgid "How often to refresh the popular items list."
-msgstr ""
+msgstr "Con qué frecuencia se actualiza la lista de elementos populares."
 
 #: common/views_manage.py:414
 msgid "Filter by preferred languages"
-msgstr ""
+msgstr "Filtrar por idiomas preferidos"
 
 #: common/views_manage.py:415
 msgid "Only show items with titles in the preferred languages."
-msgstr ""
+msgstr "Mostrar solo elementos con títulos en los idiomas preferidos."
 
 #: common/views_manage.py:418
 msgid "Filter by member languages"
 msgstr "Filtrar por idiomas de los miembros"
 
 #: common/views_manage.py:420
-msgid "Let members pick catalog languages in their preferences. Trending, spotlight and For you then show them only items with a title or an original language in those languages. More like this, items from people they follow, and items without a known language are not filtered. With the option above also on, trending and spotlight hold only the preferred languages to begin with."
+msgid ""
+"Let members pick catalog languages in their preferences. Trending, spotlight "
+"and For you then show them only items with a title or an original language "
+"in those languages. More like this, items from people they follow, and items "
+"without a known language are not filtered. With the option above also on, "
+"trending and spotlight hold only the preferred languages to begin with."
 msgstr ""
+"Permite que los miembros elijan los idiomas del catálogo en sus "
+"preferencias. Tendencias, destacados y Para ti les mostrarán entonces solo "
+"elementos con un título o un idioma original en esos idiomas. Más como esto, "
+"los elementos de personas a las que siguen y los elementos sin un idioma "
+"conocido no se filtran. Si la opción anterior también está activada, "
+"tendencias y destacados ya contienen solo los idiomas preferidos de entrada."
 
 #: common/views_manage.py:418
 msgid "Show local only"
@@ -4760,6 +4777,7 @@ msgstr "Mostrar solo contenido local"
 #: common/views_manage.py:420
 msgid "Only show items marked by local users, not the entire network."
 msgstr ""
+"Mostrar solo elementos registrados por usuarios locales, no de toda la red."
 
 #: common/views_manage.py:424
 msgid "Show popular posts"
@@ -4767,7 +4785,7 @@ msgstr "Mostrar publicaciones populares"
 
 #: common/views_manage.py:425
 msgid "Show popular public posts instead of recent ones."
-msgstr ""
+msgstr "Mostrar publicaciones públicas populares en lugar de las recientes."
 
 #: common/views_manage.py:428
 msgid "Show popular tags"
@@ -4775,39 +4793,58 @@ msgstr "Mostrar etiquetas populares"
 
 #: common/views_manage.py:429
 msgid "Show popular public tags on the discover page."
-msgstr ""
+msgstr "Mostrar etiquetas públicas populares en la página de descubrimiento."
 
 #: common/views_manage.py:432
 msgid "Show verified podcasts"
 msgstr "Mostrar podcasts verificados"
 
 #: common/views_manage.py:434
-msgid "Show a shelf of recent episodes from podcasts with a verified creator on the discover page."
+msgid ""
+"Show a shelf of recent episodes from podcasts with a verified creator on the "
+"discover page."
 msgstr ""
+"Mostrar un estante de episodios recientes de pódcasts con un creador "
+"verificado en la página de descubrimiento."
 
 #: common/views_manage.py:439
 msgid "Include fediverse posts in trends"
-msgstr ""
+msgstr "Incluir publicaciones del fediverso en las tendencias"
 
 #: common/views_manage.py:441
-msgid "Add popular public posts from this and other servers to the trending posts API, ranked by recent likes and boosts seen by this site."
+msgid ""
+"Add popular public posts from this and other servers to the trending posts "
+"API, ranked by recent likes and boosts seen by this site."
 msgstr ""
+"Añadir publicaciones públicas populares de este y otros servidores a la API "
+"de publicaciones en tendencia, clasificadas por los «me gusta» e impulsos "
+"recientes vistos por este sitio."
 
 #: common/views_manage.py:447
 msgid "Exclude posts from"
-msgstr ""
+msgstr "Excluir publicaciones de"
 
 #: common/views_manage.py:449
-msgid "Accounts (@user@domain) or domains, one per line. Their posts never appear in popular posts or trends, and their marks and collections are left out of discover and recommendations."
+msgid ""
+"Accounts (@user@domain) or domains, one per line. Their posts never appear "
+"in popular posts or trends, and their marks and collections are left out of "
+"discover and recommendations."
 msgstr ""
+"Cuentas (@user@domain) o dominios, uno por línea. Sus publicaciones nunca "
+"aparecen en publicaciones populares ni en tendencias, y sus registros y "
+"colecciones quedan excluidos de Descubrir y de las recomendaciones."
 
 #: common/views_manage.py:474
 msgid "Show world timeline"
 msgstr "Mostrar línea temporal global"
 
 #: common/views_manage.py:476
-msgid "Offer a tab with public posts from this site and every server it federates with."
+msgid ""
+"Offer a tab with public posts from this site and every server it federates "
+"with."
 msgstr ""
+"Ofrecer una pestaña con publicaciones públicas de este sitio y de todos los "
+"servidores con los que federa."
 
 #: common/views_manage.py:481
 msgid "Show local timeline"
@@ -4815,7 +4852,7 @@ msgstr "Mostrar línea temporal local"
 
 #: common/views_manage.py:482
 msgid "Offer a tab with public posts from this site only."
-msgstr ""
+msgstr "Ofrecer una pestaña con publicaciones públicas solo de este sitio."
 
 #: common/views_manage.py:486
 msgid "Timelines"
@@ -4823,293 +4860,408 @@ msgstr "Líneas temporales"
 
 #: common/views_manage.py:514
 msgid "Enable recommendations"
-msgstr ""
+msgstr "Activar recomendaciones"
 
 #: common/views_manage.py:516
-msgid "Master switch. When off, all recommendation surfaces are hidden and the cron jobs are not scheduled."
+msgid ""
+"Master switch. When off, all recommendation surfaces are hidden and the cron "
+"jobs are not scheduled."
 msgstr ""
+"Interruptor principal. Cuando está desactivado, todas las superficies de "
+"recomendaciones se ocultan y las tareas cron no se programan."
 
 #: common/views_manage.py:521
 msgid "Source item mark threshold"
-msgstr ""
+msgstr "Umbral de registros del elemento de origen"
 
 #: common/views_manage.py:523
-msgid "Minimum public marks an item needs before similarity rows are built for it."
+msgid ""
+"Minimum public marks an item needs before similarity rows are built for it."
 msgstr ""
+"Número mínimo de registros públicos que necesita un elemento para que se "
+"generen las filas de similitud."
 
 #: common/views_manage.py:529
 msgid "Target item mark threshold"
-msgstr ""
+msgstr "Umbral de registros del elemento de destino"
 
 #: common/views_manage.py:531
-msgid "Minimum public marks an item needs to be eligible as a recommendation target."
+msgid ""
+"Minimum public marks an item needs to be eligible as a recommendation target."
 msgstr ""
+"Número mínimo de registros públicos que necesita un elemento para poder ser "
+"candidato a recomendación."
 
 #: common/views_manage.py:537
 msgid "Top-K similar items per source"
-msgstr ""
+msgstr "Top-K de elementos similares por origen"
 
 #: common/views_manage.py:538
 msgid "Number of similar items stored per source item."
-msgstr ""
+msgstr "Número de elementos similares almacenados por elemento de origen."
 
 #: common/views_manage.py:542
 msgid "Top-N recommendations per user"
-msgstr ""
+msgstr "Recomendaciones Top-N por usuario"
 
 #: common/views_manage.py:543
 msgid "Number of personalised rows stored per user."
-msgstr ""
+msgstr "Número de filas personalizadas almacenadas por usuario."
 
 #: common/views_manage.py:547
 msgid "Dampen heavy shelvers"
-msgstr ""
+msgstr "Atenuar a los usuarios que registran en exceso"
 
 #: common/views_manage.py:549
-msgid "Weight each user's contribution by 1/sqrt(n_marks) to neutralise mega-shelvers in similarity scoring."
+msgid ""
+"Weight each user's contribution by 1/sqrt(n_marks) to neutralise mega-"
+"shelvers in similarity scoring."
 msgstr ""
+"Ponderar la contribución de cada usuario por 1/sqrt(n_marks) para "
+"neutralizar a los usuarios que registran en exceso en la puntuación de "
+"similitud."
 
 #: common/views_manage.py:554
 msgid "Per-user mark cap (training)"
-msgstr ""
+msgstr "Límite de registros por usuario (entrenamiento)"
 
 #: common/views_manage.py:556
-msgid "Truncate each user's contribution to their N most recent marks when building the similarity matrix."
+msgid ""
+"Truncate each user's contribution to their N most recent marks when building "
+"the similarity matrix."
 msgstr ""
+"Truncar la contribución de cada usuario a sus N registros más recientes al "
+"crear la matriz de similitud."
 
 #: common/views_manage.py:562
 msgid "Active-user window (days)"
-msgstr ""
+msgstr "Ventana de usuarios activos (días)"
 
 #: common/views_manage.py:578
-msgid "Refresh personalised recommendations for users with at least one mark in the last N days."
+msgid ""
+"Refresh personalised recommendations for users with at least one mark in the "
+"last N days."
 msgstr ""
+"Actualizar las recomendaciones personalizadas de los usuarios con al menos "
+"un registro en los últimos N días."
 
 #: common/views_manage.py:570
 msgid "Per-user seed cap (serving)"
-msgstr ""
+msgstr "Límite de semillas por usuario (servicio)"
 
 #: common/views_manage.py:572
-msgid "Number of recent marks used as seeds when scoring personalised recommendations for one user."
+msgid ""
+"Number of recent marks used as seeds when scoring personalised "
+"recommendations for one user."
 msgstr ""
+"Número de registros recientes usados como semillas al puntuar "
+"recomendaciones personalizadas para un usuario."
 
 #: common/views_manage.py:578
 msgid "Lazy refresh TTL (days)"
-msgstr ""
+msgstr "TTL de actualización diferida (días)"
 
 #: common/views_manage.py:580
-msgid "How long cached on-demand recommendations are valid before the next request triggers a refresh."
+msgid ""
+"How long cached on-demand recommendations are valid before the next request "
+"triggers a refresh."
 msgstr ""
+"Tiempo durante el cual las recomendaciones en caché bajo demanda son válidas "
+"antes de que la siguiente solicitud active una actualización."
 
 #: common/views_manage.py:586
 msgid "Circles window (days)"
-msgstr ""
+msgstr "Ventana de círculos (días)"
 
 #: common/views_manage.py:588
-msgid "Look back N days when finding items recently marked by people the viewer follows."
+msgid ""
+"Look back N days when finding items recently marked by people the viewer "
+"follows."
 msgstr ""
+"Consultar los N días anteriores al buscar elementos registrados "
+"recientemente por personas a las que sigue quien visualiza."
 
 #: common/views_manage.py:594
 msgid "Similarity shrinkage"
-msgstr ""
+msgstr "Contracción de similitud"
 
 #: common/views_manage.py:596
 msgid "Item pairs shared by fewer users than this score lower. 0 turns it off."
 msgstr ""
+"Los pares de elementos compartidos por menos usuarios que este valor puntúan "
+"menos. 0 lo desactiva."
 
 #: common/views_manage.py:602
 msgid "Rating weight"
 msgstr "Peso de la puntuación"
 
 #: common/views_manage.py:604
-msgid "How much a rating above or below the user's own average raises or lowers the weight of a mark. 0 ignores ratings."
+msgid ""
+"How much a rating above or below the user's own average raises or lowers the "
+"weight of a mark. 0 ignores ratings."
 msgstr ""
+"Cuánto aumenta o reduce el peso de un registro una puntuación situada por "
+"encima o por debajo de la media del propio usuario. 0 ignora las "
+"puntuaciones."
 
 #: common/views_manage.py:611
 msgid "Review boost"
 msgstr "Impulso de reseñas"
 
 #: common/views_manage.py:613
-msgid "Extra weight for a mark when its owner also wrote a public review of the item."
+msgid ""
+"Extra weight for a mark when its owner also wrote a public review of the "
+"item."
 msgstr ""
+"Peso adicional para un registro cuando su autor también ha escrito una "
+"reseña pública del elemento."
 
 #: common/views_manage.py:620
 msgid "Comment and note boost"
 msgstr "Impulso de comentarios y notas"
 
 #: common/views_manage.py:622
-msgid "Extra weight for a mark for each of a public comment and a public note by its owner on the item. A mark weighs at most twice a plain mark."
+msgid ""
+"Extra weight for a mark for each of a public comment and a public note by "
+"its owner on the item. A mark weighs at most twice a plain mark."
 msgstr ""
+"Peso adicional de un registro por cada comentario público y cada nota "
+"pública de su propietario sobre el elemento. Un registro pesa como máximo el "
+"doble que un registro simple."
 
 #: common/views_manage.py:630
 msgid "Feature item cap"
 msgstr "Límite de elementos por característica"
 
 #: common/views_manage.py:632
-msgid "Tags, collections and credits shared by more items than this are too broad to link items and are ignored."
+msgid ""
+"Tags, collections and credits shared by more items than this are too broad "
+"to link items and are ignored."
 msgstr ""
+"Las etiquetas, colecciones y créditos compartidos por más elementos que este "
+"valor son demasiado amplios para vincular elementos y se ignoran."
 
 #: common/views_manage.py:653
-#, fuzzy
-#| msgid "Featured tag"
 msgid "Feature shrinkage"
-msgstr "Etiqueta destacada"
+msgstr "Atenuación de características"
 
 #: common/views_manage.py:655
-msgid "Items sharing fewer tags, collections or credits than this score lower. 0 turns it off. Applies from the next similarity build."
+msgid ""
+"Items sharing fewer tags, collections or credits than this score lower. 0 "
+"turns it off. Applies from the next similarity build."
 msgstr ""
+"Los elementos que comparten menos etiquetas, colecciones o créditos que este "
+"valor obtienen una puntuación menor. 0 lo desactiva. Se aplica a partir de "
+"la siguiente compilación de similitud."
 
 #: common/views_manage.py:662
-#, fuzzy
-#| msgid "Collection weight"
 msgid "Collection item cap"
-msgstr "Peso de las colecciones"
+msgstr "Máximo de elementos por colección"
 
 #: common/views_manage.py:664
-msgid "Collections with more items than this are too broad to link items and are ignored. 0 uses the feature item cap."
+msgid ""
+"Collections with more items than this are too broad to link items and are "
+"ignored. 0 uses the feature item cap."
 msgstr ""
+"Las colecciones con más elementos que este valor son demasiado amplias para "
+"vincular elementos y se ignoran. 0 usa el límite de elementos de la "
+"funcionalidad."
 
 #: common/views_manage.py:638
 msgid "Tag weight"
 msgstr "Peso de las etiquetas"
 
 #: common/views_manage.py:640
-msgid "Weight of shared public tags in similar items, relative to shared marks at 1."
+msgid ""
+"Weight of shared public tags in similar items, relative to shared marks at 1."
 msgstr ""
+"Peso de las etiquetas públicas compartidas en elementos similares, en "
+"relación con los registros compartidos en 1."
 
 #: common/views_manage.py:646
 msgid "Collection weight"
 msgstr "Peso de las colecciones"
 
 #: common/views_manage.py:648
-msgid "Weight of shared public collections in similar items, relative to shared marks at 1."
+msgid ""
+"Weight of shared public collections in similar items, relative to shared "
+"marks at 1."
 msgstr ""
+"Peso de las colecciones públicas compartidas al calcular elementos "
+"similares, tomando como 1 el de los registros compartidos."
 
 #: common/views_manage.py:654
 msgid "Credit weight"
-msgstr ""
+msgstr "Peso de los créditos"
 
 #: common/views_manage.py:656
-msgid "Weight of shared creators, such as authors, directors and actors, in similar items, relative to shared marks at 1."
+msgid ""
+"Weight of shared creators, such as authors, directors and actors, in similar "
+"items, relative to shared marks at 1."
 msgstr ""
+"Peso de los creadores compartidos, como autores, directores y actores, en "
+"elementos similares, en relación con los registros compartidos en 1."
 
 #: common/views_manage.py:676
 msgid "Low rating gap"
-msgstr ""
+msgstr "Diferencia de valoración baja"
 
 #: common/views_manage.py:678
-msgid "A mark rated this far below the user's own average counts against its similar items instead of for them."
+msgid ""
+"A mark rated this far below the user's own average counts against its "
+"similar items instead of for them."
 msgstr ""
+"Un registro valorado esta distancia por debajo de la media del propio "
+"usuario cuenta en contra de sus elementos similares en lugar de a favor de "
+"ellos."
 
 #: common/views_manage.py:684
-#, fuzzy
-#| msgid "Rating weight"
 msgid "Negative signal weight"
-msgstr "Peso de la puntuación"
+msgstr "Peso de la señal negativa"
 
 #: common/views_manage.py:686
-msgid "How strongly items similar to low-rated, dropped or dismissed items are pushed down. 0 turns it off."
+msgid ""
+"How strongly items similar to low-rated, dropped or dismissed items are "
+"pushed down. 0 turns it off."
 msgstr ""
+"Con qué fuerza se penalizan los elementos similares a elementos mal "
+"valorados, abandonados o descartados. 0 lo desactiva."
 
 #: common/views_manage.py:692
 msgid "Seed half-life (days)"
-msgstr ""
+msgstr "Semivida de la semilla (días)"
 
 #: common/views_manage.py:694
-msgid "A mark this old counts half as much as a new one, and never less than a quarter. 0 turns it off."
+msgid ""
+"A mark this old counts half as much as a new one, and never less than a "
+"quarter. 0 turns it off."
 msgstr ""
+"Un registro con esta antigüedad cuenta la mitad que uno nuevo y nunca menos "
+"de una cuarta parte. 0 lo desactiva."
 
 #: common/views_manage.py:700
-#, fuzzy
-#| msgid "Recommendations"
 msgid "Recommendations per seed"
-msgstr "Recomendaciones"
+msgstr "Recomendaciones por elemento de partida"
 
 #: common/views_manage.py:702
-msgid "At most this many recommendations led by the same mark come before the rest. 0 turns it off."
+msgid ""
+"At most this many recommendations led by the same mark come before the rest. "
+"0 turns it off."
 msgstr ""
+"Como máximo, este número de recomendaciones lideradas por el mismo registro "
+"aparece antes que el resto. 0 lo desactiva."
 
 #: common/views_manage.py:726
 msgid "Group editions and seasons"
-msgstr ""
+msgstr "Agrupar ediciones y temporadas"
 
 #: common/views_manage.py:728
-msgid "Recommend one edition of a work and one season of a show, and count marks on several of them as one."
+msgid ""
+"Recommend one edition of a work and one season of a show, and count marks on "
+"several of them as one."
 msgstr ""
+"Recomendar una edición de una obra y una temporada de una serie, y contar "
+"los registros en varias de ellas como uno solo."
 
 #: common/views_manage.py:733
-#, fuzzy
-#| msgid "Divehi"
 msgid "Diversity"
-msgstr "Maldivo"
+msgstr "Diversidad"
 
 #: common/views_manage.py:735
-msgid "How strongly a recommendation similar to a better one in the same category is pushed down, so that the list varies more. 0 turns it off."
+msgid ""
+"How strongly a recommendation similar to a better one in the same category "
+"is pushed down, so that the list varies more. 0 turns it off."
 msgstr ""
+"Con qué fuerza se penaliza una recomendación similar a otra mejor de la "
+"misma categoría, para que la lista varíe más. 0 lo desactiva."
 
 #: common/views_manage.py:743
 msgid "Extra seed decay"
-msgstr ""
+msgstr "Decaimiento adicional de la semilla"
 
 #: common/views_manage.py:745
-msgid "Each further mark that leads to the same recommendation adds this share of the previous one. 1 adds them in full."
+msgid ""
+"Each further mark that leads to the same recommendation adds this share of "
+"the previous one. 1 adds them in full."
 msgstr ""
+"Cada registro adicional que conduce a la misma recomendación añade esta "
+"proporción del anterior. 1 los añade en su totalidad."
 
 #: common/views_manage.py:752
-#, fuzzy
-#| msgid "Rating weight"
 msgid "Cap negative signals"
-msgstr "Peso de la puntuación"
+msgstr "Tope de señales negativas"
 
 #: common/views_manage.py:754
-msgid "Count only the strongest low-rated, dropped or dismissed items against each recommendation, as many as count for it."
+msgid ""
+"Count only the strongest low-rated, dropped or dismissed items against each "
+"recommendation, as many as count for it."
 msgstr ""
+"Contar solo los elementos mal valorados, abandonados o descartados más "
+"fuertes en contra de cada recomendación, tantos como cuenten a favor de ella."
 
 #: common/views_manage.py:759
-#, fuzzy
-#| msgid "Rating weight"
 msgid "Dismissal weight"
-msgstr "Peso de la puntuación"
+msgstr "Peso del descarte"
 
 #: common/views_manage.py:761
-msgid "How strongly items similar to dismissed items are pushed down. -1 uses the negative signal weight."
+msgid ""
+"How strongly items similar to dismissed items are pushed down. -1 uses the "
+"negative signal weight."
 msgstr ""
+"Con qué fuerza se penalizan los elementos similares a elementos "
+"descartados. -1 usa el peso de la señal negativa."
 
 #: common/views_manage.py:767
 msgid "Best rated seeds"
-msgstr ""
+msgstr "Semillas mejor valoradas"
 
 #: common/views_manage.py:769
-msgid "Of the seed marks, this many are the user's best rated marks older than the recent ones. 0 uses only recent marks."
+msgid ""
+"Of the seed marks, this many are the user's best rated marks older than the "
+"recent ones. 0 uses only recent marks."
 msgstr ""
+"De los registros semilla, esta cantidad corresponde a los registros mejor "
+"valorados del usuario anteriores a los recientes. 0 usa solo registros "
+"recientes."
 
 #: common/views_manage.py:775
 msgid "Cold start seeds"
-msgstr ""
+msgstr "Semillas de inicio en frío"
 
 #: common/views_manage.py:777
-msgid "A user with fewer marks than this, editions of a work or seasons of a show counting once, gets popular items after the recommendations within each mark's limit and before the rest. 0 turns it off."
+msgid ""
+"A user with fewer marks than this, editions of a work or seasons of a show "
+"counting once, gets popular items after the recommendations within each "
+"mark's limit and before the rest. 0 turns it off."
 msgstr ""
+"Un usuario con menos registros que esta cantidad, contando una sola vez las "
+"ediciones de una obra o las temporadas de una serie, recibe elementos "
+"populares después de las recomendaciones dentro del límite de cada registro "
+"y antes del resto. 0 lo desactiva."
 
 #: common/views_manage.py:785
 msgid "Wishlist seed weight"
-msgstr ""
+msgstr "Peso de semilla de la lista de deseos"
 
 #: common/views_manage.py:787
-msgid "Weight of a wishlist mark as a seed, relative to a mark in progress or complete at 1."
+msgid ""
+"Weight of a wishlist mark as a seed, relative to a mark in progress or "
+"complete at 1."
 msgstr ""
+"Peso de un registro de la lista de deseos como semilla, en relación con un "
+"registro en curso o completado con valor 1."
 
 #: common/views_manage.py:663
 msgid "Master switch"
-msgstr ""
+msgstr "Interruptor principal"
 
 #: common/views_manage.py:666
 msgid "Similarity builder"
-msgstr ""
+msgstr "Generador de similitud"
 
 #: common/views_manage.py:675
 msgid "Mark weights"
-msgstr ""
+msgstr "Pesos de los registros"
 
 #: common/views_manage.py:680
 msgid "Signal blend"
@@ -5120,76 +5272,120 @@ msgid "Personalisation"
 msgstr "Personalización"
 
 #: common/views_manage.py:703
-msgid "Require an invite token to register. Invite tokens can be generated with neodb-manage invite --create."
+msgid ""
+"Require an invite token to register. Invite tokens can be generated with "
+"neodb-manage invite --create."
 msgstr ""
+"Exigir un token de invitación para registrarse. Los tokens de invitación se "
+"pueden generar con neodb-manage invite --create."
 
 #: common/views_manage.py:708
 msgid "Enable local-only posting"
-msgstr ""
+msgstr "Habilitar publicaciones solo locales"
 
 #: common/views_manage.py:709
 msgid "Allow users to create posts visible only to local users."
 msgstr ""
+"Permitir que los usuarios creen publicaciones visibles solo para usuarios "
+"locales."
 
 #: common/views_manage.py:712
 msgid "Mastodon login whitelist"
-msgstr ""
+msgstr "Lista blanca de inicio de sesión de Mastodon"
 
 #: common/views_manage.py:713
 msgid "One domain per line. Leave empty to allow any instance."
-msgstr ""
+msgstr "Un dominio por línea. Déjalo vacío para permitir cualquier instancia."
 
 #: common/views_manage.py:716
 msgid "Email domain blocklist"
-msgstr ""
+msgstr "Lista de bloqueo de dominios de correo electrónico"
 
 #: common/views_manage.py:718
-msgid "One domain per line. A new account or a new email link is refused when the address is on one of these domains or on a subdomain of one. Addresses that are already linked keep working."
+msgid ""
+"One domain per line. A new account or a new email link is refused when the "
+"address is on one of these domains or on a subdomain of one. Addresses that "
+"are already linked keep working."
 msgstr ""
+"Un dominio por línea. Se rechaza una cuenta nueva o un nuevo vínculo de "
+"correo electrónico cuando la dirección está en uno de estos dominios o en un "
+"subdominio de uno de ellos. Las direcciones que ya están vinculadas siguen "
+"funcionando."
 
 #: common/views_manage.py:725
 msgid "Registration captcha items"
 msgstr "Elementos del captcha de registro"
 
 #: common/views_manage.py:729
-msgid "Number of item covers a new user must sort into two category rows before choosing a username. 0 disables the captcha; 5-6 is recommended. The covers carry no title text, so this cannot be solved with a screen reader: if you enable it, keep another way in, such as an invite link."
+msgid ""
+"Number of item covers a new user must sort into two category rows before "
+"choosing a username. 0 disables the captcha; 5-6 is recommended. The covers "
+"carry no title text, so this cannot be solved with a screen reader: if you "
+"enable it, keep another way in, such as an invite link."
 msgstr ""
+"Número de portadas de elementos que un usuario nuevo debe clasificar en dos "
+"filas de categorías antes de elegir un nombre de usuario. 0 desactiva el "
+"captcha; se recomienda 5-6. Las portadas no llevan texto de título, por lo "
+"que esto no se puede resolver con un lector de pantalla: si lo activas, "
+"mantén otra forma de acceso, como un enlace de invitación."
 
 #: common/views_manage.py:737
 msgid "Registration captcha minimum marks"
-msgstr ""
+msgstr "Registros mínimos del captcha de registro"
 
 #: common/views_manage.py:740
-msgid "Marks an item needs before the captcha treats it as well known enough to be recognizable. Categories with too few such items fall back to any item."
+msgid ""
+"Marks an item needs before the captcha treats it as well known enough to be "
+"recognizable. Categories with too few such items fall back to any item."
 msgstr ""
+"Registros que necesita un elemento para que el captcha lo considere lo "
+"suficientemente conocido como para ser reconocible. Las categorías con muy "
+"pocos elementos de este tipo recurren a cualquier elemento."
 
 #: common/views_manage.py:746
 msgid "Registration captcha for email only"
 msgstr "Captcha de registro solo para correo electrónico"
 
 #: common/views_manage.py:748
-msgid "Show the captcha only to people who register with an email address. Mastodon, Bluesky and Threads sign-ups already passed an external login and skip it. Has no effect while captcha items is 0."
+msgid ""
+"Show the captcha only to people who register with an email address. "
+"Mastodon, Bluesky and Threads sign-ups already passed an external login and "
+"skip it. Has no effect while captcha items is 0."
 msgstr ""
+"Mostrar el captcha solo a quienes se registren con una dirección de correo "
+"electrónico. Los registros con Mastodon, Bluesky y Threads ya superaron un "
+"inicio de sesión externo y lo omiten. No tiene efecto mientras el número de "
+"elementos del captcha sea 0."
 
 #: common/views_manage.py:806
 msgid "Enable email registration"
-msgstr ""
+msgstr "Habilitar el registro por correo electrónico"
 
 #: common/views_manage.py:808
-msgid "Allow new accounts to be created with an email address. When off, email login keeps working for accounts that already have an email address linked, and other login methods can still register. Has no effect while email login is off, which happens when no email URL is set."
+msgid ""
+"Allow new accounts to be created with an email address. When off, email "
+"login keeps working for accounts that already have an email address linked, "
+"and other login methods can still register. Has no effect while email login "
+"is off, which happens when no email URL is set."
 msgstr ""
+"Permitir que se creen cuentas nuevas con una dirección de correo "
+"electrónico. Si está desactivado, el inicio de sesión por correo sigue "
+"funcionando para las cuentas que ya tienen una dirección de correo "
+"vinculada, y otros métodos de inicio de sesión aún pueden registrarse. No "
+"tiene efecto mientras el inicio de sesión por correo esté desactivado, lo "
+"que ocurre cuando no se establece ninguna URL de correo."
 
 #: common/views_manage.py:755
 msgid "Enable Mastodon login"
-msgstr ""
+msgstr "Habilitar el inicio de sesión con Mastodon"
 
 #: common/views_manage.py:758
 msgid "Enable Bluesky login"
-msgstr ""
+msgstr "Habilitar el inicio de sesión con Bluesky"
 
 #: common/views_manage.py:761
 msgid "Enable Threads login"
-msgstr ""
+msgstr "Habilitar el inicio de sesión con Threads"
 
 #: common/views_manage.py:764
 msgid "Email URL"
@@ -5198,50 +5394,69 @@ msgstr "URL del correo electrónico"
 #: common/views_manage.py:766
 msgid "Email backend URL for login codes, such as an SMTP or Anymail URL."
 msgstr ""
+"URL del backend de correo electrónico para códigos de inicio de sesión, como "
+"una URL de SMTP o Anymail."
 
 #: common/views_manage.py:770
 msgid "Email from"
-msgstr ""
+msgstr "Correo del remitente"
 
 #: common/views_manage.py:771
 msgid "Sender name and address for outgoing email."
-msgstr ""
+msgstr "Nombre y dirección del remitente para el correo saliente."
 
 #: common/views_manage.py:774
 msgid "Enable Twitter / X archive import"
-msgstr ""
+msgstr "Habilitar la importación de archivos de Twitter / X"
 
 #: common/views_manage.py:776
-msgid "Show the Twitter / X archive import on the data page. Imported tweets become local posts that are never federated."
+msgid ""
+"Show the Twitter / X archive import on the data page. Imported tweets become "
+"local posts that are never federated."
 msgstr ""
+"Mostrar la importación de archivos de Twitter / X en la página de datos. Los "
+"tuits importados se convierten en publicaciones locales que nunca se federan."
 
 #: common/views_manage.py:781
 msgid "Enable Mastodon archive import"
-msgstr ""
+msgstr "Habilitar la importación de archivos de Mastodon"
 
 #: common/views_manage.py:783
-msgid "Show the Mastodon archive import on the data page. Imported posts become local posts that are never federated."
+msgid ""
+"Show the Mastodon archive import on the data page. Imported posts become "
+"local posts that are never federated."
 msgstr ""
+"Mostrar la importación de archivos de Mastodon en la página de datos. Las "
+"publicaciones importadas se convierten en publicaciones locales que nunca se "
+"federan."
 
 #: common/views_manage.py:788
 msgid "Default language"
 msgstr "Idioma predeterminado"
 
 #: common/views_manage.py:791
-msgid "Interface language for visitors and for users who have not chosen one themselves."
+msgid ""
+"Interface language for visitors and for users who have not chosen one "
+"themselves."
 msgstr ""
+"Idioma de la interfaz para visitantes y para usuarios que no hayan elegido "
+"uno por su cuenta."
 
 #: common/views_manage.py:798
-msgid "Language codes, one per line (e.g. en, zh, ja). First language is the default."
+msgid ""
+"Language codes, one per line (e.g. en, zh, ja). First language is the "
+"default."
 msgstr ""
+"Códigos de idioma, uno por línea (p. ej., en, zh, ja). El primer idioma es "
+"el predeterminado."
 
 #: common/views_manage.py:804
 msgid "Access control"
-msgstr ""
+msgstr "Control de acceso"
 
 #: common/views_manage.py:813
 msgid "Login methods"
-msgstr ""
+msgstr "Métodos de inicio de sesión"
 
 #: common/views_manage.py:818 mastodon/models/common.py:30
 #: users/templates/users/account.html:45 users/templates/users/account.html:55
@@ -5251,35 +5466,41 @@ msgstr ""
 
 #: common/views_manage.py:822
 msgid "Data import"
-msgstr ""
+msgstr "Importación de datos"
 
 #: common/views_manage.py:826
 msgid "Localization"
-msgstr ""
+msgstr "Localización"
 
 #: common/views_manage.py:837
 msgid "Disable default relay"
-msgstr ""
+msgstr "Desactivar la retransmisión predeterminada"
 
 #: common/views_manage.py:839
-msgid "Disable relay.neodb.net federation for sharing public ratings across instances."
+msgid ""
+"Disable relay.neodb.net federation for sharing public ratings across "
+"instances."
 msgstr ""
+"Deshabilitar la federación de relay.neodb.net para compartir valoraciones "
+"públicas entre instancias."
 
 #: common/views_manage.py:844
 msgid "Fanout limit (days)"
-msgstr ""
+msgstr "Límite de difusión (días)"
 
 #: common/views_manage.py:845
 msgid "Posts older than this many days will not be fanned out."
 msgstr ""
+"Las publicaciones con más días de antigüedad que esta cantidad no se "
+"difundirán."
 
 #: common/views_manage.py:849
 msgid "Remote prune horizon (days)"
-msgstr ""
+msgstr "Horizonte de purga remota (días)"
 
 #: common/views_manage.py:851
 msgid "Remote profiles inactive for this many days will be pruned."
-msgstr ""
+msgstr "Los perfiles remotos inactivos durante este número de días se purgarán."
 
 #: common/views_manage.py:856
 msgid "Search sites"
@@ -5287,15 +5508,29 @@ msgstr "Sitios de búsqueda"
 
 #: common/views_manage.py:857
 msgid "External search sites to include, one per line."
-msgstr ""
+msgstr "Sitios de búsqueda externos que se incluirán, uno por línea."
 
 #: common/views_manage.py:860
 msgid "Federated search peers"
-msgstr ""
+msgstr "Pares de búsqueda federada"
 
 #: common/views_manage.py:861
 msgid "NeoDB peer instances for federated search, one per line."
+msgstr "Instancias pares de NeoDB para la búsqueda federada, una por línea."
+
+#: common/views_manage.py
+msgid "Allow incoming federated search"
+msgstr "Permitir búsqueda federada entrante"
+
+#: common/views_manage.py
+msgid ""
+"Tell other NeoDB instances via NodeInfo whether they may include this site's "
+"catalog in their search results. The search API stays available to apps "
+"either way."
 msgstr ""
+"Indicar a otras instancias de NeoDB mediante NodeInfo si pueden incluir el "
+"catálogo de este sitio en sus resultados de búsqueda. La API de búsqueda "
+"sigue disponible para las aplicaciones en cualquier caso."
 
 #: common/views_manage.py:864
 msgid "Hidden categories"
@@ -5303,15 +5538,21 @@ msgstr "Categorías ocultas"
 
 #: common/views_manage.py:865
 msgid "Category values to hide from the catalog, one per line."
-msgstr ""
+msgstr "Valores de categoría que se ocultarán del catálogo, uno por línea."
 
 #: common/views_manage.py:868
 msgid "Guest search page limit"
-msgstr ""
+msgstr "Límite de páginas de búsqueda para invitados"
 
 #: common/views_manage.py:870
-msgid "Visitors who are not logged in cannot open search result pages beyond this one. Lower it to keep crawlers out of deep pagination, which is expensive to serve."
+msgid ""
+"Visitors who are not logged in cannot open search result pages beyond this "
+"one. Lower it to keep crawlers out of deep pagination, which is expensive to "
+"serve."
 msgstr ""
+"Los visitantes que no han iniciado sesión no pueden abrir páginas de "
+"resultados de búsqueda más allá de esta. Reduzca este valor para mantener a "
+"los rastreadores fuera de la paginación profunda, que es costosa de servir."
 
 #: common/views_manage.py:896
 msgid "Spotify API key"
@@ -5319,15 +5560,15 @@ msgstr "Clave de API de Spotify"
 
 #: common/views_manage.py:897
 msgid "https://developer.spotify.com/"
-msgstr ""
+msgstr "https://developer.spotify.com/"
 
 #: common/views_manage.py:900
 msgid "TMDB API key"
-msgstr ""
+msgstr "Clave de API de TMDB"
 
 #: common/views_manage.py:901
 msgid "https://developer.themoviedb.org/"
-msgstr ""
+msgstr "https://developer.themoviedb.org/"
 
 #: common/views_manage.py:904
 msgid "Google Books API key"
@@ -5335,7 +5576,7 @@ msgstr "Clave de API de Google Books"
 
 #: common/views_manage.py:905
 msgid "https://developers.google.com/books/"
-msgstr ""
+msgstr "https://developers.google.com/books/"
 
 #: common/views_manage.py:908
 msgid "Discogs API key"
@@ -5343,91 +5584,113 @@ msgstr "Clave de API de Discogs"
 
 #: common/views_manage.py:910
 msgid "Personal access token from https://www.discogs.com/settings/developers"
-msgstr ""
+msgstr "Token de acceso personal de https://www.discogs.com/settings/developers"
 
 #: common/views_manage.py:914
 msgid "IGDB client ID"
-msgstr ""
+msgstr "ID de cliente de IGDB"
 
 #: common/views_manage.py:915
 msgid "https://api-docs.igdb.com/"
-msgstr ""
+msgstr "https://api-docs.igdb.com/"
 
 #: common/views_manage.py:918
 msgid "IGDB client secret"
-msgstr ""
+msgstr "Secreto de cliente de IGDB"
 
 #: common/views_manage.py:921
 msgid "BoardGameGeek API token"
-msgstr ""
+msgstr "Token de API de BoardGameGeek"
 
 #: common/views_manage.py:923
-msgid "Bearer token from https://boardgamegeek.com/applications (see https://boardgamegeek.com/using_the_xml_api#toc9)."
+msgid ""
+"Bearer token from https://boardgamegeek.com/applications (see https://"
+"boardgamegeek.com/using_the_xml_api#toc9)."
 msgstr ""
+"Token Bearer de https://boardgamegeek.com/applications (consulte https://"
+"boardgamegeek.com/using_the_xml_api#toc9)."
 
 #: common/views_manage.py:928
 msgid "MyAnimeList client ID"
-msgstr ""
+msgstr "ID de cliente de MyAnimeList"
 
 #: common/views_manage.py:930
-msgid "Client ID of an app registered at https://myanimelist.net/apiconfig. MyAnimeList is disabled when empty."
+msgid ""
+"Client ID of an app registered at https://myanimelist.net/apiconfig. "
+"MyAnimeList is disabled when empty."
 msgstr ""
+"ID de cliente de una aplicación registrada en https://myanimelist.net/"
+"apiconfig. MyAnimeList se desactiva cuando está vacío."
 
 #: common/views_manage.py:935
 msgid "TheTVDB API key"
 msgstr "Clave de API de TheTVDB"
 
 #: common/views_manage.py:937
-msgid "Project API key from https://thetvdb.com/api-information. TheTVDB is disabled when empty."
+msgid ""
+"Project API key from https://thetvdb.com/api-information. TheTVDB is "
+"disabled when empty."
 msgstr ""
+"Clave de API del proyecto de https://thetvdb.com/api-information. TheTVDB se "
+"desactiva cuando está vacía."
 
 #: common/views_manage.py:942 users/templates/users/steam_import.html:26
 msgid "Steam API key"
 msgstr "Clave de API de Steam"
 
 #: common/views_manage.py:944
-msgid "https://steamcommunity.com/dev - fallback key for Steam importer. Users can provide their own key when importing."
+msgid ""
+"https://steamcommunity.com/dev - fallback key for Steam importer. Users can "
+"provide their own key when importing."
 msgstr ""
+"https://steamcommunity.com/dev - clave alternativa para el importador de "
+"Steam. Los usuarios pueden proporcionar su propia clave al importar."
 
 #: common/views_manage.py:949
 msgid "DeepL API key"
-msgstr ""
+msgstr "Clave de API de DeepL"
 
 #: common/views_manage.py:950
 msgid "For translation features."
-msgstr ""
+msgstr "Para las funciones de traducción."
 
 #: common/views_manage.py:953
 msgid "LibreTranslate API URL"
-msgstr ""
+msgstr "URL de la API de LibreTranslate"
 
 #: common/views_manage.py:956
 msgid "LibreTranslate API key"
-msgstr ""
+msgstr "Clave de API de LibreTranslate"
 
 #: common/views_manage.py:959
 msgid "Threads app ID"
-msgstr ""
+msgstr "ID de la aplicación de Threads"
 
 #: common/views_manage.py:960
 msgid "OAuth app ID for Threads login."
-msgstr ""
+msgstr "ID de la aplicación OAuth para el inicio de sesión de Threads."
 
 #: common/views_manage.py:963
 msgid "Threads app secret"
-msgstr ""
+msgstr "Secreto de la aplicación de Threads"
 
 #: common/views_manage.py:966
 msgid "Discord webhooks"
-msgstr ""
+msgstr "Webhooks de Discord"
 
 #: common/views_manage.py:968
-msgid "Webhook URLs keyed by channel (default, report, audit, suggest, system). All channels must be Discord forum or media channels (thread mode) because notifications are posted as threads."
+msgid ""
+"Webhook URLs keyed by channel (default, report, audit, suggest, system). All "
+"channels must be Discord forum or media channels (thread mode) because "
+"notifications are posted as threads."
 msgstr ""
+"URLs de webhook por canal (default, report, audit, suggest, system). Todos "
+"los canales deben ser canales de foro o medios de Discord (modo de hilo), ya "
+"que las notificaciones se publican como hilos."
 
 #: common/views_manage.py:985
 msgid "Catalog APIs"
-msgstr ""
+msgstr "API de catálogos"
 
 #: common/views_manage.py:997
 msgid "Translation"
@@ -5435,7 +5698,7 @@ msgstr "Traducción"
 
 #: common/views_manage.py:1002
 msgid "Third-party login"
-msgstr ""
+msgstr "Inicio de sesión de terceros"
 
 #: common/views_manage.py:1006 social/templates/feed.html:23
 #: social/templates/notification.html:11 social/templates/notification.html:19
@@ -5445,55 +5708,55 @@ msgstr ""
 
 #: common/views_manage.py:1016
 msgid "Scraping providers"
-msgstr ""
+msgstr "Proveedores de scraping"
 
 #: common/views_manage.py:1017
 msgid "Comma-separated list of providers to try in order."
-msgstr ""
+msgstr "Lista de proveedores separados por comas para probar en orden."
 
 #: common/views_manage.py:1020
 msgid "Proxy list"
-msgstr ""
+msgstr "Lista de proxies"
 
 #: common/views_manage.py:1021
 msgid "One per line, format: http://server?url=__URL__"
-msgstr ""
+msgstr "Uno por línea, formato: http://server?url=__URL__"
 
 #: common/views_manage.py:1024
 msgid "Backup proxy"
-msgstr ""
+msgstr "Proxy de respaldo"
 
 #: common/views_manage.py:1027
 msgid "Scrapfly API key"
-msgstr ""
+msgstr "Clave de API de Scrapfly"
 
 #: common/views_manage.py:1030
 msgid "Decodo base64 auth token"
-msgstr ""
+msgstr "Token de autenticación base64 de Decodo"
 
 #: common/views_manage.py:1033
 msgid "ScraperAPI key"
-msgstr ""
+msgstr "Clave de ScraperAPI"
 
 #: common/views_manage.py:1036
 msgid "ScrapingBee API key"
-msgstr ""
+msgstr "Clave de API de ScrapingBee"
 
 #: common/views_manage.py:1039
 msgid "Custom scraper URL"
-msgstr ""
+msgstr "URL del scraper personalizado"
 
 #: common/views_manage.py:1040
 msgid "URL with __URL__ and __SELECTOR__ placeholders."
-msgstr ""
+msgstr "URL con marcadores de posición __URL__ y __SELECTOR__."
 
 #: common/views_manage.py:1043
 msgid "Request timeout (seconds)"
-msgstr ""
+msgstr "Tiempo de espera de la solicitud (segundos)"
 
 #: common/views_manage.py:1047
 msgid "Cache timeout (seconds)"
-msgstr ""
+msgstr "Tiempo de espera de la caché (segundos)"
 
 #: common/views_manage.py:1051
 msgid "Retries"
@@ -5501,91 +5764,113 @@ msgstr "Reintentos"
 
 #: common/views_manage.py:1056
 msgid "Providers"
-msgstr ""
+msgstr "Proveedores"
 
 #: common/views_manage.py:1061
 msgid "Provider keys"
-msgstr ""
+msgstr "Claves de proveedores"
 
 #: common/views_manage.py:1068
 msgid "Timeouts"
-msgstr ""
+msgstr "Tiempos de espera"
 
 #: common/views_manage.py:1080
 msgid "Alternative domains"
-msgstr ""
+msgstr "Dominios alternativos"
 
 #: common/views_manage.py:1081
 msgid "One domain per line."
-msgstr ""
+msgstr "Un dominio por línea."
 
 #: common/views_manage.py:1084
 msgid "Mastodon client scope"
-msgstr ""
+msgstr "Ámbito del cliente de Mastodon"
 
 #: common/views_manage.py:1085
 msgid "OAuth scope when creating Mastodon apps."
-msgstr ""
+msgstr "Ámbito OAuth al crear aplicaciones de Mastodon."
 
 #: common/views_manage.py:1088
 msgid "Mastodon API timeout (seconds)"
-msgstr ""
+msgstr "Tiempo de espera de la API de Mastodon (segundos)"
 
 #: common/views_manage.py:1090
-msgid "Timeout for requests to Mastodon instances and remote fediverse servers."
+msgid ""
+"Timeout for requests to Mastodon instances and remote fediverse servers."
 msgstr ""
+"Tiempo de espera para solicitudes a instancias de Mastodon y servidores "
+"remotos del fediverso."
 
 #: common/views_manage.py:1096
 msgid "Disable cron jobs"
-msgstr ""
+msgstr "Deshabilitar tareas cron"
 
 #: common/views_manage.py:1097
 msgid "Job names to disable, one per line. Use * to disable all."
 msgstr ""
+"Nombres de tareas que se deshabilitarán, uno por línea. Use * para "
+"deshabilitar todas."
 
 #: common/views_manage.py:1100
 msgid "Index aliases"
-msgstr ""
+msgstr "Alias de índices"
 
 #: common/views_manage.py:1101
 msgid "Map index names to their aliases."
-msgstr ""
+msgstr "Asigne nombres de índices a sus alias."
 
 #: common/views_manage.py:1111
 msgid "Task cleanup (days)"
-msgstr ""
+msgstr "Limpieza de tareas (días)"
 
 #: common/views_manage.py:1113
-msgid "Delete import/export tasks and their files after this many days. Set to 0 to disable cleanup."
+msgid ""
+"Delete import/export tasks and their files after this many days. Set to 0 to "
+"disable cleanup."
 msgstr ""
+"Elimine las tareas de importación/exportación y sus archivos después de este "
+"número de días. Establezca 0 para deshabilitar la limpieza."
 
 #: common/views_manage.py:1119
 msgid "Skip migration jobs"
-msgstr ""
+msgstr "Omitir tareas de migración"
 
 #: common/views_manage.py:1121
-msgid "Post-migration job keys to skip, one per line (e.g. normalize_genre). Checked by the worker at dequeue time; skipped jobs log a warning and notify the Discord system channel."
+msgid ""
+"Post-migration job keys to skip, one per line (e.g. normalize_genre). "
+"Checked by the worker at dequeue time; skipped jobs log a warning and notify "
+"the Discord system channel."
 msgstr ""
+"Claves de tareas posteriores a la migración que se omitirán, una por línea "
+"(p. ej., normalize_genre). El worker las comprueba al retirarlas de la cola; "
+"las tareas omitidas registran una advertencia y notifican al canal del "
+"sistema de Discord."
 
 #: common/views_manage.py:1127
 msgid "ATProto OAuth client key"
-msgstr ""
+msgstr "Clave de cliente de OAuth de ATProto"
 
 #: common/views_manage.py:1129
-msgid "Private key (JWK) identifying this site to ATProto authorization servers. Auto-generated on first Bluesky login; clear to regenerate."
+msgid ""
+"Private key (JWK) identifying this site to ATProto authorization servers. "
+"Auto-generated on first Bluesky login; clear to regenerate."
 msgstr ""
+"Clave privada (JWK) que identifica este sitio ante los servidores de "
+"autorización de ATProto. Se genera automáticamente en el primer inicio de "
+"sesión de Bluesky; bórrela para regenerarla."
 
 #: common/views_manage.py:1135
 msgid "Webhook timeout (milliseconds)"
-msgstr ""
+msgstr "Tiempo de espera de webhook (milisegundos)"
 
 #: common/views_manage.py:1136
 msgid "Timeout for delivering webhook requests to applications."
 msgstr ""
+"Tiempo de espera para entregar solicitudes de webhook a las aplicaciones."
 
 #: common/views_manage.py:1141
 msgid "Domains"
-msgstr ""
+msgstr "Dominios"
 
 #: common/views_manage.py:1144
 msgid "Operational"
@@ -5593,59 +5878,83 @@ msgstr "Operación"
 
 #: common/views_manage.py:1161
 msgid "Movie genres"
-msgstr ""
+msgstr "Géneros de películas"
 
 #: common/views_manage.py:1163
-msgid "Genre codes offered in the Movie edit dropdown, one per line. Leave empty to use the built-in default."
+msgid ""
+"Genre codes offered in the Movie edit dropdown, one per line. Leave empty to "
+"use the built-in default."
 msgstr ""
+"Códigos de género ofrecidos en el menú desplegable de edición de películas, "
+"uno por línea. Déjelo vacío para usar el valor predeterminado integrado."
 
 #: common/views_manage.py:1168
 msgid "TV genres"
-msgstr ""
+msgstr "Géneros de TV"
 
 #: common/views_manage.py:1170
-msgid "Genre codes offered in the TV edit dropdown, one per line. Leave empty to use the built-in default."
+msgid ""
+"Genre codes offered in the TV edit dropdown, one per line. Leave empty to "
+"use the built-in default."
 msgstr ""
+"Códigos de género ofrecidos en el menú desplegable de edición de TV, uno por "
+"línea. Déjelo vacío para usar el valor predeterminado integrado."
 
 #: common/views_manage.py:1175
 msgid "Music genres"
-msgstr ""
+msgstr "Géneros de música"
 
 #: common/views_manage.py:1177
-msgid "Genre codes offered in the Music edit dropdown, one per line. Leave empty to use the built-in default."
+msgid ""
+"Genre codes offered in the Music edit dropdown, one per line. Leave empty to "
+"use the built-in default."
 msgstr ""
+"Códigos de género ofrecidos en el menú desplegable de edición de música, uno "
+"por línea. Déjelo vacío para usar el valor predeterminado integrado."
 
 #: common/views_manage.py:1182
 msgid "Game genres"
-msgstr ""
+msgstr "Géneros de juegos"
 
 #: common/views_manage.py:1184
-msgid "Genre codes offered in the Game edit dropdown, one per line. Leave empty to use the built-in default."
+msgid ""
+"Genre codes offered in the Game edit dropdown, one per line. Leave empty to "
+"use the built-in default."
 msgstr ""
+"Códigos de género ofrecidos en el menú desplegable de edición de Juego, uno "
+"por línea. Déjelo vacío para usar el valor predeterminado integrado."
 
 #: common/views_manage.py:1189
 msgid "Podcast genres"
 msgstr "Géneros de podcast"
 
 #: common/views_manage.py:1191
-msgid "Genre codes offered in the Podcast edit dropdown, one per line. Leave empty to use the built-in default."
+msgid ""
+"Genre codes offered in the Podcast edit dropdown, one per line. Leave empty "
+"to use the built-in default."
 msgstr ""
+"Códigos de género ofrecidos en el menú desplegable de edición de Podcast, "
+"uno por línea. Déjelo vacío para usar el valor predeterminado integrado."
 
 #: common/views_manage.py:1196
 msgid "Performance genres"
 msgstr "Géneros de espectáculos"
 
 #: common/views_manage.py:1198
-msgid "Genre codes offered in the Performance edit dropdown, one per line. Leave empty to use the built-in default."
+msgid ""
+"Genre codes offered in the Performance edit dropdown, one per line. Leave "
+"empty to use the built-in default."
 msgstr ""
+"Códigos de género ofrecidos en el menú desplegable de edición de Actuación, "
+"uno por línea. Déjelo vacío para usar el valor predeterminado integrado."
 
 #: common/views_manage.py:1204
 msgid "Genres by category"
-msgstr ""
+msgstr "Géneros por categoría"
 
 #: common/views_manage.py:1228
 msgid "Site"
-msgstr ""
+msgstr "Sitio"
 
 #: common/views_manage.py:1238
 msgid "Database and services"
@@ -5653,23 +5962,27 @@ msgstr "Base de datos y servicios"
 
 #: common/views_manage.py:1248
 msgid "Media and files"
-msgstr ""
+msgstr "Medios y archivos"
 
 #: common/views_manage.py:1257
 msgid "Monitoring"
-msgstr ""
+msgstr "Monitoreo"
 
 #: common/views_manage.py:1261
 msgid "Security"
-msgstr ""
+msgstr "Seguridad"
 
 #: common/views_manage.py:1270
 msgid "Other environment variables"
-msgstr ""
+msgstr "Otras variables de entorno"
 
 #: common/views_manage.py:1272
-msgid "Present in the environment of this process but not read by NeoDB settings. They are used by Docker Compose or by Takahe."
+msgid ""
+"Present in the environment of this process but not read by NeoDB settings. "
+"They are used by Docker Compose or by Takahe."
 msgstr ""
+"Presentes en el entorno de este proceso, pero no leídas por la configuración "
+"de NeoDB. Las usan Docker Compose o Takahe."
 
 #: journal/forms.py:12
 msgid ""
