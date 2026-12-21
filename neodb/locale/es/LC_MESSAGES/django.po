@@ -5947,11 +5947,11 @@ msgstr ""
 
 #: journal/models/crosspost.py:17 users/models/task.py:29
 msgid "Failed"
-msgstr ""
+msgstr "Fallido"
 
 #: journal/models/crosspost.py:18 users/templates/users/_crosspost_row.html:35
 msgid "Retrying"
-msgstr ""
+msgstr "Reintentando"
 
 #: journal/models/mark.py:477
 msgid "Please mark the item before setting progress."
@@ -6525,7 +6525,7 @@ msgstr ""
 
 #: journal/templates/_sidebar_collection_filter.html:19 users/models/task.py:28
 msgid "Complete"
-msgstr ""
+msgstr "Completado"
 
 #: journal/templates/_sidebar_collection_filter.html:20
 msgid "Dropped"
@@ -7854,31 +7854,36 @@ msgstr ""
 
 #: users/models/task.py:27
 msgid "Started"
-msgstr ""
+msgstr "Inicio"
 
 #: users/models/user.py:71
-msgid "Enter a valid username. This value may contain only unaccented lowercase a-z and uppercase A-Z letters, numbers, and _ characters."
+msgid ""
+"Enter a valid username. This value may contain only unaccented lowercase a-z "
+"and uppercase A-Z letters, numbers, and _ characters."
 msgstr ""
+"Introduce un nombre de usuario válido. Este valor solo puede contener letras "
+"minúsculas de la a a la z y mayúsculas de la A a la Z sin acentos, números y "
+"caracteres _."
 
 #: users/models/user.py:132
 msgid "username"
-msgstr ""
+msgstr "nombre de usuario"
 
 #: users/models/user.py:137
 msgid "Required. 50 characters or fewer. Letters, digits and _ only."
-msgstr ""
+msgstr "Obligatorio. 50 caracteres o menos. Solo letras, dígitos y _."
 
 #: users/models/user.py:140
 msgid "A user with that username already exists."
-msgstr ""
+msgstr "Ya existe un usuario con ese nombre de usuario."
 
 #: users/models/user.py:414
 msgid "This username is already taken."
-msgstr ""
+msgstr "Este nombre de usuario ya está en uso."
 
 #: users/models/webauthn.py:15
 msgid "credential ID"
-msgstr ""
+msgstr "ID de credencial"
 
 #: users/models/webauthn.py:16
 msgid "public key"
@@ -7886,7 +7891,7 @@ msgstr "clave pública"
 
 #: users/models/webauthn.py:17
 msgid "sign count"
-msgstr ""
+msgstr "recuento de firmas"
 
 #: users/models/webauthn.py:18
 msgid "transports"
@@ -7902,7 +7907,7 @@ msgstr "último uso"
 
 #: users/templates/users/_crosspost_row.html:5
 msgid "Crossposted successfully."
-msgstr ""
+msgstr "Se ha publicado de forma cruzada correctamente."
 
 #: users/templates/users/_crosspost_row.html:41
 msgid "Re-authorize"
@@ -7910,12 +7915,12 @@ msgstr "Volver a autorizar"
 
 #: users/templates/users/_crosspost_row.html:52
 msgid "Retry"
-msgstr ""
+msgstr "Reintentar"
 
 #: users/templates/users/_crosspost_row.html:57
 #: users/templates/users/crossposts.html:21
 msgid "Dismiss"
-msgstr ""
+msgstr "Descartar"
 
 #: users/templates/users/_hardcover_row.html:30
 #: users/templates/users/_storygraph_row.html:30
@@ -8020,31 +8025,31 @@ msgstr ""
 
 #: users/templates/users/_pref_device.html:4
 msgid "Settings for current device"
-msgstr ""
+msgstr "Configuración del dispositivo actual"
 
 #: users/templates/users/_pref_device.html:6
 msgid "Theme"
-msgstr ""
+msgstr "Tema"
 
 #: users/templates/users/_pref_device.html:9
 msgid "System"
-msgstr ""
+msgstr "Sistema"
 
 #: users/templates/users/_pref_device.html:11
 msgid "Light"
-msgstr ""
+msgstr "Claro"
 
 #: users/templates/users/_pref_device.html:13
 msgid "Dark"
-msgstr ""
+msgstr "Oscuro"
 
 #: users/templates/users/_pref_device.html:15
 msgid "Focus mode"
-msgstr ""
+msgstr "Modo de concentración"
 
 #: users/templates/users/_pref_device.html:18
 msgid "Hide reviews and ratings from other users"
-msgstr ""
+msgstr "Ocultar reseñas y valoraciones de otros usuarios"
 
 #: users/templates/users/_pref_device.html:20
 msgid "Demetrication"
@@ -8052,40 +8057,53 @@ msgstr "Ocultar métricas"
 
 #: users/templates/users/_pref_device.html:23
 msgid "Hide number of likes, boosts and replies"
-msgstr ""
+msgstr "Ocultar el número de me gusta, impulsos y respuestas"
 
 #: users/templates/users/_pref_device.html:25
 msgid "Number of items per page"
-msgstr ""
+msgstr "Número de elementos por página"
 
 #: users/templates/users/_pref_device.html:34
 msgid "Custom styles"
-msgstr ""
+msgstr "Estilos personalizados"
 
 #: users/templates/users/_pref_device.html:58
 msgid "Settings for current device saved"
-msgstr ""
+msgstr "Se han guardado los ajustes del dispositivo actual"
 
 #: users/templates/users/_rym_row.html:27
 msgid "Create new album"
-msgstr ""
+msgstr "Crear nuevo álbum"
 
 #: users/templates/users/_rym_section.html:5
 #: users/templates/users/_rym_section.html:23
 msgid "Import from RateYourMusic"
-msgstr ""
+msgstr "Importar desde RateYourMusic"
 
 #: users/templates/users/_rym_section.html:17
 msgid "Cancel the RateYourMusic import? Progress will be discarded."
-msgstr ""
+msgstr "¿Cancelar la importación de RateYourMusic? Se perderá el progreso."
 
 #: users/templates/users/_rym_section.html:31
-msgid "On RateYourMusic, go to your profile and use the <b>Export your music catalog</b> option to download your library as a CSV file."
+msgid ""
+"On RateYourMusic, go to your profile and use the <b>Export your music "
+"catalog</b> option to download your library as a CSV file."
 msgstr ""
+"En RateYourMusic, ve a tu perfil y usa la opción <b>Exportar tu catálogo "
+"musical</b> para descargar tu biblioteca como archivo CSV."
 
 #: users/templates/users/_rym_section.html:35
-msgid "Albums are matched by title + artist (and year if present) — first against the local catalog, then MusicBrainz, then Spotify. After auto-matching, you'll preview the matches in a table, edit any link or shelf status, and confirm the import."
+msgid ""
+"Albums are matched by title + artist (and year if present) — first against "
+"the local catalog, then MusicBrainz, then Spotify. After auto-matching, "
+"you'll preview the matches in a table, edit any link or shelf status, and "
+"confirm the import."
 msgstr ""
+"Los álbumes se emparejan por título + artista (y año si está presente) — "
+"primero con el catálogo local, luego con MusicBrainz y después con Spotify. "
+"Después del emparejamiento automático, verás una vista previa de las "
+"coincidencias en una tabla, podrás editar cualquier enlace o estado de la "
+"estantería y confirmar la importación."
 
 #: users/templates/users/import/rym.html:18
 msgid "Status, rating and review of each album."
@@ -8106,162 +8124,221 @@ msgstr ""
 #: users/templates/users/_storygraph_section.html:5
 #: users/templates/users/_storygraph_section.html:23
 msgid "Import from StoryGraph"
-msgstr ""
+msgstr "Importar desde StoryGraph"
 
 #: users/templates/users/_storygraph_section.html:17
 msgid "Cancel the StoryGraph import? Progress will be discarded."
-msgstr ""
+msgstr "¿Cancelar la importación de StoryGraph? Se perderá el progreso."
 
 #: users/templates/users/_storygraph_section.html:31
-msgid "On StoryGraph, click <a href=\"https://app.thestorygraph.com/user-export\" target=\"_blank\" rel=\"noopener\"><b>Export your library</b></a> to download your library as a CSV file."
+msgid ""
+"On StoryGraph, click <a href=\"https://app.thestorygraph.com/user-export\" "
+"target=\"_blank\" rel=\"noopener\"><b>Export your library</b></a> to "
+"download your library as a CSV file."
 msgstr ""
+"En StoryGraph, haz clic en <a href=\"https://app.thestorygraph.com/user-"
+"export\" target=\"_blank\" rel=\"noopener\"><b>Exportar tu biblioteca</b></"
+"a> para descargar tu biblioteca como archivo CSV."
 
 #: users/templates/users/_storygraph_section.html:35
-msgid "Books are matched by ISBN — first against the local catalog, then Google Books and OpenLibrary — with a title + author search as fallback. After auto-matching, you'll preview the matches in a table, edit any link or shelf status, and confirm the import."
+msgid ""
+"Books are matched by ISBN — first against the local catalog, then Google "
+"Books and OpenLibrary — with a title + author search as fallback. After auto-"
+"matching, you'll preview the matches in a table, edit any link or shelf "
+"status, and confirm the import."
 msgstr ""
+"Los libros se emparejan por ISBN —primero con el catálogo local, luego con "
+"Google Books y OpenLibrary—, con una búsqueda por título + autor como "
+"alternativa. Después del emparejamiento automático, podrás previsualizar las "
+"coincidencias en una tabla, editar cualquier vínculo o estado de estantería "
+"y confirmar la importación."
 
 #: users/templates/users/account.html:11
 msgid "Account information"
-msgstr ""
+msgstr "Información de la cuenta"
 
 #: users/templates/users/account.html:20
 msgid "Display name, avatar and other information"
-msgstr ""
+msgstr "Nombre para mostrar, avatar y otra información"
 
 #: users/templates/users/account.html:23
-msgid "Updating profile information here will turn off automatic sync of display name, bio and avatar from your Mastodon instance. Sure to continue?"
+msgid ""
+"Updating profile information here will turn off automatic sync of display "
+"name, bio and avatar from your Mastodon instance. Sure to continue?"
 msgstr ""
+"Al actualizar la información del perfil aquí, se desactivará la "
+"sincronización automática del nombre para mostrar, la biografía y el avatar "
+"desde tu instancia de Mastodon. ¿Seguro que quieres continuar?"
 
 #: users/templates/users/account.html:26
 msgid "Username"
-msgstr ""
+msgstr "Nombre de usuario"
 
 #: users/templates/users/account.html:50 users/templates/users/register.html:34
 msgid "Email address"
-msgstr ""
+msgstr "Dirección de correo electrónico"
 
 #: users/templates/users/account.html:59 users/templates/users/register.html:43
 #, python-format
-msgid "Please click the confirmation link in the email sent to %(pending_email)s; if you haven't received it for more than a few minutes, please input and save again."
+msgid ""
+"Please click the confirmation link in the email sent to %(pending_email)s; "
+"if you haven't received it for more than a few minutes, please input and "
+"save again."
 msgstr ""
+"Haz clic en el enlace de confirmación del correo enviado a %(pending_email)"
+"s; si después de unos minutos aún no lo has recibido, vuelve a introducirlo "
+"y guárdalo de nuevo."
 
 #: users/templates/users/account.html:61 users/templates/users/register.html:46
-msgid "Email is recommended as a backup login method, if you log in via a Fediverse instance"
+msgid ""
+"Email is recommended as a backup login method, if you log in via a Fediverse "
+"instance"
 msgstr ""
+"Se recomienda el correo electrónico como método de inicio de sesión de "
+"respaldo si inicias sesión mediante una instancia del Fediverso"
 
 #: users/templates/users/account.html:73 users/templates/users/login.html:71
 msgid "Fediverse (Mastodon)"
-msgstr ""
+msgstr "Fediverso (Mastodon)"
 
 #: users/templates/users/account.html:79
 msgid "Verified identity"
-msgstr ""
+msgstr "Identidad verificada"
 
 #: users/templates/users/account.html:86 users/templates/users/account.html:148
 #: users/templates/users/account.html:186
 #: users/templates/users/account.html:307
 msgid "Last updated"
-msgstr ""
+msgstr "Última actualización"
 
 #: users/templates/users/account.html:92
-msgid "If you have not yet registered with any Federated instance, you may <a href=\"https://joinmastodon.org/zh/servers\" target=\"_blank\">choose an instance</a> and register."
+msgid ""
+"If you have not yet registered with any Federated instance, you may <a "
+"href=\"https://joinmastodon.org/zh/servers\" target=\"_blank\">choose an "
+"instance</a> and register."
 msgstr ""
+"Si aún no te has registrado en ninguna instancia federada, puedes <a "
+"href=\"https://joinmastodon.org/zh/servers\" target=\"_blank\">elegir una "
+"instancia</a> y registrarte."
 
 #: users/templates/users/account.html:97
-msgid "To associate with another federated identity, please enter the domain name of the instance where the new identity is located."
+msgid ""
+"To associate with another federated identity, please enter the domain name "
+"of the instance where the new identity is located."
 msgstr ""
+"Para asociarte con otra identidad federada, introduce el nombre de dominio "
+"de la instancia donde se encuentra la nueva identidad."
 
 #: users/templates/users/account.html:99
-msgid "If you have registered with a federated instance, please enter the instance domain name."
+msgid ""
+"If you have registered with a federated instance, please enter the instance "
+"domain name."
 msgstr ""
+"Si te has registrado en una instancia federada, introduce el nombre de "
+"dominio de la instancia."
 
 #: users/templates/users/account.html:104
 msgid "e.g. mastodon.online"
-msgstr ""
+msgstr "p. ej., mastodon.online"
 
 #: users/templates/users/account.html:108
 msgid "Go to target instance and authorize with the identity"
-msgstr ""
+msgstr "Ve a la instancia de destino y autoriza con la identidad"
 
 #: users/templates/users/account.html:113
-msgid "After replacing the association, you may use the new Fediverse identity to log in and control data visibility. Existing data such as tags, comments, and collections will not be affected."
+msgid ""
+"After replacing the association, you may use the new Fediverse identity to "
+"log in and control data visibility. Existing data such as tags, comments, "
+"and collections will not be affected."
 msgstr ""
+"Después de reemplazar la asociación, puedes usar la nueva identidad del "
+"Fediverso para iniciar sesión y controlar la visibilidad de los datos. Los "
+"datos existentes, como etiquetas, comentarios y colecciones, no se verán "
+"afectados."
 
 #: users/templates/users/account.html:115
-msgid "Once associated with Fediverse identity, you can discover more users and use the full features of this site."
+msgid ""
+"Once associated with Fediverse identity, you can discover more users and use "
+"the full features of this site."
 msgstr ""
+"Una vez asociado con una identidad del Fediverso, puedes descubrir más "
+"usuarios y usar todas las funciones de este sitio."
 
 #: users/templates/users/account.html:123
 #: users/templates/users/account.html:160
 #: users/templates/users/account.html:206
-msgid "Once disconnected, you will no longer be able login with this identity. Are you sure to continue?"
+msgid ""
+"Once disconnected, you will no longer be able login with this identity. Are "
+"you sure to continue?"
 msgstr ""
+"Una vez desconectado, ya no podrás iniciar sesión con esta identidad. ¿"
+"Seguro que quieres continuar?"
 
 #: users/templates/users/account.html:126
 msgid "Disconnect with this identity"
-msgstr ""
+msgstr "Desconectar con esta identidad"
 
 #: users/templates/users/account.html:135
 msgid "Threads.net"
-msgstr ""
+msgstr "Threads.net"
 
 #: users/templates/users/account.html:141
 msgid "Verified threads.net account"
-msgstr ""
+msgstr "Cuenta verificada de threads.net"
 
 #: users/templates/users/account.html:154
 msgid "Link with a different threads.net account"
-msgstr ""
+msgstr "Vincular con otra cuenta de threads.net"
 
 #: users/templates/users/account.html:154
 msgid "Link with a threads.net account"
-msgstr ""
+msgstr "Vincular con una cuenta de threads.net"
 
 #: users/templates/users/account.html:163
 msgid "Disconnect with Threads"
-msgstr ""
+msgstr "Desconectar con Threads"
 
 #: users/templates/users/account.html:173 users/templates/users/login.html:92
 msgid "Bluesky (ATProto)"
-msgstr ""
+msgstr "Bluesky (ATProto)"
 
 #: users/templates/users/account.html:179
 msgid "Verified ATProto identity"
-msgstr ""
+msgstr "Identidad de ATProto verificada"
 
 #: users/templates/users/account.html:194 users/templates/users/login.html:196
 msgid "ATProto handle"
-msgstr ""
+msgstr "Identificador de ATProto"
 
 #: users/templates/users/account.html:200
 msgid "Link with a different ATProto identity"
-msgstr ""
+msgstr "Vincular con otra identidad de ATProto"
 
 #: users/templates/users/account.html:200
 msgid "Link with an ATProto identity"
-msgstr ""
+msgstr "Vincular con una identidad de ATProto"
 
 #: users/templates/users/account.html:209
 msgid "Disconnect with ATProto identity"
-msgstr ""
+msgstr "Desconectar con una identidad de ATProto"
 
 #: users/templates/users/account.html:224
 msgid "Passkeys"
-msgstr ""
+msgstr "Claves de acceso"
 
 #: users/templates/users/account.html:226 users/templates/users/welcome.html:29
 msgid "Name this passkey:"
-msgstr ""
+msgstr "Nombra esta clave de acceso:"
 
 #: users/templates/users/account.html:227 users/templates/users/login.html:54
 #: users/templates/users/welcome.html:30 users/views/webauthn.py:116
 msgid "Passkey"
-msgstr ""
+msgstr "Clave de acceso"
 
 #: users/templates/users/account.html:233
 #: users/templates/users/authorized_app_create.html:24
 msgid "Name"
-msgstr ""
+msgstr "Nombre"
 
 #: users/templates/users/account.html:234
 #: users/templates/users/account.html:384
@@ -8274,7 +8351,7 @@ msgstr "Último uso"
 
 #: users/templates/users/account.html:260
 msgid "No passkeys registered."
-msgstr ""
+msgstr "No hay claves de acceso registradas."
 
 #: users/templates/users/account.html:265
 msgid "Add passkey"
@@ -8282,68 +8359,81 @@ msgstr "Añadir llave de acceso"
 
 #: users/templates/users/account.html:273
 msgid "Sync and import social account"
-msgstr ""
+msgstr "Sincronizar e importar cuenta social"
 
 #: users/templates/users/account.html:283
 msgid "Sync display name, bio and avatar"
-msgstr ""
+msgstr "Sincronizar nombre visible, biografía y avatar"
 
 #: users/templates/users/account.html:291
 msgid "Sync follow, mute and block"
-msgstr ""
+msgstr "Sincronizar seguimientos, silenciamientos y bloqueos"
 
 #: users/templates/users/account.html:294
 msgid "Save sync settings"
-msgstr ""
+msgstr "Guardar configuración de sincronización"
 
 #: users/templates/users/account.html:296
-msgid "New follow, mute and blocks in the associated identity may be automatically imported; removal has to be done manually."
+msgid ""
+"New follow, mute and blocks in the associated identity may be automatically "
+"imported; removal has to be done manually."
 msgstr ""
+"Los nuevos seguimientos, silenciamientos y bloqueos de la identidad asociada "
+"pueden importarse automáticamente; la eliminación debe hacerse manualmente."
 
 #: users/templates/users/account.html:303
 msgid "Click button below to start sync now."
-msgstr ""
+msgstr "Pulse el botón de abajo para iniciar la sincronización ahora."
 
 #: users/templates/users/account.html:304
 msgid "Sync now"
-msgstr ""
+msgstr "Sincronizar ahora"
 
 #: users/templates/users/account.html:316
 msgid "Users you are following"
-msgstr ""
+msgstr "Usuarios a los que sigues"
 
 #: users/templates/users/account.html:325
 msgid "Users who follow you"
-msgstr ""
+msgstr "Usuarios que te siguen"
 
 #: users/templates/users/account.html:334
 msgid "Users who request to follow you"
-msgstr ""
+msgstr "Usuarios que solicitan seguirte"
 
 #: users/templates/users/account.html:343
 msgid "Users you are muting"
-msgstr ""
+msgstr "Usuarios que estás silenciando"
 
 #: users/templates/users/account.html:352
 msgid "Users you are blocking"
-msgstr ""
+msgstr "Usuarios que estás bloqueando"
 
 #: users/templates/users/account.html:361
 #: users/templates/users/account.html:370
 msgid "Log out everywhere"
-msgstr ""
+msgstr "Cerrar sesión en todas partes"
 
 #: users/templates/users/account.html:364
-msgid "This will log you out of all browsers and devices (including the current one), and revoke all API tokens. Continue?"
+msgid ""
+"This will log you out of all browsers and devices (including the current "
+"one), and revoke all API tokens. Continue?"
 msgstr ""
+"Esto cerrará tu sesión en todos los navegadores y dispositivos (incluido el "
+"actual) y revocará todos los tokens de API. ¿Continuar?"
 
 #: users/templates/users/account.html:367
-msgid "If you notice any suspicious activity or have logged in on a shared computer, you can log out of all sessions and revoke all API tokens."
+msgid ""
+"If you notice any suspicious activity or have logged in on a shared "
+"computer, you can log out of all sessions and revoke all API tokens."
 msgstr ""
+"Si detectas alguna actividad sospechosa o has iniciado sesión en un equipo "
+"compartido, puedes cerrar todas las sesiones y revocar todos los tokens de "
+"API."
 
 #: users/templates/users/account.html:377
 msgid "Authorized apps"
-msgstr ""
+msgstr "Aplicaciones autorizadas"
 
 #: users/templates/users/account.html:382
 msgid "Application"
@@ -8351,49 +8441,49 @@ msgstr "Aplicación"
 
 #: users/templates/users/account.html:383
 msgid "Scopes"
-msgstr ""
+msgstr "Alcances"
 
 #: users/templates/users/account.html:385
 msgid "Webhook"
-msgstr ""
+msgstr "Webhook"
 
 #: users/templates/users/account.html:399
 msgid "Disabled"
-msgstr ""
+msgstr "Deshabilitado"
 
 #: users/templates/users/account.html:401
 msgid "Active"
-msgstr ""
+msgstr "Activo"
 
 #: users/templates/users/account.html:409
 msgid "Revoke access for this application?"
-msgstr ""
+msgstr "¿Revocar el acceso de esta aplicación?"
 
 #: users/templates/users/account.html:412
 msgid "Revoke"
-msgstr ""
+msgstr "Revocar"
 
 #: users/templates/users/account.html:420
 msgid "No authorized applications."
-msgstr ""
+msgstr "No hay aplicaciones autorizadas."
 
 #: users/templates/users/account.html:423
 #: users/templates/users/authorized_app_create.html:9
 #: users/templates/users/authorized_app_create.html:19
 msgid "Create personal token"
-msgstr ""
+msgstr "Crear token personal"
 
 #: users/templates/users/account.html:429
 msgid "Import/export social graph"
-msgstr ""
+msgstr "Importar/exportar grafo social"
 
 #: users/templates/users/account.html:430
 msgid "Upload a CSV file exported from Mastodon or compatible services."
-msgstr ""
+msgstr "Subir un archivo CSV exportado desde Mastodon o servicios compatibles."
 
 #: users/templates/users/account.html:436
 msgid "Import type"
-msgstr ""
+msgstr "Tipo de importación"
 
 #: users/templates/users/account.html:438
 msgid "Following list"
@@ -8409,7 +8499,7 @@ msgstr "Lista de silenciados"
 
 #: users/templates/users/account.html:444
 msgid "CSV file"
-msgstr ""
+msgstr "Archivo CSV"
 
 #: users/templates/users/account.html:458
 #: users/templates/users/account.html:467
@@ -8420,23 +8510,27 @@ msgstr "Descargar CSV"
 
 #: users/templates/users/account.html:472
 msgid "Blocks"
-msgstr ""
+msgstr "Bloqueos"
 
 #: users/templates/users/account.html:481
 msgid "Mutes"
-msgstr ""
+msgstr "Silenciados"
 
 #: users/templates/users/account.html:495
 msgid "Migrate Account"
-msgstr ""
+msgstr "Migrar cuenta"
 
 #: users/templates/users/account.html:499
-msgid "Linking an email to your account is highly recommended before migrating from another Fediverse instance."
+msgid ""
+"Linking an email to your account is highly recommended before migrating from "
+"another Fediverse instance."
 msgstr ""
+"Se recomienda encarecidamente vincular un correo electrónico a tu cuenta "
+"antes de migrar desde otra instancia del Fediverso."
 
 #: users/templates/users/account.html:502
 msgid "Migrate another account here"
-msgstr ""
+msgstr "Migrar otra cuenta aquí"
 
 #: users/templates/users/account.html:505
 msgid "Migrate to another account"
@@ -8444,39 +8538,47 @@ msgstr "Migrar a otra cuenta"
 
 #: users/templates/users/account.html:512
 msgid "Delete Account"
-msgstr ""
+msgstr "Eliminar cuenta"
 
 #: users/templates/users/account.html:515
 msgid "Once deleted, account data cannot be recovered. Sure to proceed?"
 msgstr ""
+"Una vez eliminada, los datos de la cuenta no se pueden recuperar. ¿Seguro "
+"que quieres continuar?"
 
 #: users/templates/users/account.html:518
-msgid "Enter your full handle, e.g. <code>username@instance.social</code>, <code>email@domain.com</code> or <code>username.bsky.social</code>, to confirm deletion."
+msgid ""
+"Enter your full handle, e.g. <code>username@instance.social</code>, "
+"<code>email@domain.com</code> or <code>username.bsky.social</code>, to "
+"confirm deletion."
 msgstr ""
+"Introduce tu identificador completo, p. ej. <code>usuario@instancia.social</"
+"code>, <code>correo@dominio.com</code> o <code>usuario.bsky.social</code>, "
+"para confirmar la eliminación."
 
 #: users/templates/users/account.html:528
 msgid "Once deleted, account data cannot be recovered."
-msgstr ""
+msgstr "Una vez eliminada, los datos de la cuenta no se pueden recuperar."
 
 #: users/templates/users/account.html:531 users/views/account.py:548
 msgid "Task in progress, can't delete now."
-msgstr ""
+msgstr "Hay una tarea en curso; no se puede eliminar ahora."
 
 #: users/templates/users/account.html:535
 msgid "Permanently delete"
-msgstr ""
+msgstr "Eliminar permanentemente"
 
 #: users/templates/users/account.html:576
 msgid "Delete this passkey?"
-msgstr ""
+msgstr "¿Eliminar esta clave de acceso?"
 
 #: users/templates/users/account.html:596
 msgid "Rename passkey:"
-msgstr ""
+msgstr "Cambiar nombre de la clave de acceso:"
 
 #: users/templates/users/authorized_app_create.html:30
 msgid "Identifies this app in your app list"
-msgstr ""
+msgstr "Identifica esta aplicación en tu lista de aplicaciones"
 
 #: users/templates/users/authorized_app_create.html:33
 msgid "Access level"
@@ -8484,11 +8586,11 @@ msgstr "Nivel de acceso"
 
 #: users/templates/users/authorized_app_create.html:36
 msgid "Read-only access"
-msgstr ""
+msgstr "Acceso de solo lectura"
 
 #: users/templates/users/authorized_app_create.html:40
 msgid "Full access"
-msgstr ""
+msgstr "Acceso completo"
 
 #: users/templates/users/authorized_app_create.html:49
 #: users/templates/users/authorized_app_created.html:39
@@ -8501,36 +8603,44 @@ msgid "Token created"
 msgstr "Token creado"
 
 #: users/templates/users/authorized_app_created.html:22
-msgid "Your new personal access token has been created. Copy it now -- you will not be able to see it again."
+msgid ""
+"Your new personal access token has been created. Copy it now -- you will not "
+"be able to see it again."
 msgstr ""
+"Se ha creado tu nuevo token de acceso personal. Cópialo ahora -- no podrás "
+"volver a verlo."
 
 #: users/templates/users/authorized_app_created.html:25
 msgid "Token"
-msgstr ""
+msgstr "Token"
 
 #: users/templates/users/captcha.html:4
 msgid "Sort every cover to continue."
-msgstr ""
+msgstr "Ordena todas las portadas para continuar."
 
 #: users/templates/users/captcha.html:5
 msgid "All sorted. Select Confirm."
-msgstr ""
+msgstr "Todo ordenado. Selecciona Confirmar."
 
 #: users/templates/users/captcha.html:6
 msgid "Cover selected. Now choose a row."
-msgstr ""
+msgstr "Portada seleccionada. Ahora elige una fila."
 
 #: users/templates/users/captcha.html:7
 msgid "Time is up. Reload to try again."
-msgstr ""
+msgstr "Se acabó el tiempo. Recarga para intentarlo de nuevo."
 
 #: users/templates/users/captcha.html:23
 msgid "One quick check"
-msgstr ""
+msgstr "Una comprobación rápida"
 
 #: users/templates/users/captcha.html:25
-msgid "Put every cover into the row it belongs to. Drag it, or select a cover and then select a row."
+msgid ""
+"Put every cover into the row it belongs to. Drag it, or select a cover and "
+"then select a row."
 msgstr ""
+"Coloca cada portada en la fila que le corresponde. Arrástrala o selecciona "
+"una portada y luego selecciona una fila."
 
 #: users/templates/users/captcha.html:38 users/templates/users/captcha.html:40
 msgid "Item cover"
@@ -8539,54 +8649,63 @@ msgstr "Portada del elemento"
 #: users/templates/users/captcha.html:56
 #, python-format
 msgid "Move selected cover to %(label)s"
-msgstr ""
+msgstr "Mover la portada seleccionada a %(label)s"
 
 #: users/templates/users/captcha.html:74
 msgid "Confirm"
-msgstr ""
+msgstr "Confirmar"
 
 #: users/templates/users/captcha.html:81
 #, python-format
 msgid "Show me another set (%(counter)s left)"
 msgid_plural "Show me another set (%(counter)s left)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Muéstrame otro conjunto (queda %(counter)s)"
+msgstr[1] "Muéstrame otro conjunto (%(counter)s restantes)"
 
 #: users/templates/users/captcha_solved.html:27
 msgid "Nicely sorted"
-msgstr ""
+msgstr "Bien ordenado"
 
 #: users/templates/users/captcha_solved.html:28
 msgid "That is all we needed. Let's get you a username."
 msgstr ""
+"Eso es todo lo que necesitábamos. Vamos a conseguirte un nombre de usuario."
 
 #: users/templates/users/captcha_solved.html:29
 #: users/templates/users/login.html:47
 #: users/templates/users/verify_email.html:25
 #: users/templates/users/welcome.html:48
 msgid "Continue"
-msgstr ""
+msgstr "Continuar"
 
 #: users/templates/users/crossposts.html:9
 #: users/templates/users/crossposts.html:39
 msgid "Failed crossposts"
-msgstr ""
+msgstr "Publicaciones cruzadas fallidas"
 
 #: users/templates/users/crossposts.html:19
 msgid "Secure your account with a passkey for quick sign-in."
 msgstr ""
+"Protege tu cuenta con una clave de acceso para iniciar sesión rápidamente."
 
 #: users/templates/users/crossposts.html:20
 msgid "Set up"
-msgstr ""
+msgstr "Configurar"
 
 #: users/templates/users/crossposts.html:40
-msgid "These posts could not be crossposted to your linked social accounts. Re-authorize the account if needed, then retry. In rare cases retrying may create a duplicate post."
+msgid ""
+"These posts could not be crossposted to your linked social accounts. Re-"
+"authorize the account if needed, then retry. In rare cases retrying may "
+"create a duplicate post."
 msgstr ""
+"No se pudieron publicar estas publicaciones en tus cuentas sociales "
+"vinculadas. Vuelve a autorizar la cuenta si es necesario y, después, "
+"inténtalo de nuevo. En casos excepcionales, reintentar puede crear una "
+"publicación duplicada."
 
 #: users/templates/users/crossposts.html:50
 msgid "No failed crossposts."
-msgstr ""
+msgstr "No hay publicaciones cruzadas fallidas."
 
 #: users/templates/users/data.html:11
 msgid "Data management"
@@ -8905,13 +9024,17 @@ msgid "View annual summary"
 msgstr ""
 
 #: users/templates/users/fetch_identity_failed.html:4
-msgid "Unable to find the user, please check your spelling; or the server may be busy, please try again later."
+msgid ""
+"Unable to find the user, please check your spelling; or the server may be "
+"busy, please try again later."
 msgstr ""
+"No se ha podido encontrar al usuario; comprueba la ortografía o es posible "
+"que el servidor esté ocupado. Inténtalo de nuevo más tarde."
 
 #: users/templates/users/fetch_identity_pending.html:13
 #: users/templates/users/fetch_identity_pending.html:22
 msgid "Searching the fediverse"
-msgstr ""
+msgstr "Buscando en el fediverso"
 
 #: users/templates/users/hardcover_import.html:9
 #: users/templates/users/hardcover_import.html:26
@@ -8970,92 +9093,135 @@ msgstr ""
 
 #: users/templates/users/login.html:5
 msgid "Checking your browser..."
-msgstr ""
+msgstr "Comprobando el navegador..."
 
 #: users/templates/users/login.html:20
 msgid "Login"
-msgstr ""
+msgstr "Iniciar sesión"
 
 #: users/templates/users/login.html:42
 msgid "Logo"
-msgstr ""
+msgstr "Logotipo"
 
 #: users/templates/users/login.html:108
-msgid "Sign in with a passkey saved on this device or in your password manager."
+msgid ""
+"Sign in with a passkey saved on this device or in your password manager."
 msgstr ""
+"Inicia sesión con una clave de acceso guardada en este dispositivo o en tu "
+"gestor de contraseñas."
 
 #: users/templates/users/login.html:112
 msgid "Sign in with passkey"
-msgstr ""
+msgstr "Inicia sesión con clave de acceso"
 
 #: users/templates/users/login.html:128
 msgid "Enter your email address"
-msgstr ""
+msgstr "Introduce tu dirección de correo electrónico"
 
 #: users/templates/users/login.html:132
 msgid "Send verification code"
-msgstr ""
+msgstr "Enviar código de verificación"
 
 #: users/templates/users/login.html:137
-msgid "Email login is only for accounts that already have an email address linked. New accounts cannot be registered with email."
+msgid ""
+"Email login is only for accounts that already have an email address linked. "
+"New accounts cannot be registered with email."
 msgstr ""
+"El inicio de sesión con correo electrónico solo está disponible para cuentas "
+"que ya tengan una dirección de correo electrónico vinculada. No se pueden "
+"registrar cuentas nuevas con correo electrónico."
 
 #: users/templates/users/login.html:151
 msgid "Domain of your instance, e.g. mastodon.social"
-msgstr ""
+msgstr "Dominio de tu instancia, p. ej. mastodon.social"
 
 #: users/templates/users/login.html:157
-msgid "Please enter domain of your instance; e.g. if your id is <i>@neodb@mastodon.social</i>, only enter <i>mastodon.social</i>."
+msgid ""
+"Please enter domain of your instance; e.g. if your id is "
+"<i>@neodb@mastodon.social</i>, only enter <i>mastodon.social</i>."
 msgstr ""
+"Introduce el dominio de tu instancia; p. ej., si tu id es <i>"
+"@neodb@mastodon.social</i>, solo introduce <i>mastodon.social</i>."
 
 #: users/templates/users/login.html:162 users/templates/users/login.html:226
 msgid "Authorize via Fediverse instance"
-msgstr ""
+msgstr "Autorizar mediante una instancia de Fediverse"
 
 #: users/templates/users/login.html:167
-msgid "If you don't have a <a href=\"https://joinmastodon.org/servers\" target=\"_blank\">Fediverse (Mastodon) account</a> yet, you may register or login with Email first, and link it with Fediverse (Mastodon) later in account settings."
+msgid ""
+"If you don't have a <a href=\"https://joinmastodon.org/servers\" "
+"target=\"_blank\">Fediverse (Mastodon) account</a> yet, you may register or "
+"login with Email first, and link it with Fediverse (Mastodon) later in "
+"account settings."
 msgstr ""
+"Si todavía no tienes una <a href=\"https://joinmastodon.org/servers\" "
+"target=\"_blank\">cuenta en el Fediverso</a>, puedes registrarte o iniciar "
+"sesión primero con tu correo electrónico y vincularla con una cuenta del "
+"Fediverso más tarde en la configuración de la cuenta."
 
 #: users/templates/users/login.html:180
 msgid "Authorize via Threads"
-msgstr ""
+msgstr "Autorizar mediante Threads"
 
 #: users/templates/users/login.html:201
-msgid "Please input your ATProto handle (e.g. neodb.bsky.social, without the leading @), do not use email. If you changed handle recently, just use the latest one."
+msgid ""
+"Please input your ATProto handle (e.g. neodb.bsky.social, without the "
+"leading @), do not use email. If you changed handle recently, just use the "
+"latest one."
 msgstr ""
+"Introduce tu nombre de usuario de ATProto (p. ej. neodb.bsky.social, sin la "
+"@ inicial); no utilices un correo electrónico. Si cambiaste de nombre de "
+"usuario recientemente, utiliza el más reciente."
 
 #: users/templates/users/login.html:204
 msgid "Authorize via ATProto server"
-msgstr ""
+msgstr "Autorizar mediante un servidor de ATProto"
 
 #: users/templates/users/login.html:211
 #, python-format
-msgid "Please choose one to register or login %(site_name)s. Have more than one of these identities? Don't worry, you may link them in account settings once logged in."
+msgid ""
+"Please choose one to register or login %(site_name)s. Have more than one of "
+"these identities? Don't worry, you may link them in account settings once "
+"logged in."
 msgstr ""
+"Elige una opción para registrarte o iniciar sesión en %(site_name)s. ¿Tienes "
+"más de una de estas identidades? No te preocupes, puedes vincularlas en la "
+"configuración de la cuenta una vez que hayas iniciado sesión."
 
 #: users/templates/users/login.html:235
 msgid "Valid invitation code, please login or register."
-msgstr ""
+msgstr "Código de invitación válido; inicia sesión o regístrate."
 
 #: users/templates/users/login.html:237
-msgid "Please use invitation link to register a new account; existing user may login."
+msgid ""
+"Please use invitation link to register a new account; existing user may "
+"login."
 msgstr ""
+"Utiliza el enlace de invitación para registrar una cuenta nueva; los "
+"usuarios existentes pueden iniciar sesión."
 
 #: users/templates/users/login.html:239
 msgid "Invitation code invalid or expired."
-msgstr ""
+msgstr "El código de invitación no es válido o ha caducado."
 
 #: users/templates/users/login.html:247
 msgid "Loading timed out, please check your network (VPN) settings."
 msgstr ""
+"Se agotó el tiempo de carga; comprueba la configuración de tu red (VPN)."
 
 #: users/templates/users/login.html:253
-msgid "Continue using this site implies consent to our <a href=\"/pages/rules/\">rules</a> and <a href=\"/pages/terms/\">terms</a>, including using cookies to provide necessary functionality."
+msgid ""
+"Continue using this site implies consent to our <a href=\"/pages/rules/"
+"\">rules</a> and <a href=\"/pages/terms/\">terms</a>, including using "
+"cookies to provide necessary functionality."
 msgstr ""
+"Continuar usando este sitio implica consentir nuestras <a href=\"/pages/"
+"rules/\">normas</a> y nuestros <a href=\"/pages/terms/\">términos</a>, "
+"incluido el uso de cookies para proporcionar la funcionalidad necesaria."
 
 #: users/templates/users/login.html:267
 msgid "Domain of your instance (excl. @)"
-msgstr ""
+msgstr "Dominio de tu instancia (sin @)"
 
 #: users/templates/users/migrate_in.html:9
 #: users/templates/users/migrate_in.html:19
@@ -9127,118 +9293,180 @@ msgstr "Iniciar migración"
 
 #: users/templates/users/preferences.html:28
 msgid "Default view once logged in"
-msgstr ""
+msgstr "Vista predeterminada al iniciar sesión"
 
 #: users/templates/users/preferences.html:49
 msgid "Default visibility"
-msgstr ""
+msgstr "Visibilidad predeterminada"
 
 #: users/templates/users/preferences.html:73
 msgid "Public status will be posted to fediverse"
-msgstr ""
+msgstr "El estado público se publicará en el fediverso"
 
 #: users/templates/users/preferences.html:79
 msgid "In public timeline"
-msgstr ""
+msgstr "En la cronología pública"
 
 #: users/templates/users/preferences.html:85
 msgid "Unlisted and excluded from public timeline"
-msgstr ""
+msgstr "No listado y excluido de la cronología pública"
 
 #: users/templates/users/preferences.html:92
 msgid "Local, this site only"
-msgstr ""
+msgstr "Local, solo en este sitio"
 
 #: users/templates/users/preferences.html:102
 #: users/templates/users/register.html:64
 msgid "Turn on crosspost to other social networks by default"
 msgstr ""
+"Activar la publicación cruzada en otras redes sociales de forma "
+"predeterminada"
 
 #: users/templates/users/preferences.html:111
 #: users/templates/users/register.html:84
-msgid "If a Mastodon account is linked with this identity, boosting a post will also make the same post boosted with that Mastodon account."
+msgid ""
+"If a Mastodon account is linked with this identity, boosting a post will "
+"also make the same post boosted with that Mastodon account."
 msgstr ""
+"Si una cuenta de Mastodon está vinculada con esta identidad, impulsar una "
+"publicación también hará que esa misma publicación se impulse con esa cuenta "
+"de Mastodon."
 
 #: users/templates/users/preferences.html:115
 msgid "Method for crossposting to timeline"
-msgstr ""
+msgstr "Método para la publicación cruzada en la cronología"
 
 #: users/templates/users/preferences.html:122
 msgid "Boost if possible"
-msgstr ""
+msgstr "Impulsar si es posible"
 
 #: users/templates/users/preferences.html:129
 msgid "Create a new post"
-msgstr ""
+msgstr "Crear una nueva publicación"
 
 #: users/templates/users/preferences.html:130
-msgid "This method is less optimal, may generate duplicated posts and miss reactions."
+msgid ""
+"This method is less optimal, may generate duplicated posts and miss "
+"reactions."
 msgstr ""
+"Este método es menos óptimo, puede generar publicaciones duplicadas y perder "
+"reacciones."
 
 #: users/templates/users/preferences.html:140
 #: users/templates/users/register.html:93
-msgid "Always publish my public marks, reviews and articles as data records to my PDS."
+msgid ""
+"Always publish my public marks, reviews and articles as data records to my "
+"PDS."
 msgstr ""
+"Publicar siempre mis registros, reseñas y artículos públicos como registros "
+"de datos en mi PDS."
 
 #: users/templates/users/preferences.html:145
 msgid "Append tags when posting to timeline"
-msgstr ""
+msgstr "Añadir etiquetas al publicar en la línea de tiempo"
 
 #: users/templates/users/preferences.html:148
 msgid "e.g. #bookstodon"
-msgstr ""
+msgstr "p. ej., #bookstodon"
 
 #: users/templates/users/preferences.html:153
 msgid "Language"
-msgstr ""
+msgstr "Idioma"
 
 #: users/templates/users/preferences.html:162
 msgid "Automatic bookmark for these categories"
-msgstr ""
+msgstr "Marcador automático para estas categorías"
 
 #: users/templates/users/preferences.html:175
-msgid "When start to read/watch/play/... an item in these categories, a bookmark will be created automatically. Bookmarks can be viewed and managed in most <a href=\"https://joinmastodon.org/apps\" target=\"_blank\">Mastodon compatible apps</a>; your replies to these posts will automatically become notes for the item."
+msgid ""
+"When start to read/watch/play/... an item in these categories, a bookmark "
+"will be created automatically. Bookmarks can be viewed and managed in most "
+"<a href=\"https://joinmastodon.org/apps\" target=\"_blank\">Mastodon "
+"compatible apps</a>; your replies to these posts will automatically become "
+"notes for the item."
 msgstr ""
+"Cuando empieces a leer/ver/jugar/... un elemento de estas categorías, se "
+"creará un marcador automáticamente. Los marcadores se pueden ver y gestionar "
+"en la mayoría de <a href=\"https://joinmastodon.org/apps\" target=\"_blank\">"
+"aplicaciones compatibles con Mastodon</a>; tus respuestas a estas "
+"publicaciones se convertirán automáticamente en notas del elemento."
 
 #: users/templates/users/preferences.html:183
 msgid "Turn replies to my own catalog item posts into notes for the item"
 msgstr ""
+"Convertir las respuestas a mis propias publicaciones de elementos del "
+"catálogo en notas para el elemento"
 
 #: users/templates/users/preferences.html:187
 msgid "Hide these categories in discovery and search results"
-msgstr ""
+msgstr "Ocultar estas categorías en los resultados de descubrimiento y búsqueda"
 
 #: users/templates/users/preferences.html:202
 msgid "Preferred catalog languages"
 msgstr "Idiomas preferidos del catálogo"
 
 #: users/templates/users/preferences.html:211
-msgid "Trending items and For you show only items with a title or an original language in these languages. More like this, items from people you follow, and items without a known language are not filtered. Select none to see all."
+msgid ""
+"Trending items and For you show only items with a title or an original "
+"language in these languages. More like this, items from people you follow, "
+"and items without a known language are not filtered. Select none to see all."
 msgstr ""
+"Los elementos en tendencia y Para ti muestran solo elementos con un título o "
+"un idioma original en estos idiomas. No se filtran Más como esto, los "
+"elementos de personas que sigues ni los elementos sin un idioma conocido. No "
+"selecciones ninguno para verlos todos."
 
 #: users/templates/users/preferences.html:201
 msgid "Disable these sources in external search"
-msgstr ""
+msgstr "Desactivar estas fuentes en la búsqueda externa"
 
 #: users/templates/users/preferences.html:216
 msgid "Profile visible to anonymous web visitors and search engines"
-msgstr ""
+msgstr "Perfil visible para visitantes anónimos de la web y motores de búsqueda"
 
 #: users/templates/users/preferences.html:217
-msgid "This option limits web visits only; to limit fediverse visibility, choose followers only or mentioned only when posting"
+msgid ""
+"This option limits web visits only; to limit fediverse visibility, choose "
+"followers only or mentioned only when posting"
 msgstr ""
+"Esta opción limita solo las visitas web; para limitar la visibilidad en el "
+"fediverso, elige \"solo seguidores\" o \"solo personas mencionadas\" al "
+"publicar"
 
 #: users/templates/users/preferences.html:225
 msgid "Show your name on item page if you recently edited it"
 msgstr ""
+"Mostrar tu nombre en la página del elemento si lo editaste recientemente"
 
 #: users/templates/users/preferences.html:234
 msgid "Do not show me item recommendations"
-msgstr ""
+msgstr "No mostrarme recomendaciones de elementos"
 
 #: users/templates/users/preferences.html:237
-msgid "Recommendations are generated only from public marks, processed in batch on this server. Your private and follower-only marks are never used as a signal for anyone, and we never share your data with third parties for this feature. When you share marks publicly and keep your profile discoverable, your marks help others here and across the Fediverse find things they might enjoy -- that voluntary contribution is what makes the feature work for everyone. If you'd rather not contribute, uncheck \"Include profile, marks and posts in discovery\" on your account page; this setting is published over ActivityPub, so other servers will also stop including you in their discovery features."
+msgid ""
+"Recommendations are generated only from public marks, processed in batch on "
+"this server. Your private and follower-only marks are never used as a signal "
+"for anyone, and we never share your data with third parties for this "
+"feature. When you share marks publicly and keep your profile discoverable, "
+"your marks help others here and across the Fediverse find things they might "
+"enjoy -- that voluntary contribution is what makes the feature work for "
+"everyone. If you'd rather not contribute, uncheck \"Include profile, marks "
+"and posts in discovery\" on your account page; this setting is published "
+"over ActivityPub, so other servers will also stop including you in their "
+"discovery features."
 msgstr ""
+"Las recomendaciones se generan únicamente a partir de registros públicos, "
+"procesados por lotes en este servidor. Tus registros privados y visibles "
+"solo para seguidores nunca se utilizan como señal para nadie, y nunca "
+"compartimos tus datos con terceros para esta función. Cuando compartes "
+"registros públicamente y mantienes tu perfil visible en el descubrimiento, "
+"tus registros ayudan a otras personas aquí y en el fediverso a encontrar "
+"cosas que podrían disfrutar; esa contribución voluntaria es lo que hace que "
+"la función funcione para todos. Si prefieres no contribuir, desmarca "
+"\"Incluir el perfil, los registros y las publicaciones en el "
+"descubrimiento\" en la página de tu cuenta; esta configuración se publica a "
+"través de ActivityPub, por lo que otros servidores también dejarán de "
+"incluirte en sus funciones de descubrimiento."
 
 #: users/templates/users/preferences.html:240
 msgid "View hidden recommendations"
@@ -9246,120 +9474,130 @@ msgstr "Ver recomendaciones ocultas"
 
 #: users/templates/users/profile_actions.html:12
 msgid "Click to unblock"
-msgstr ""
+msgstr "Haz clic para desbloquear"
 
 #: users/templates/users/profile_actions.html:13
 msgid "Are you sure to unblock?"
-msgstr ""
+msgstr "¿Estás seguro de que quieres desbloquear?"
 
 #: users/templates/users/profile_actions.html:16
 msgid "Blocked"
-msgstr ""
+msgstr "Bloqueado"
 
 #: users/templates/users/profile_actions.html:29
 msgid "User profile"
-msgstr ""
+msgstr "Perfil de usuario"
 
 #: users/templates/users/profile_actions.html:46
 msgid "Original home"
-msgstr ""
+msgstr "Inicio original"
 
 #: users/templates/users/profile_actions.html:53
 msgid "Admin"
-msgstr ""
+msgstr "Administrador"
 
 #: users/templates/users/profile_actions.html:59
 msgid "Staff"
-msgstr ""
+msgstr "Equipo"
 
 #: users/templates/users/profile_actions.html:66
 msgid "Compose a message"
-msgstr ""
+msgstr "Redactar un mensaje"
 
 #: users/templates/users/profile_actions.html:80
 msgid "Accept follow request"
-msgstr ""
+msgstr "Aceptar solicitud de seguimiento"
 
 #: users/templates/users/profile_actions.html:82
 msgid "Sure to accept follow request?"
-msgstr ""
+msgstr "¿Seguro que desea aceptar la solicitud de seguimiento?"
 
 #: users/templates/users/profile_actions.html:90
 msgid "Reject follow request"
-msgstr ""
+msgstr "Rechazar solicitud de seguimiento"
 
 #: users/templates/users/profile_actions.html:92
 msgid "Sure to reject follow request?"
-msgstr ""
+msgstr "¿Seguro que desea rechazar la solicitud de seguimiento?"
 
 #: users/templates/users/profile_actions.html:102
 msgid "Click to unfollow"
-msgstr ""
+msgstr "Haga clic para dejar de seguir"
 
 #: users/templates/users/profile_actions.html:104
 msgid "Sure to unfollow?"
-msgstr ""
+msgstr "¿Seguro que desea dejar de seguir?"
 
 #: users/templates/users/profile_actions.html:113
 msgid "Click to cancel follow request"
-msgstr ""
+msgstr "Haga clic para cancelar la solicitud de seguimiento"
 
 #: users/templates/users/profile_actions.html:115
 msgid "Sure to cancel follow request?"
-msgstr ""
+msgstr "¿Seguro que desea cancelar la solicitud de seguimiento?"
 
 #: users/templates/users/profile_actions.html:124
 msgid "Click to follow"
-msgstr ""
+msgstr "Haga clic para seguir"
 
 #: users/templates/users/profile_actions.html:125
 msgid "Sure to follow?"
-msgstr ""
+msgstr "¿Seguro que desea seguir?"
 
 #: users/templates/users/profile_actions.html:135
 msgid "Click to mute"
-msgstr ""
+msgstr "Haga clic para silenciar"
 
 #: users/templates/users/profile_actions.html:144
 msgid "Click to unmute"
-msgstr ""
+msgstr "Haga clic para dejar de silenciar"
 
 #: users/templates/users/profile_actions.html:154
 msgid "Click to block"
-msgstr ""
+msgstr "Haga clic para bloquear"
 
 #: users/templates/users/profile_actions.html:155
 msgid "Sure to block?"
-msgstr ""
+msgstr "¿Seguro que desea bloquear?"
 
 #: users/templates/users/register.html:23
 #, python-format
 msgid "Your username on %(site_name)s"
-msgstr ""
+msgstr "Su nombre de usuario en %(site_name)s"
 
 #: users/templates/users/register.html:25
 msgid "2-30 alphabets, numbers or underscore, can't be changed once saved"
 msgstr ""
+"De 2 a 30 letras, números o guiones bajos; no se puede cambiar una vez "
+"guardado"
 
 #: users/templates/users/register.html:68
-msgid "Use display name, bio and avatar from the social network you authenticated with"
+msgid ""
+"Use display name, bio and avatar from the social network you authenticated "
+"with"
 msgstr ""
+"Use el nombre visible, la biografía y el avatar de la red social con la que "
+"se autenticó"
 
 #: users/templates/users/register.html:76
-msgid "Add follow, mute and block list from the social network you authenticated with"
+msgid ""
+"Add follow, mute and block list from the social network you authenticated "
+"with"
 msgstr ""
+"Añadir las listas de seguidos, silenciados y bloqueados de la red social con "
+"la que te autenticaste"
 
 #: users/templates/users/register.html:102
 msgid "Close"
-msgstr ""
+msgstr "Cerrar"
 
 #: users/templates/users/register.html:108
 msgid "Cut the sh*t and get me in!"
-msgstr ""
+msgstr "¡Deja de joder y déjame entrar!"
 
 #: users/templates/users/relationship_list.html:16
 msgid "Export"
-msgstr ""
+msgstr "Exportar"
 
 #: users/templates/users/data.html:38
 msgid "Export your data"
@@ -9371,7 +9609,7 @@ msgstr ""
 
 #: users/templates/users/relationship_list.html:20
 msgid "You may download the list here."
-msgstr ""
+msgstr "Puedes descargar la lista aquí."
 
 #: users/templates/users/rym_import.html:9
 #: users/templates/users/rym_import.html:26
@@ -9517,48 +9755,66 @@ msgstr ""
 
 #: users/templates/users/user_task_status.html:29
 msgid "Failed items"
-msgstr ""
+msgstr "Elementos fallidos"
 
 #: users/templates/users/user_task_status.html:33
 msgid "Failed links, you may have to mark them manually"
-msgstr ""
+msgstr "Enlaces fallidos, es posible que tengas que registrarlos manualmente"
 
 #: users/templates/users/verify.html:22
 msgid "Please enter the verification code you received."
-msgstr ""
+msgstr "Introduce el código de verificación que recibiste."
 
 #: users/templates/users/verify_email.html:10
 #: users/templates/users/verify_email.html:19
 msgid "Verify your email"
-msgstr ""
+msgstr "Verifica tu correo electrónico"
 
 #: users/templates/users/verify_email.html:22
 msgid "Verified successfully."
-msgstr ""
+msgstr "Verificado correctamente."
 
 #: users/templates/users/verify_email.html:30
 msgid "Login again"
-msgstr ""
+msgstr "Inicia sesión de nuevo"
 
 #: users/templates/users/welcome.html:19
 msgid "Welcome"
-msgstr ""
+msgstr "Bienvenido"
 
 #: users/templates/users/welcome.html:21
 #, python-format
 msgid ""
 "\n"
-"              %(site_name)s is flourishing because of collaborations and contributions from users like you. Please read our <a href=\"/pages/rules\">rules</a>, and feel free to <a href=\"%(support_link)s\">contact us</a> if you have any question or feedback.\n"
+"              %(site_name)s is flourishing because of collaborations and "
+"contributions from users like you. Please read our <a href=\"/pages/"
+"rules\">rules</a>, and feel free to <a href=\"%(support_link)s\">contact us</"
+"a> if you have any question or feedback.\n"
 "        "
 msgstr ""
+"\n"
+"              %(site_name)s está floreciendo gracias a las colaboraciones y "
+"contribuciones de usuarios como tú. Lee nuestras <a href=\"/pages/rules\">"
+"reglas</a> y no dudes en <a href=\"%(support_link)s\">contactarnos</a> si "
+"tienes alguna pregunta o comentario.\n"
+"        "
 
 #: users/templates/users/welcome.html:34
-msgid "Set up a passkey to sign in quickly next time using your fingerprint, face, or screen lock."
+msgid ""
+"Set up a passkey to sign in quickly next time using your fingerprint, face, "
+"or screen lock."
 msgstr ""
+"Configura una clave de acceso para iniciar sesión rápidamente la próxima vez "
+"con tu huella dactilar, rostro o bloqueo de pantalla."
 
 #: users/templates/users/welcome.html:36
-msgid "Creating a passkey is highly recommended, as the website or email you use to create this account may not be always available."
+msgid ""
+"Creating a passkey is highly recommended, as the website or email you use to "
+"create this account may not be always available."
 msgstr ""
+"Se recomienda encarecidamente crear una clave de acceso, ya que es posible "
+"que el sitio web o el correo electrónico que uses para crear esta cuenta no "
+"siempre estén disponibles."
 
 #: users/templates/users/welcome.html:40
 msgid "Create passkey"
@@ -9566,37 +9822,40 @@ msgstr "Crear llave de acceso"
 
 #: users/templates/users/welcome.html:44
 msgid "Maybe later"
-msgstr ""
+msgstr "Quizás más tarde"
 
 #: users/templates/users/welcome.html:73
 msgid "Passkey created"
-msgstr ""
+msgstr "Clave de acceso creada"
 
 #: users/views/account.py:131
 msgid "This username is already in use."
-msgstr ""
+msgstr "Este nombre de usuario ya está en uso."
 
 #: users/views/account.py:142
 msgid "This email address is already in use."
-msgstr ""
+msgstr "Esta dirección de correo electrónico ya está en uso."
 
 #: users/views/account.py:145
 msgid "Email addresses from this domain are not accepted."
-msgstr ""
+msgstr "No se aceptan direcciones de correo electrónico de este dominio."
 
 #: users/views/account.py:244
-#, fuzzy
-#| msgid "Registration captcha for email only"
 msgid "Registration with email is not available"
-msgstr "Captcha de registro solo para correo electrónico"
+msgstr "El registro con email no está disponible"
 
 #: users/views/account.py:246
-msgid "Only accounts that already have this email address linked can log in with it. Please use a different login method."
+msgid ""
+"Only accounts that already have this email address linked can log in with "
+"it. Please use a different login method."
 msgstr ""
+"Solo las cuentas que ya tengan vinculada esta dirección de correo "
+"electrónico pueden iniciar sesión con ella. Utiliza otro método de inicio de "
+"sesión."
 
 #: users/views/account.py:279 users/views/account.py:398
 msgid "Registration is for invitation only"
-msgstr ""
+msgstr "El registro es únicamente por invitación"
 
 #: users/views/account.py:290 users/views/account.py:362
 msgid "Time is up"
@@ -9605,35 +9864,31 @@ msgstr "Se acabó el tiempo"
 #: users/views/account.py:291 users/views/account.py:334
 #: users/views/account.py:363
 msgid "Please log in again to continue registration."
-msgstr ""
+msgstr "Inicia sesión de nuevo para continuar con el registro."
 
 #: users/views/account.py:337
 msgid "That is not quite right. Here is a new set."
-msgstr ""
+msgstr "Eso no es del todo correcto. Aquí tienes un conjunto nuevo."
 
 #: users/views/account.py:349
 msgid "Too many attempts"
-msgstr ""
+msgstr "Demasiados intentos"
 
 #: users/views/account.py:350
 msgid "Please try again later."
 msgstr "Inténtalo de nuevo más tarde."
 
-#: users/views/account.py:439
-msgid "Username already taken. Please try again."
-msgstr ""
-
 #: users/views/account.py:469
 msgid "Valid username required"
-msgstr ""
+msgstr "Se requiere un nombre de usuario válido"
 
 #: users/views/account.py:558
 msgid "Account is being deleted."
-msgstr ""
+msgstr "La cuenta se está eliminando."
 
 #: users/views/account.py:561
 msgid "Account mismatch."
-msgstr ""
+msgstr "La cuenta no coincide."
 
 #: users/views/data.py:315 users/views/data.py:341
 msgid "Export file not available."
@@ -9781,24 +10036,24 @@ msgstr ""
 
 #: users/views/webauthn.py:113
 msgid "Passkey registration failed"
-msgstr ""
+msgstr "Registro de clave de acceso fallido"
 
 #: users/views/webauthn.py:132
 msgid "Credential already registered"
-msgstr ""
+msgstr "Credencial ya registrada"
 
 #: users/views/webauthn.py:176 users/views/webauthn.py:183
 #: users/views/webauthn.py:192
 msgid "Passkey not recognized"
-msgstr ""
+msgstr "Passkey no reconocida"
 
 #: users/views/webauthn.py:197
 msgid "Account is inactive"
-msgstr ""
+msgstr "La cuenta está inactiva"
 
 #: users/views/webauthn.py:214
 msgid "Passkey verification failed"
-msgstr ""
+msgstr "Error al verificar la Passkey"
 
 #: users/views/webauthn.py:242 users/views/webauthn.py:266
 msgid "Passkey not found"
@@ -12489,6 +12744,41 @@ msgid "You finished %(counter)s title in %(year)s."
 msgid_plural "You finished %(counter)s titles in %(year)s."
 msgstr[0] "Has terminado %(counter)s título en %(year)s."
 msgstr[1] "Has terminado %(counter)s títulos en %(year)s."
+
+#: journal/templates/action_make_private_post.html:13
+#: users/templates/users/_make_private_section.html:22
+msgid "Make private"
+msgstr "Hacer privada"
+
+#: users/templates/users/_make_private_section.html:8
+msgid "Stop making posts private? Posts already made private stay private."
+msgstr ""
+"¿Dejar de convertir publicaciones en privadas? Las publicaciones que ya se "
+"hayan convertido en privadas seguirán siéndolo."
+
+#: users/templates/users/_make_private_section.html:9
+msgid "Stop"
+msgstr "Detener"
+
+#: users/templates/users/_make_private_section.html:14
+msgid "Make these posts private? You cannot undo this."
+msgstr "¿Hacer privadas estas publicaciones? No puedes deshacer esto."
+
+#: users/templates/users/_make_private_section.html:17
+msgid "Posts to make private"
+msgstr "Publicaciones que se harán privadas"
+
+#: users/templates/users/_make_private_section.html:18
+msgid "Posts older than 3 months"
+msgstr "Publicaciones de más de 3 meses"
+
+#: users/templates/users/_make_private_section.html:19
+msgid "Posts older than 1 year"
+msgstr "Publicaciones de más de 1 año"
+
+#: users/templates/users/_make_private_section.html:20
+msgid "All posts"
+msgstr "Todas las publicaciones"
 
 #~ msgid "Journal"
 #~ msgstr "Diario"
