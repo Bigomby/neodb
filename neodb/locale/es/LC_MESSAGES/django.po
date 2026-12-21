@@ -70,7 +70,7 @@ msgstr "Valor de identificador principal"
 
 #: catalog/forms.py:177
 msgid "Invalid date, expecting YYYY, YYYY-MM or YYYY-MM-DD."
-msgstr ""
+msgstr "Fecha no válida, se esperaba AAAA, AAAA-MM o AAAA-MM-DD."
 
 #: catalog/models/book.py:141 catalog/models/book.py:160
 #: catalog/models/common.py:290 catalog/models/common.py:308
@@ -194,11 +194,11 @@ msgstr "BooksTW"
 #: catalog/models/common.py:31 catalog/models/common.py:95
 #: catalog/models/common.py:97
 msgid "Bibliotek.dk"
-msgstr ""
+msgstr "Bibliotek.dk"
 
 #: catalog/models/common.py:32 catalog/models/common.py:96
 msgid "eReolen.dk"
-msgstr ""
+msgstr "eReolen.dk"
 
 #: catalog/models/common.py:33 catalog/models/common.py:78
 #: catalog/templates/movie.html:41 catalog/templates/people.html:39
@@ -228,7 +228,7 @@ msgstr "Steam"
 
 #: catalog/models/common.py:39 catalog/models/common.py:119
 msgid "itch.io"
-msgstr ""
+msgstr "itch.io"
 
 #: catalog/models/common.py:40 catalog/models/common.py:120
 msgid "Bangumi"
@@ -280,7 +280,7 @@ msgstr "WikiData"
 
 #: catalog/models/common.py:52 catalog/models/common.py:129
 msgid "Open Library"
-msgstr ""
+msgstr "Open Library"
 
 #: catalog/models/common.py:53
 msgid "MusicBrainz"
@@ -288,7 +288,7 @@ msgstr "MusicBrainz"
 
 #: catalog/models/common.py:54
 msgid "WorldCat"
-msgstr ""
+msgstr "WorldCat"
 
 #: catalog/models/common.py:55 catalog/models/common.py:131
 msgid "MobyGames"
@@ -296,7 +296,7 @@ msgstr "MobyGames"
 
 #: catalog/models/common.py:56 catalog/models/common.py:132
 msgid "StoryGraph"
-msgstr ""
+msgstr "StoryGraph"
 
 #: catalog/models/common.py:57 catalog/models/common.py:123
 msgid "YouTube Music"
@@ -304,31 +304,31 @@ msgstr "YouTube Music"
 
 #: catalog/models/common.py:58
 msgid "RateYourMusic"
-msgstr ""
+msgstr "RateYourMusic"
 
 #: catalog/models/common.py:59
 msgid "AniList"
-msgstr ""
+msgstr "AniList"
 
 #: catalog/models/common.py:60
 msgid "Readmoo"
-msgstr ""
+msgstr "Readmoo"
 
 #: catalog/models/common.py:61
 msgid "MyAnimeList"
-msgstr ""
+msgstr "MyAnimeList"
 
 #: catalog/models/common.py:62 catalog/models/common.py:143
 msgid "MangaUpdates"
-msgstr ""
+msgstr "MangaUpdates"
 
 #: catalog/models/common.py:63
 msgid "TheTVDB"
-msgstr ""
+msgstr "TheTVDB"
 
 #: catalog/models/common.py:64
 msgid "BnF"
-msgstr ""
+msgstr "BnF"
 
 #: catalog/models/common.py:69
 msgid "ISBN10"
@@ -360,7 +360,7 @@ msgstr "GTIN UPC EAN"
 
 #: catalog/models/common.py:76
 msgid "OCLC Number"
-msgstr ""
+msgstr "Número OCLC"
 
 #: catalog/models/common.py:77
 msgid "RSS Feed URL"
@@ -420,7 +420,7 @@ msgstr "Libro de BooksTW"
 
 #: catalog/models/common.py:94
 msgid "Readmoo Book"
-msgstr ""
+msgstr "Libro de Readmoo"
 
 #: catalog/models/common.py:98
 msgid "BnF Catalogue"
@@ -472,11 +472,11 @@ msgstr "Persona de TMDB"
 
 #: catalog/models/common.py:114
 msgid "Open Library Author"
-msgstr ""
+msgstr "Autor de Open Library"
 
 #: catalog/models/common.py:115
 msgid "IGDB Company"
-msgstr ""
+msgstr "Compañía de IGDB"
 
 #: catalog/models/common.py:116
 msgid "IGDB Game"
@@ -492,27 +492,27 @@ msgstr "Juego de Steam"
 
 #: catalog/models/common.py:130
 msgid "Open Library Work"
-msgstr ""
+msgstr "Trabajo de Open Library"
 
 #: catalog/models/common.py:133
 msgid "RateYourMusic Release"
-msgstr ""
+msgstr "Lanzamiento de RateYourMusic"
 
 #: catalog/models/common.py:137
 msgid "AniList Anime"
-msgstr ""
+msgstr "Anime de AniList"
 
 #: catalog/models/common.py:138
 msgid "AniList Manga"
-msgstr ""
+msgstr "Manga de AniList"
 
 #: catalog/models/common.py:139
 msgid "MyAnimeList Anime"
-msgstr ""
+msgstr "Anime de MyAnimeList"
 
 #: catalog/models/common.py:140
 msgid "MyAnimeList Manga"
-msgstr ""
+msgstr "Manga de MyAnimeList"
 
 #: catalog/models/common.py:146
 msgid "TheTVDB Series"
@@ -607,7 +607,7 @@ msgstr "Colección"
 
 #: catalog/models/common.py:188 catalog/models/common.py:201
 msgid "Person / Organization"
-msgstr ""
+msgstr "Persona / Organización"
 
 #: catalog/models/common.py:192 catalog/models/common.py:206
 #: common/templates/_header.html:37
@@ -668,27 +668,29 @@ msgstr "pendiente"
 
 #: catalog/models/creator.py:27
 msgid "verified"
-msgstr ""
+msgstr "verificado"
 
 #: catalog/models/creator.py:28
 msgid "failed"
-msgstr ""
+msgstr "Fallado"
 
 #: catalog/models/creator.py:31
 msgid "no feed url available for this item"
-msgstr ""
+msgstr "no hay URL de feed disponible para este elemento"
 
 #: catalog/models/creator.py:32
 msgid "unable to fetch or parse the feed"
-msgstr ""
+msgstr "No se ha podido obtener o parsear el feed"
 
 #: catalog/models/creator.py:33
 msgid "no audio episode found in the feed"
-msgstr ""
+msgstr "No se ha encontrado ningún episodio de audio en el feed"
 
 #: catalog/models/creator.py:36
 msgid "no matching identity found in the feed or its linked website"
 msgstr ""
+"No se ha encontrado ninguna identidad que coincida en el feed o en el sitio "
+"enlazado"
 
 #: catalog/models/game.py:30
 msgid "Main Game"
@@ -743,7 +745,7 @@ msgstr "fecha de publicación"
 #: catalog/models/music.py:128 catalog/models/tv.py:249
 #: catalog/models/tv.py:476
 msgid "YYYY, YYYY-MM or YYYY-MM-DD"
-msgstr ""
+msgstr "YYYY, YYYY-MM o YYY-MM-DD"
 
 #: catalog/models/game.py:169 catalog/templates/game.html:17
 msgid "release type"
@@ -819,15 +821,15 @@ msgstr "productora"
 
 #: catalog/models/item.py:247
 msgid "record label"
-msgstr ""
+msgstr "Sello discográfico"
 
 #: catalog/models/item.py:248
 msgid "distributor"
-msgstr ""
+msgstr "distribuidor"
 
 #: catalog/models/item.py:249
 msgid "studio"
-msgstr ""
+msgstr "estudio"
 
 #: catalog/models/item.py:250 catalog/models/performance.py:231
 #: catalog/models/performance.py:438
@@ -855,7 +857,7 @@ msgstr "nombre"
 
 #: catalog/models/item.py:282 catalog/templates/_item_credits_list.html:30
 msgid "character name"
-msgstr ""
+msgstr "nombre del personaje"
 
 #: catalog/models/item.py:420 catalog/models/item.py:452
 #: journal/models/collection.py:108
@@ -885,7 +887,7 @@ msgstr "ID de la fuente"
 
 #: catalog/models/item.py:1722
 msgid "source url"
-msgstr "URL de la fuente"
+msgstr "URL de origen"
 
 #: catalog/models/item.py:1738
 msgid "IdType of the source site"
@@ -969,7 +971,7 @@ msgstr "Actor de voz"
 
 #: catalog/models/people.py:47
 msgid "Host"
-msgstr ""
+msgstr "Anfitrión"
 
 #: catalog/models/people.py:48
 msgid "Playwright"
@@ -997,7 +999,7 @@ msgstr "Editor"
 
 #: catalog/models/people.py:56
 msgid "Distributor"
-msgstr ""
+msgstr "Distribuidor"
 
 #: catalog/models/people.py:57
 msgid "Production Company"
@@ -1005,7 +1007,7 @@ msgstr "Productora"
 
 #: catalog/models/people.py:58
 msgid "Record Label"
-msgstr ""
+msgstr "Sello discográfico"
 
 #: catalog/models/people.py:59
 msgid "Developer"
@@ -1013,7 +1015,7 @@ msgstr "Herramientas de desarrollador"
 
 #: catalog/models/people.py:60
 msgid "Studio"
-msgstr ""
+msgstr "Estudio"
 
 #: catalog/models/people.py:61
 msgid "Publishing House"
@@ -1025,15 +1027,15 @@ msgstr "Compañía teatral"
 
 #: catalog/models/people.py:63
 msgid "Crew"
-msgstr ""
+msgstr "Reparto"
 
 #: catalog/models/people.py:151
 msgid "type"
-msgstr ""
+msgstr "tipo"
 
 #: catalog/models/people.py:163
 msgid "bio"
-msgstr ""
+msgstr "biografía"
 
 #: catalog/models/people.py:172
 msgid "date of birth"
@@ -1045,11 +1047,11 @@ msgstr "fecha de fallecimiento"
 
 #: catalog/models/people.py:486
 msgid "character"
-msgstr ""
+msgstr "personaje"
 
 #: catalog/models/people.py:490
 msgid "Character name for actor roles"
-msgstr ""
+msgstr "Nombre del personaje que interpreta el actor"
 
 #: catalog/models/performance.py:130
 msgid "required"
@@ -1121,27 +1123,27 @@ msgstr "El elemento ha sido fusionado con otro."
 
 #: catalog/templates/_catalog_confirm_item.html:22
 msgid "Item has been marked by users."
-msgstr "El elemento ha sido marcado por los usuarios."
+msgstr "Este elemento ha sido registrado por usuarios."
 
 #: catalog/templates/_catalog_edit_preview.html:11
 msgid "Confirm changes"
-msgstr ""
+msgstr "Confirmar cambios"
 
 #: catalog/templates/_catalog_edit_preview.html:16
 msgid "Please correct the errors below."
-msgstr ""
+msgstr "Por favor, corrija los errores a continuación."
 
 #: catalog/templates/_catalog_edit_preview.html:24
 msgid "Field"
-msgstr ""
+msgstr "Campo"
 
 #: catalog/templates/_catalog_edit_preview.html:25
 msgid "From"
-msgstr ""
+msgstr "De"
 
 #: catalog/templates/_catalog_edit_preview.html:26
 msgid "To"
-msgstr ""
+msgstr "A"
 
 #: catalog/templates/_catalog_edit_preview.html:45
 msgid "No changes detected."
@@ -1150,7 +1152,7 @@ msgstr "No se detectaron cambios."
 #: catalog/templates/_catalog_edit_preview.html:54
 #: users/templates/users/register.html:100
 msgid "Confirm and save"
-msgstr ""
+msgstr "Confirmar y guardar"
 
 #: catalog/templates/_catalog_edit_preview.html:57
 msgid "Back to editing"
@@ -1171,6 +1173,7 @@ msgstr "Colecciones"
 #: catalog/templates/_discover_collections.html:8
 msgid "Lists made by members, most recently updated first."
 msgstr ""
+"Listas hechas por los miembros, las actualizadas más recientemente primero."
 
 #: catalog/templates/_discover_collections.html:12
 #: catalog/templates/_discover_shelf.html:14
@@ -1178,7 +1181,7 @@ msgstr ""
 #: catalog/templates/discover.html:196 catalog/templates/discover.html:225
 #: journal/templates/profile.html:75 journal/templates/profile_items.html:16
 msgid "Scroll left"
-msgstr ""
+msgstr "Desplazar hacia la izquierda"
 
 #: catalog/templates/_discover_collections.html:18
 #: catalog/templates/_discover_shelf.html:20
@@ -1186,16 +1189,16 @@ msgstr ""
 #: catalog/templates/discover.html:202 catalog/templates/discover.html:231
 #: journal/templates/profile.html:81 journal/templates/profile_items.html:22
 msgid "Scroll right"
-msgstr ""
+msgstr "Desplazar hacia la derecha"
 
 #: catalog/templates/_discover_originals.html:5
 #: catalog/templates/_discover_originals.html:10
 msgid "Fediverse originals"
-msgstr ""
+msgstr "Originales del Fediverso"
 
 #: catalog/templates/_discover_originals.html:12
 msgid "Podcasts by creators on the Fediverse. Play right on this page."
-msgstr ""
+msgstr "Pódcasts de creadores del Fediverso. Escúchalos aquí mismo."
 
 #: catalog/templates/_discover_originals.html:15
 msgid "All original shows"
@@ -1226,14 +1229,14 @@ msgstr "Tendencias"
 
 #: catalog/templates/_discover_spotlight.html:9
 msgid "Marked most across the Fediverse recently."
-msgstr ""
+msgstr "Los más registrados en el Fediverso últimamente."
 
 #: catalog/templates/_discover_spotlight.html:41
 #, python-format
 msgid "Marked by %(counter)s person recently"
 msgid_plural "Marked by %(counter)s people recently"
-msgstr[0] "Marcado por %(counter)s persona recientemente"
-msgstr[1] "Marcado por %(counter)s personas recientemente"
+msgstr[0] "Registrado por %(counter)s persona recientemente"
+msgstr[1] "Registrado por %(counter)s personas recientemente"
 
 #: catalog/templates/_discover_tags.html:4
 #: catalog/templates/_discover_tags.html:6
@@ -1243,11 +1246,16 @@ msgstr "Etiquetas destacadas"
 
 #: catalog/templates/_discover_tags.html:7
 msgid "Most used public tags in the last two weeks."
-msgstr ""
+msgstr "Etiquetas públicas más usadas en las últimas dos semanas."
 
 #: catalog/templates/_fetch_failed.html:4
-msgid "Unable to fetch from the link, please check again. Some sites may require login for certain links, please manually create them here."
-msgstr "No se ha podido obtener la información del enlace, por favor inténtalo de nuevo. Algunas webs requieren autenticación para ciertos enlaces, por favor añáde la información manualmente si es neceario."
+msgid ""
+"Unable to fetch from the link, please check again. Some sites may require "
+"login for certain links, please manually create them here."
+msgstr ""
+"No se ha podido obtener la información del enlace, por favor inténtalo de "
+"nuevo. Algunas webs requieren autenticación para ciertos enlaces, por favor "
+"añáde la información manualmente si es neceario."
 
 #: catalog/templates/_item_card_metadata_base.html:25
 #: catalog/templates/item_base.html:241
@@ -1311,13 +1319,13 @@ msgstr "comentar este episodio"
 #: catalog/templates/_item_cover_card_body.html:35
 #: catalog/templates/_item_user_pieces.html:77
 msgid "Set progress"
-msgstr ""
+msgstr "Establecer progreso"
 
 #: catalog/templates/_item_cover_card_body.html:56
 #: catalog/templates/_item_cover_card_body.html:57
 #: journal/templates/_list_item.html:36
 msgid "Not interested"
-msgstr ""
+msgstr "No me interesa"
 
 #: catalog/templates/_item_credits_list.html:9
 msgid "Linked to a person page"
@@ -1325,11 +1333,11 @@ msgstr "Vinculado a una página de persona"
 
 #: catalog/templates/_item_credits_list.html:15
 msgid "Click to edit character name"
-msgstr ""
+msgstr "Haga clic para editar el nombre del personaje"
 
 #: catalog/templates/_item_credits_list.html:37
 msgid "Remove this credit?"
-msgstr ""
+msgstr "¿Eliminar este crédito?"
 
 #: catalog/templates/_item_credits_list.html:38
 #: catalog/templates/catalog_verify.html:85
@@ -1340,23 +1348,23 @@ msgstr "Quitar"
 
 #: catalog/templates/_item_credits_list.html:44
 msgid "No credits yet."
-msgstr ""
+msgstr "Aún no hay créditos."
 
 #: catalog/templates/_item_credits_list.html:56
 msgid "Name or /people/... URL"
-msgstr ""
+msgstr "Nombre o URL /people/..."
 
 #: catalog/templates/_item_credits_list.html:60
 msgid "Add"
-msgstr ""
+msgstr "Añadir"
 
 #: catalog/templates/_item_notes.html:73 catalog/templates/_item_notes.html:84
 msgid "More notes from them"
-msgstr ""
+msgstr "Más notas de esta persona"
 
 #: catalog/templates/_item_notes.html:99
 msgid "Take some note or quote"
-msgstr ""
+msgstr "Añada una nota o cita"
 
 #: catalog/templates/_item_reviews.html:52
 msgid "Write a review"
@@ -1364,7 +1372,7 @@ msgstr "Escribir una reseña"
 
 #: catalog/templates/_item_similar.html:13
 msgid "More like this"
-msgstr ""
+msgstr "Más como esto"
 
 #: catalog/templates/_item_user_mark_history.html:25
 msgid "No history."
@@ -1372,15 +1380,15 @@ msgstr "sin historial."
 
 #: catalog/templates/_item_user_mark_history.html:34
 msgid "Sure to clear mark history?"
-msgstr "¿estás seguro de limpiar el historial?"
+msgstr "¿Seguro que quieres limpiar el historial de registros?"
 
 #: catalog/templates/_item_user_mark_history.html:34
 msgid "Clear mark history"
-msgstr "limpiar el historial de marcadores"
+msgstr "Limpiar el historial de registros"
 
 #: catalog/templates/_item_user_mark_history.html:36
 msgid "Clear history will not remove current mark"
-msgstr "limpiar el historial no eliminará el marcador actual"
+msgstr "Limpiar el historial no eliminará el registro actual"
 
 #: catalog/templates/_item_user_pieces.html:5
 msgid "My comment and tags"
@@ -1417,7 +1425,7 @@ msgstr "mi colección"
 
 #: catalog/templates/_item_user_pieces.html:196
 msgid "Mark history"
-msgstr "historial de marcadores"
+msgstr "Historial de registros"
 
 #: catalog/templates/_reco_dismissed_body.html:5
 #: catalog/templates/_reco_dismissed_row.html:12
@@ -1427,21 +1435,19 @@ msgstr "Oculto de las recomendaciones."
 #: catalog/templates/_reco_dismissed_body.html:10
 #: catalog/templates/_reco_dismissed_row.html:8
 msgid "Undo"
-msgstr ""
+msgstr "Deshacer"
 
 #: catalog/templates/_reco_seeds.html:3
 #, python-format
 msgid "Because of <a href=\"%(url)s\">%(title)s</a>"
-msgstr ""
+msgstr "Debido a <a href=\"%(url)s\">%(title)s</a>"
 
 #: catalog/templates/_reco_seeds.html:7
-#, fuzzy, python-format
-#| msgid "%(counter)s min read"
-#| msgid_plural "%(counter)s min read"
+#, python-format
 msgid "and %(counter)s more"
 msgid_plural "and %(counter)s more"
-msgstr[0] "%(counter)s min de lectura"
-msgstr[1] "%(counter)s min de lectura"
+msgstr[0] "y %(counter)s más"
+msgstr[1] "y %(counter)s más"
 
 #: catalog/templates/_search_suggest.html:2
 msgid "Suggestions"
@@ -1484,7 +1490,7 @@ msgstr "La edición de este elemento está restringida."
 
 #: catalog/templates/_sidebar_edit.html:33
 msgid "This item is maintained by its verified creators."
-msgstr ""
+msgstr "Este elemento lo mantienen sus creadores verificados."
 
 #: catalog/templates/_sidebar_edit.html:38
 msgid "This item has been deleted."
@@ -1500,7 +1506,7 @@ msgstr "Este elemento ha sido fusionado con otro."
 
 #: catalog/templates/_sidebar_edit.html:53
 msgid "This item has been marked by users."
-msgstr "Este elemento ha sido marcado por usuarios."
+msgstr "Este elemento ha sido registrado por usuarios."
 
 #: catalog/templates/_sidebar_edit.html:58
 msgid "The following items are merged into this item"
@@ -1513,14 +1519,18 @@ msgstr "Sitio web externo"
 #: catalog/templates/_sidebar_edit.html:81
 msgid "Fetch films and TV shows for this person from this external source"
 msgstr ""
+"Obtener películas y series de televisión de esta persona desde esta fuente "
+"externa"
 
 #: catalog/templates/_sidebar_edit.html:82
 msgid "Pull works"
-msgstr ""
+msgstr "Obtener obras"
 
 #: catalog/templates/_sidebar_edit.html:88
 msgid "Existing metadata might get overwritten, sure to proceed?"
-msgstr "Los metadatos existentes podrían ser sobreescritos, ¿estás seguro de continuar?"
+msgstr ""
+"Los metadatos existentes podrían ser sobreescritos, ¿estás seguro de "
+"continuar?"
 
 #: catalog/templates/_sidebar_edit.html:92
 msgid "Fetch again"
@@ -1542,7 +1552,7 @@ msgstr "Portada actual"
 
 #: catalog/templates/_sidebar_edit.html:137
 msgid "Select an image to use as the cover of this item."
-msgstr ""
+msgstr "Seleccione una imagen para usar como portada de este elemento."
 
 #: catalog/templates/_sidebar_edit.html:138
 #: catalog/templates/catalog_edit.html:40
@@ -1579,16 +1589,28 @@ msgid "Fetch all"
 msgstr "Obtener todo"
 
 #: catalog/templates/_sidebar_edit.html:170
-msgid "Due to differences in how Douban, IMDB, and TMDB handle season data, a small number of TV shows and animations may not return correct results. Please manually verify and clean up after updating."
-msgstr "Debido a las diferencias en cómo Douban, IMDB y TMDB manejan la información de las temporadas, un pequeño número de series de TV y animaciones podrían no devolver un resultado correcto. Por favor, verifícalo manualmente y realiza una limpieza después de actualizarlo."
+msgid ""
+"Due to differences in how Douban, IMDB, and TMDB handle season data, a small "
+"number of TV shows and animations may not return correct results. Please "
+"manually verify and clean up after updating."
+msgstr ""
+"Debido a las diferencias en cómo Douban, IMDB y TMDB manejan la información "
+"de las temporadas, un pequeño número de series de TV y animaciones podrían "
+"no devolver un resultado correcto. Por favor, verifícalo manualmente y "
+"realiza una limpieza después de actualizarlo."
 
 #: catalog/templates/_sidebar_edit.html:171
 msgid "Up to 250 episodes will be fetched for a season."
-msgstr ""
+msgstr "Se obtendrán hasta 250 episodios por temporada."
 
 #: catalog/templates/_sidebar_edit.html:174
-msgid "To fetch all episodes, season numbers and IMDB information are required. If filling this out is inconvenient, you can also manually create sub-entries."
-msgstr "Para obtener todos los episodios, se requiere el número de temporada e información de IMDB. Si lo prefieres, también puedes crear manualmente las sub-entradas."
+msgid ""
+"To fetch all episodes, season numbers and IMDB information are required. If "
+"filling this out is inconvenient, you can also manually create sub-entries."
+msgstr ""
+"Para obtener todos los episodios, se requiere el número de temporada e "
+"información de IMDB. Si lo prefieres, también puedes crear manualmente las "
+"sub-entradas."
 
 #: catalog/templates/_sidebar_edit.html:180
 #: catalog/templates/_sidebar_edit.html:191
@@ -1614,7 +1636,7 @@ msgstr "Limpiar temporadas"
 
 #: catalog/templates/_sidebar_edit.html:242
 msgid "Remove seasons not marked"
-msgstr "eliminar temporada sin marcadores"
+msgstr "Quitar las temporadas no registradas"
 
 #: catalog/templates/_sidebar_edit.html:248
 msgid "Merge"
@@ -1643,11 +1665,15 @@ msgstr "Eliminar"
 #: catalog/templates/_sidebar_edit.html:275
 #: catalog/templates/_sidebar_edit.html:279
 msgid "Undo delete"
-msgstr ""
+msgstr "Deshacer eliminación"
 
 #: catalog/templates/_sidebar_edit.html:280
-msgid "Links to external sites and parent item were removed on delete and will not be restored."
+msgid ""
+"Links to external sites and parent item were removed on delete and will not "
+"be restored."
 msgstr ""
+"Los enlaces a sitios externos y al elemento principal se eliminaron durante "
+"el borrado y no se restaurarán."
 
 #: catalog/templates/_sidebar_edit.html:290
 msgid "This edition belongs to the following work"
@@ -1672,7 +1698,7 @@ msgstr "Restricción"
 #: catalog/templates/_sidebar_edit.html:339
 #: journal/templates/collection_update_item_note.html:4
 msgid "Update"
-msgstr ""
+msgstr "Actualizar"
 
 #: catalog/templates/_sidebar_edit.html:344
 msgid "Suggest edits"
@@ -1703,8 +1729,11 @@ msgid "other"
 msgstr "otro"
 
 #: catalog/templates/_sidebar_edit.html:359
-msgid "To suggest merging or association, please include the URL of the target item"
-msgstr "Para sugerir una fusión o asociación, por favor incluye la URL del elemento destino"
+msgid ""
+"To suggest merging or association, please include the URL of the target item"
+msgstr ""
+"Para sugerir una fusión o asociación, por favor incluye la URL del elemento "
+"destino"
 
 #: catalog/templates/_sidebar_edit.html:360
 #: catalog/templates/catalog_verify.html:116
@@ -1713,8 +1742,24 @@ msgid "Submit"
 msgstr "enviar"
 
 #: catalog/templates/_sidebar_edit.html:361
-msgid "As a user of this community, you may edit some metadata of items on this site. If you are unsure whether your edits are appropriate or are unable to make a certain change, you can make suggestions here. Moderators will consider each suggestion, although there is no guarantee that they will always be fully adopted; suggestions may also be viewed or discussed by other community users. If you have suggestions that are not related to a specific item, please contact us. Thank you for your support and contribution."
-msgstr "Como miembro de esta comunidad puedes modificar algunos de los metadatos de las entradas. Si no puedes o no tienes claro si tus cambios son apropiados puedes añadir una sugerencia aquí. El equipo de moderación la tendrán en cuenta, pero no hay garantías de que los cambios sean aplicados. Las sugerencias también podrán ser revisadas y discutidas por otros miembros del la comunidad. Si tienes alguna sugerencia que no esté relacionada con este elemento en particular, por favor contacta con nosotros. Gracias por tu contribución."
+msgid ""
+"As a user of this community, you may edit some metadata of items on this "
+"site. If you are unsure whether your edits are appropriate or are unable to "
+"make a certain change, you can make suggestions here. Moderators will "
+"consider each suggestion, although there is no guarantee that they will "
+"always be fully adopted; suggestions may also be viewed or discussed by "
+"other community users. If you have suggestions that are not related to a "
+"specific item, please contact us. Thank you for your support and "
+"contribution."
+msgstr ""
+"Como miembro de esta comunidad puedes modificar algunos de los metadatos de "
+"las entradas. Si no puedes o no tienes claro si tus cambios son apropiados "
+"puedes añadir una sugerencia aquí. El equipo de moderación la tendrán en "
+"cuenta, pero no hay garantías de que los cambios sean aplicados. Las "
+"sugerencias también podrán ser revisadas y discutidas por otros miembros del "
+"la comunidad. Si tienes alguna sugerencia que no esté relacionada con este "
+"elemento en particular, por favor contacta con nosotros. Gracias por tu "
+"contribución."
 
 #: catalog/templates/_sidebar_search.html:5
 #: journal/templates/_sidebar_search_journal.html:4
@@ -1724,27 +1769,27 @@ msgstr "Filtros de búsqueda"
 #: catalog/templates/_sidebar_search.html:7
 #: journal/templates/_sidebar_search_journal.html:18
 msgid "Filter by one of these categories"
-msgstr ""
+msgstr "Filtrar por una de estas categorías"
 
 #: catalog/templates/_sidebar_search.html:10
 msgid "Filter by public tag"
-msgstr ""
+msgstr "Filtrar por etiqueta pública"
 
 #: catalog/templates/_sidebar_search.html:13
 msgid "Filter by people (director, author, actor)"
-msgstr ""
+msgstr "Filtrar por personas (director, autor, actor)"
 
 #: catalog/templates/_sidebar_search.html:16
 msgid "Filter by company (publisher, troupe)"
-msgstr ""
+msgstr "Filtrar por empresa (editorial, compañía)"
 
 #: catalog/templates/_sidebar_search.html:19
 msgid "Filter by specific year"
-msgstr ""
+msgstr "Filtrar por año específico"
 
 #: catalog/templates/_sidebar_search.html:22
 msgid "Filter by year range"
-msgstr ""
+msgstr "Filtrar por rango de años"
 
 #: catalog/templates/_sidebar_search.html:27
 msgid "Not the result you are looking for?"
@@ -1784,36 +1829,42 @@ msgstr "Añadir actuaciones u obras de teatro"
 
 #: catalog/templates/_sidebar_search.html:59
 msgid "Add a person or organization"
-msgstr ""
+msgstr "Añadir una persona u organización"
 
 #: catalog/templates/_verify_status.html:9
 msgid "Verification in progress, this may take a moment."
-msgstr ""
+msgstr "Verificación en curso, esto puede tardar un momento."
 
 #: catalog/templates/_verify_status.html:14
 msgid "You are a verified creator of this item."
-msgstr ""
+msgstr "Eres un creador verificado de este elemento."
 
 #: catalog/templates/_verify_status.html:16
 msgid "Matched"
 msgstr "Coincidencia"
 
 #: catalog/templates/_verify_status.html:21
-msgid "Sure to remove your creator verification? Anyone will be able to edit this item again."
+msgid ""
+"Sure to remove your creator verification? Anyone will be able to edit this "
+"item again."
 msgstr ""
+"¿Estás seguro de que quieres eliminar tu verificación de creador? Cualquiera "
+"podrá volver a editar este elemento."
 
 #: catalog/templates/_verify_status.html:26
 msgid "Remove my verification"
-msgstr ""
+msgstr "Eliminar mi verificación"
 
 #: catalog/templates/_verify_status.html:31 users/views/account.py:333
 msgid "Verification failed"
-msgstr ""
+msgstr "La verificación ha fallado"
 
 #: catalog/templates/_verify_status.html:39
 #: catalog/templates/_verify_status.html:53
 msgid "I have updated my feed's description or website as described above."
 msgstr ""
+"He actualizado la descripción o el sitio web de mi feed como se describe "
+"arriba."
 
 #: catalog/templates/_verify_status.html:43
 msgid "Try again"
@@ -1825,11 +1876,11 @@ msgstr "Iniciar verificación"
 
 #: catalog/templates/_wikipedia_pages.html:10
 msgid "Wikipedia pages"
-msgstr ""
+msgstr "Páginas de Wikipedia"
 
 #: catalog/templates/_wikipedia_pages.html:22
 msgid "View on Wikidata"
-msgstr ""
+msgstr "Ver en Wikidata"
 
 #: catalog/templates/album.html:22
 msgid "duration"
@@ -1849,7 +1900,7 @@ msgstr "Pistas"
 
 #: catalog/templates/album.html:62
 msgid "Play this album"
-msgstr ""
+msgstr "Reproducir este álbum"
 
 #: catalog/templates/catalog_confirm.html:55 common/views_manage.py:140
 msgid "Yes"
@@ -1869,50 +1920,86 @@ msgstr "Cancelar"
 
 #: catalog/templates/catalog_edit.html:80
 msgid "Open linked people page"
-msgstr ""
+msgstr "Abrir la página de personas enlazada"
 
 #: catalog/templates/catalog_verify.html:21
-msgid "If you are a creator of this podcast, you may verify the ownership, so that only you (and other verified creators) can edit its metadata on this site."
+msgid ""
+"If you are a creator of this podcast, you may verify the ownership, so that "
+"only you (and other verified creators) can edit its metadata on this site."
 msgstr ""
+"Si eres creador de este podcast, puedes verificar la propiedad, de modo que "
+"solo tú (y otros creadores verificados) puedan editar sus metadatos en este "
+"sitio."
 
 #: catalog/templates/catalog_verify.html:22
 msgid "Your recent episodes may also occasionally be featured in discovery."
 msgstr ""
+"Tus episodios recientes también pueden aparecer ocasionalmente en "
+"Descubrimiento."
 
 #: catalog/templates/catalog_verify.html:24
-msgid "To verify, prove you control one of the following identifiers of your account (click to copy):"
+msgid ""
+"To verify, prove you control one of the following identifiers of your "
+"account (click to copy):"
 msgstr ""
+"Para verificar, demuestra que controlas uno de los siguientes "
+"identificadores de tu cuenta (haz clic para copiar):"
 
 #: catalog/templates/catalog_verify.html:30
 #: catalog/templates/catalog_verify.html:48
 #: catalog/templates/catalog_verify.html:54
 #: catalog/templates/catalog_verify.html:62
 msgid "Copied"
-msgstr ""
+msgstr "Copiado"
 
 #: catalog/templates/catalog_verify.html:35
-msgid "You can prove this in a few ways, then start verification: add one of the identifiers above to the podcast feed's description; add a <code>rel=\"me\"</code> link back to one of them on the web page your feed links to (the link verification Mastodon uses); or point your feed's website at your Bluesky handle's own domain."
+msgid ""
+"You can prove this in a few ways, then start verification: add one of the "
+"identifiers above to the podcast feed's description; add a <code>rel=\"me\"</"
+"code> link back to one of them on the web page your feed links to (the link "
+"verification Mastodon uses); or point your feed's website at your Bluesky "
+"handle's own domain."
 msgstr ""
+"Puedes demostrarlo de varias formas y luego iniciar la verificación: añade "
+"uno de los identificadores anteriores a la descripción del feed del pódcast; "
+"añade un <code>rel=\"me\"</code> enlace de vuelta a uno de ellos en la "
+"página web a la que enlaza tu feed (la verificación de enlaces que usa "
+"Mastodon); o apunta el sitio web de tu feed al dominio propio de tu usuario "
+"de Bluesky."
 
 #: catalog/templates/catalog_verify.html:44
-msgid "For example, add this rel=me link to the web page your feed links to (click to copy):"
+msgid ""
+"For example, add this rel=me link to the web page your feed links to (click "
+"to copy):"
 msgstr ""
+"Por ejemplo, añade este enlace rel=me a la página web a la que enlaza tu "
+"feed (haz clic para copiar):"
 
 #: catalog/templates/catalog_verify.html:50
 msgid "Or, in the page's head:"
-msgstr ""
+msgstr "O, en el encabezado de la página:"
 
 #: catalog/templates/catalog_verify.html:57
-msgid "Can't edit the website? Just add a line like this to your feed's description instead (click to copy):"
+msgid ""
+"Can't edit the website? Just add a line like this to your feed's description "
+"instead (click to copy):"
 msgstr ""
+"¿No puedes editar el sitio web? En su lugar, solo añade una línea como esta "
+"a la descripción de tu feed (haz clic para copiar):"
 
 #: catalog/templates/catalog_verify.html:62
 msgid "Welcome to follow me on the Fediverse:"
-msgstr ""
+msgstr "Te invitamos a seguirme en el Fediverso:"
 
 #: catalog/templates/catalog_verify.html:66
-msgid "NeoDB does not re-check this periodically at the moment, but we recommend you keep it so that your audience can discover and connect with you in distributed social media."
+msgid ""
+"NeoDB does not re-check this periodically at the moment, but we recommend "
+"you keep it so that your audience can discover and connect with you in "
+"distributed social media."
 msgstr ""
+"NeoDB no vuelve a comprobar esto periódicamente por el momento, pero te "
+"recomendamos que lo mantengas para que tu audiencia pueda descubrirte y "
+"conectar contigo en las redes sociales descentralizadas."
 
 #: catalog/templates/catalog_verify.html:72
 msgid "Verified creators"
@@ -1920,27 +2007,30 @@ msgstr "Creadores verificados"
 
 #: catalog/templates/catalog_verify.html:82
 msgid "Sure to remove this creator verification?"
-msgstr ""
+msgstr "¿Seguro que quieres eliminar esta verificación de creador?"
 
 #: catalog/templates/catalog_verify.html:95
 msgid "Manually verify a creator"
-msgstr ""
+msgstr "Verificar manualmente a un creador"
 
 #: catalog/templates/catalog_verify.html:102
 msgid "User handle, e.g. @user or @user@instance"
-msgstr ""
+msgstr "Identificador de usuario, p. ej. @user o @user@instance"
 
 #: catalog/templates/catalog_verify.html:103
 msgid "Verify"
-msgstr ""
+msgstr "Verificar"
 
 #: catalog/templates/catalog_verify.html:108
 msgid "Send feedback"
-msgstr ""
+msgstr "Enviar comentarios"
 
 #: catalog/templates/catalog_verify.html:115
-msgid "Questions or issues with creator verification? Let the site moderators know."
+msgid ""
+"Questions or issues with creator verification? Let the site moderators know."
 msgstr ""
+"¿Tienes preguntas o problemas con la verificación de creador? Avísales a los "
+"moderadores del sitio."
 
 #: catalog/templates/discover.html:29 common/templates/common/about.html:32
 #: common/templates/common/about.html:37 common/views_manage.py:35
@@ -1968,52 +2058,67 @@ msgstr "Anuncios"
 
 #: catalog/templates/discover.html:74
 msgid "Free, open and federated"
-msgstr ""
+msgstr "Libre, abierto y federado"
 
 #: catalog/templates/discover.html:75
 msgid "Keep every book, film, album, game and podcast you love on one shelf."
 msgstr ""
+"Guarda todos los libros, películas, álbumes, juegos y pódcasts que te "
+"encanten en un solo estante."
 
 #: catalog/templates/discover.html:77
-msgid "Mark what you read, watch, play and hear. Rate it, review it, put it in a collection, and share it with friends across the Fediverse and Bluesky."
+msgid ""
+"Mark what you read, watch, play and hear. Rate it, review it, put it in a "
+"collection, and share it with friends across the Fediverse and Bluesky."
 msgstr ""
+"Registra lo que lees, ves, juegas y escuchas. Puntúalo, reseñalo, añádelo a "
+"una colección y compártelo con tus amigos en el Fediverso y Bluesky."
 
 #: catalog/templates/discover.html:82 common/templates/common/about.html:34
 msgid "Get started"
-msgstr ""
+msgstr "Comenzar"
 
 #: catalog/templates/discover.html:85
 #, python-format
 msgid "About %(site_name)s"
-msgstr ""
+msgstr "Acerca de %(site_name)s"
 
 #: catalog/templates/discover.html:87 common/templates/common/about.html:41
-msgid "Sign in with a Fediverse account, a Bluesky account, or an email address."
+msgid ""
+"Sign in with a Fediverse account, a Bluesky account, or an email address."
 msgstr ""
+"Inicia sesión con una cuenta del Fediverso, una cuenta de Bluesky o una "
+"dirección de correo electrónico."
 
 #: catalog/templates/discover.html:92
 msgid "On this server"
-msgstr ""
+msgstr "En este servidor"
 
 #: catalog/templates/discover.html:97
 msgid "members"
-msgstr ""
+msgstr "miembros"
 
 #: catalog/templates/discover.html:114
 msgid "Welcome. Let us fill your shelf."
-msgstr ""
+msgstr "Bienvenido. Llenemos tu estantería."
 
 #: catalog/templates/discover.html:115
 msgid "Three short steps unlock recommendations and a feed worth reading."
 msgstr ""
+"Tres breves pasos desbloquean recomendaciones y un feed que merece la pena "
+"leer."
 
 #: catalog/templates/discover.html:121
 msgid "Mark three things you know"
-msgstr ""
+msgstr "Registra tres cosas que conozcas"
 
 #: catalog/templates/discover.html:122
-msgid "Pick from the row below or search for anything. Marks seed your recommendations."
+msgid ""
+"Pick from the row below or search for anything. Marks seed your "
+"recommendations."
 msgstr ""
+"Elige de la fila de abajo o busca cualquier cosa. Tus registros alimentan "
+"tus recomendaciones."
 
 #: catalog/templates/discover.html:123 common/templates/common/scan.html:35
 #: common/views_manage.py:883 social/templates/feed_events.html:40
@@ -2022,11 +2127,11 @@ msgstr "Buscar"
 
 #: catalog/templates/discover.html:129
 msgid "Follow a few people"
-msgstr ""
+msgstr "Sigue a algunas personas"
 
 #: catalog/templates/discover.html:130
 msgid "Scroll down to what people are saying and follow the voices you like."
-msgstr ""
+msgstr "Desplázate hasta lo que dice la gente y sigue las voces que te gusten."
 
 #: catalog/templates/discover.html:131
 msgid "See posts"
@@ -2037,12 +2142,16 @@ msgid "Bring your history"
 msgstr "Trae tu historial"
 
 #: catalog/templates/discover.html:138
-msgid "Import from Douban, Goodreads, Letterboxd, Steam, Trakt or a podcast OPML file."
+msgid ""
+"Import from Douban, Goodreads, Letterboxd, Steam, Trakt or a podcast OPML "
+"file."
 msgstr ""
+"Importa desde Douban, Goodreads, Letterboxd, Steam, Trakt o un archivo OPML "
+"de pódcast."
 
 #: catalog/templates/discover.html:139
 msgid "Open importers"
-msgstr ""
+msgstr "Abrir importadores"
 
 #: catalog/templates/discover.html:146
 msgid "Sections"
@@ -2062,7 +2171,7 @@ msgstr "todo"
 #: catalog/templates/discover.html:189 catalog/templates/discover.html:246
 #: catalog/views/view.py:1003
 msgid "For you"
-msgstr ""
+msgstr "Para ti"
 
 #: catalog/templates/discover.html:165 common/templates/_header.html:64
 #: journal/templates/user_post_list.html:10
@@ -2076,7 +2185,7 @@ msgstr "Originales"
 
 #: catalog/templates/discover.html:190 catalog/views/view.py:1003
 msgid "Because of what is on your shelf."
-msgstr ""
+msgstr "A partir de lo que hay en tu estantería."
 
 #: catalog/templates/discover.html:218 catalog/views/view.py:1007
 msgid "From people you follow"
@@ -2084,23 +2193,26 @@ msgstr "De personas a las que sigues"
 
 #: catalog/templates/discover.html:219 catalog/views/view.py:1008
 msgid "Marked recently by people you follow."
-msgstr "Marcado recientemente por personas a las que sigues."
+msgstr "Registrado recientemente por personas a las que sigues."
 
 #: catalog/templates/discover.html:247
-msgid "Recommendations appear here once you mark a few things or follow people."
+msgid ""
+"Recommendations appear here once you mark a few things or follow people."
 msgstr ""
+"Las recomendaciones aparecerán aquí cuando registres algunas cosas o sigas a "
+"personas."
 
 #: catalog/templates/discover.html:256 catalog/templates/discover.html:259
 msgid "What people are saying"
-msgstr ""
+msgstr "Lo que dice la gente"
 
 #: catalog/templates/discover.html:260
 msgid "Public marks, comments and reviews from around the Fediverse."
-msgstr ""
+msgstr "Registros públicos, comentarios y reseñas de todo el Fediverso."
 
 #: catalog/templates/discover.html:264
 msgid "Open the feed"
-msgstr ""
+msgstr "Abrir el feed"
 
 #: catalog/templates/discover_list.html:29
 #: catalog/templates/discover_original_podcasts.html:25
@@ -2148,8 +2260,12 @@ msgid "Borrow or buy"
 msgstr "Comprar o tomar prestado"
 
 #: catalog/templates/external_search_results.html:10
-msgid "Some items were found from other websites and instances, click their title to save them locally."
+msgid ""
+"Some items were found from other websites and instances, click their title "
+"to save them locally."
 msgstr ""
+"Algunos elementos se encontraron en otros sitios web e instancias; haz clic "
+"en su título para guardarlos localmente."
 
 #: catalog/templates/fetch_confirm.html:13
 #: catalog/templates/fetch_pending.html:13
@@ -2160,12 +2276,12 @@ msgstr "Resultados de la búsqueda"
 
 #: catalog/templates/fetch_confirm.html:21
 msgid "This link is not in the catalog yet."
-msgstr ""
+msgstr "Este enlace aún no está en el catálogo."
 
 #: catalog/templates/fetch_confirm.html:26
 #, python-format
 msgid "Get the data from %(site_label)s and add it to the catalog?"
-msgstr ""
+msgstr "¿Obtener los datos de %(site_label)s y añadirlos al catálogo?"
 
 #: catalog/templates/fetch_confirm.html:31
 msgid "Fetch"
@@ -2187,11 +2303,13 @@ msgstr "elige una de las temporadas para comentar"
 
 #: catalog/templates/item_base.html:116
 msgid "Mark, comment and collect"
-msgstr "marcar, comentar y coleccionar"
+msgstr "Registrar, comentar y coleccionar"
 
 #: catalog/templates/item_base.html:129
 msgid "Login or register to review or add this item to your collection."
-msgstr "Inicia sesión o regístrate para reseñar o añadir este elemento a tu colección."
+msgstr ""
+"Inicia sesión o regístrate para reseñar o añadir este elemento a tu "
+"colección."
 
 #: catalog/templates/item_base.html:138
 msgid "Related collections"
@@ -2229,14 +2347,14 @@ msgstr "comentarios"
 #: journal/templates/user_mark_list.html:4
 #: journal/templates/user_mark_list.html:7
 msgid "Marks"
-msgstr "Marcas"
+msgstr "Registros"
 
 #: catalog/templates/item_base.html:292
 #: catalog/templates/item_mark_list.html:23
 #: catalog/templates/item_mark_list.html:26
 #: catalog/templates/item_review_list.html:22
 msgid "Marks from people you follow"
-msgstr "marcas de usuarios a los que sigues"
+msgstr "Registros de usuarios a los que sigues"
 
 #: catalog/templates/item_base.html:306
 #: catalog/templates/item_mark_list.html:28
@@ -2250,14 +2368,6 @@ msgstr "Reseñas"
 msgid "Notes"
 msgstr "Notas"
 
-#: catalog/templates/movie.html:26
-msgid "Number of seasons"
-msgstr "número de Temporadas"
-
-#: catalog/templates/movie.html:31
-msgid "Number of episodes"
-msgstr "número de Episodios"
-
 #: catalog/templates/people.html:13 common/templates/_sidebar.html:74
 #: common/templates/_sidebar.html:81 journal/models/shelf.py:329
 msgid "following"
@@ -2265,15 +2375,15 @@ msgstr "siguiendo"
 
 #: catalog/templates/people.html:16 journal/models/shelf.py:327
 msgid "follow"
-msgstr ""
+msgstr "seguir"
 
 #: catalog/templates/people.html:31
 msgid "born"
-msgstr ""
+msgstr "nacimiento"
 
 #: catalog/templates/people.html:33
 msgid "died"
-msgstr ""
+msgstr "fallecimiento"
 
 #: catalog/templates/people_works.html:56
 msgid "complete"
@@ -2282,12 +2392,12 @@ msgstr "completado"
 #: catalog/templates/people_works.html:60
 #: journal/templates/_sidebar_collection_filter.html:17
 msgid "Wishlist"
-msgstr ""
+msgstr "Lista de deseos"
 
 #: catalog/templates/people_works.html:62
 #: journal/templates/_sidebar_collection_filter.html:18
 msgid "In progress"
-msgstr ""
+msgstr "En progreso"
 
 #: catalog/templates/podcast.html:13 common/templates/_sidebar.html:51
 msgid "verified creator"
@@ -2333,17 +2443,7 @@ msgstr "espectáculos"
 #: catalog/templates/search_header.html:75
 #: catalog/templates/search_header.html:77 common/templates/_header.html:60
 msgid "People & organizations"
-msgstr ""
-
-#: catalog/templates/search_header.html:82
-#: catalog/templates/search_header.html:84
-msgid "Your journal"
-msgstr "tu diario"
-
-#: catalog/templates/search_header.html:88
-#: catalog/templates/search_header.html:90
-msgid "Your timeline"
-msgstr "tu línea temporal"
+msgstr "Personas y organizaciones"
 
 #: catalog/templates/search_header.html:97
 #: journal/templates/add_to_collection.html:14
@@ -2360,8 +2460,14 @@ msgid "No items matching your search query."
 msgstr "No hay elementos que coincidan con tu búsqueda."
 
 #: catalog/templates/search_results.html:34
-msgid "If you have URL from one of these sites, please put the full URL (e.g. <code>https://www.imdb.com/title/tt2513074/</code>) to the search box and press Enter."
-msgstr "Si tienes la dirección de alguno de estos sitios, escribe el URL completo (p. ej., <code>https://www.imdb.com/title/tt2513074/</code>) en el cuadro de búsqueda y presiona Entrar."
+msgid ""
+"If you have URL from one of these sites, please put the full URL (e.g. "
+"<code>https://www.imdb.com/title/tt2513074/</code>) to the search box and "
+"press Enter."
+msgstr ""
+"Si tienes la dirección de alguno de estos sitios, escribe el URL completo "
+"(p. ej., <code>https://www.imdb.com/title/tt2513074/</code>) en el cuadro de "
+"búsqueda y presiona Entrar."
 
 #: catalog/templates/search_results.html:48
 msgid "Searching from other sites"
@@ -2369,17 +2475,19 @@ msgstr "Buscando en otros sitios"
 
 #: catalog/templates/search_results.html:51
 msgid "Logged in user may see search results from other sites."
-msgstr "Los usuarios que han iniciado sesión pueden ver resultados de otros sitios."
+msgstr ""
+"Los usuarios que han iniciado sesión pueden ver resultados de otros sitios."
 
 #: catalog/templates/search_results_people.html:12
 #: journal/templates/profile.html:196 journal/templates/profile.html:201
 #: journal/views/profile.py:650
 msgid "People"
-msgstr ""
+msgstr "Personas"
 
 #: catalog/templates/search_results_people.html:24
 msgid "Search is temporarily unavailable. Please try again later."
 msgstr ""
+"La búsqueda no está disponible temporalmente. Inténtalo de nuevo más tarde."
 
 #: catalog/templates/search_results_people.html:31
 msgid "No people matching your search query."
@@ -2392,7 +2500,7 @@ msgstr "todas las temporadas"
 #: catalog/templates/user_verified_works.html:11
 #: catalog/templates/user_verified_works.html:18
 msgid "Verified works"
-msgstr ""
+msgstr "Obras verificadas"
 
 #: catalog/templates/work.html:17
 msgid "Editions"
@@ -2463,7 +2571,7 @@ msgstr "Las siguientes temporadas se desvincularán de esta serie"
 
 #: catalog/views/edit.py:396
 msgid "Links to IMDB and TMDB will be removed."
-msgstr ""
+msgstr "Se eliminarán los enlaces a IMDB y TMDB."
 
 #: catalog/views/edit.py:399
 msgid "Are you sure to switch category?"
@@ -2483,7 +2591,7 @@ msgstr "Elemento superior actual"
 
 #: catalog/views/edit.py:483
 msgid "The link to the parent item will be removed."
-msgstr ""
+msgstr "Se eliminará el enlace al elemento principal."
 
 #: catalog/views/edit.py:486 catalog/views/edit.py:676
 msgid "Are you sure to link?"
@@ -2491,11 +2599,11 @@ msgstr "¿Confirmar el enlace?"
 
 #: catalog/views/edit.py:517
 msgid "The following seasons will be deleted"
-msgstr ""
+msgstr "Las siguientes temporadas se eliminarán"
 
 #: catalog/views/edit.py:521
 msgid "The following seasons will be kept"
-msgstr ""
+msgstr "Las siguientes temporadas se conservarán"
 
 #: catalog/views/edit.py:546
 msgid "TV season with IMDB id and season number required."
@@ -2507,15 +2615,16 @@ msgstr "Actualizando episodios"
 
 #: catalog/views/edit.py:577
 msgid "This person has no supported source to fetch works from."
-msgstr ""
+msgstr "Esta persona no tiene una fuente compatible de la que obtener obras."
 
 #: catalog/views/edit.py:584
 msgid "Already pulling works for this person, try again later."
 msgstr ""
+"Ya se están extrayendo obras para esta persona; inténtalo de nuevo más tarde."
 
 #: catalog/views/edit.py:588
 msgid "Pulling works in background."
-msgstr ""
+msgstr "Extrayendo obras en segundo plano."
 
 #: catalog/views/edit.py:605
 msgid "Are you sure to merge?"
@@ -2527,11 +2636,12 @@ msgstr "¿Confirmar la cancelación de la fusión?"
 
 #: catalog/views/edit.py:618
 msgid "Cannot be merged to an item already deleted or merged"
-msgstr "No se puede fusionar con un elemento eliminado o ya fusionado."
+msgstr ""
+"No se puede fusionar con un elemento que ya ha sido eliminado o fusionado"
 
 #: catalog/views/edit.py:623
 msgid "Cannot merge items in different categories"
-msgstr "No es posible fusionar elementos que pertenecen a categorías distintas."
+msgstr "No se pueden fusionar elementos de categorías distintas"
 
 #: catalog/views/edit.py:627
 msgid "Cannot merge an item to itself"
@@ -2558,12 +2668,15 @@ msgid "Hidden recommendations"
 msgstr "Recomendaciones ocultas"
 
 #: catalog/views/recommendation.py:59
-msgid "These items are not recommended to you. Restore one to let it come back."
+msgid ""
+"These items are not recommended to you. Restore one to let it come back."
 msgstr ""
+"Estos elementos no se te recomiendan. Restaura uno para que vuelva a "
+"aparecer."
 
 #: catalog/views/search.py:113 catalog/views/search.py:205
 msgid "the internet"
-msgstr ""
+msgstr "internet"
 
 #: catalog/views/search.py:445 catalog/views/search.py:454
 msgid "Invalid URL"
@@ -2576,22 +2689,23 @@ msgstr "URL no compatible"
 #: catalog/views/verify.py:42
 msgid "Creator verification is only available for podcasts for now."
 msgstr ""
+"La verificación de creadores solo está disponible para pódcasts por ahora."
 
 #: catalog/views/verify.py:110
 msgid "No feed url available for this item."
-msgstr ""
+msgstr "No hay URL de feed disponible para este elemento."
 
 #: catalog/views/verify.py:121
 msgid "You are already a verified creator."
-msgstr ""
+msgstr "Ya eres un creador verificado."
 
 #: catalog/views/verify.py:131
 msgid "Verification is already in progress."
-msgstr ""
+msgstr "La verificación ya está en curso."
 
 #: catalog/views/verify.py:139
 msgid "Please wait a moment before trying again."
-msgstr ""
+msgstr "Espera un momento antes de intentarlo de nuevo."
 
 #: catalog/views/verify.py:164 common/utils.py:217 common/utils.py:258
 #: journal/views/article.py:193 journal/views/review.py:182
@@ -2601,11 +2715,11 @@ msgstr "Usuario no encontrado"
 
 #: catalog/views/verify.py:186
 msgid "Creator verified."
-msgstr ""
+msgstr "Creador verificado."
 
 #: catalog/views/verify.py:217
 msgid "Creator verification removed."
-msgstr ""
+msgstr "Verificación de creador eliminada."
 
 #: catalog/views/view.py:104 catalog/views/view.py:129
 msgid "Item not found"
@@ -2614,7 +2728,7 @@ msgstr "No se encontró el elemento"
 #: catalog/views/view.py:108 catalog/views/view.py:137
 #: catalog/views/view.py:220
 msgid "Item no longer exists"
-msgstr "El elemento ya no existe."
+msgstr "Este elemento ya no existe"
 
 #: catalog/views/view.py:217
 msgid "Invalid role"
@@ -2627,11 +2741,12 @@ msgstr "Categoría no encontrada"
 #: catalog/views/view.py:993
 #, python-format
 msgid "Trending in %(category)s"
-msgstr ""
+msgstr "Tendencias en %(category)s"
 
 #: catalog/views/view.py:994
 msgid "Most marked across the Fediverse recently. Refreshed every hour."
 msgstr ""
+"Los más registrados en el Fediverso últimamente. Se actualiza cada hora."
 
 #: common/models/game_platform.py:30
 msgctxt "platform"
@@ -10853,6 +10968,10 @@ msgid_plural "%(counter)s followers"
 msgstr[0] "%(counter)s seguidor"
 msgstr[1] "%(counter)s seguidores"
 
+#: catalog/templates/search_header.html:11
+msgid "Search categories"
+msgstr "Categorías de búsqueda"
+
 #: journal/forms.py:117
 msgid "Review date"
 msgstr "Fecha de la reseña"
@@ -11038,6 +11157,12 @@ msgstr "Un hogar para tus palabras"
 msgid "Write about a book, a film, or whatever is on your mind."
 msgstr "Escribe sobre un libro, una película o lo que tengas en mente."
 
+#: catalog/views/edit.py:562
+msgid "Already updating episodes for this season, try again later."
+msgstr ""
+"Ya se están actualizando los episodios de esta temporada; inténtalo de nuevo "
+"más tarde."
+
 #: users/views/data.py:1848
 #, python-brace-format
 msgid "Too many entries, at most {count} are accepted per import."
@@ -11062,6 +11187,10 @@ msgstr "Publicar una copia"
 #: journal/templates/action_delete_post.html:7
 msgid "Are you sure to delete this note and its post?"
 msgstr "¿Seguro que quieres eliminar esta nota y su publicación?"
+
+#: catalog/models/common.py:47 catalog/models/common.py:126
+msgid "BookWyrm"
+msgstr "BookWyrm"
 
 #: journal/templates/user_follow_list.html:35 journal/views/profile.py:560
 msgid "Groups"
@@ -13668,6 +13797,21 @@ msgstr[1] "%(name)s ha terminado %(n)d títulos hasta ahora en %(year)d."
 msgid "{last} to {date}: {a}. {year} so far: {b}."
 msgstr "de {last} a {date}: {a}. {year} hasta ahora: {b}."
 
+#: catalog/templates/search_header.html:87
+#: catalog/templates/search_header.html:89 common/templates/_header.html:63
+msgid "Your library"
+msgstr "Tu biblioteca"
+
+#: catalog/templates/search_header.html:94
+#: catalog/templates/search_header.html:96 common/templates/_header.html:65
+msgid "Your articles"
+msgstr "Tus artículos"
+
+#: catalog/templates/search_header.html:101
+#: catalog/templates/search_header.html:103 common/templates/_header.html:67
+msgid "Your posts"
+msgstr "Tus publicaciones"
+
 #: journal/templates/search_journal.html:29
 msgid "No articles matching your search query."
 msgstr "No hay artículos que coincidan con tu consulta de búsqueda."
@@ -13829,6 +13973,12 @@ msgstr ""
 "publicación más reciente. Las copias publicadas en tus cuentas vinculadas no "
 "se eliminan. No puedes deshacer esto: si haces algo público de nuevo, se "
 "publica como una publicación nueva."
+
+#~ msgid "Number of seasons"
+#~ msgstr "número de Temporadas"
+
+#~ msgid "Number of episodes"
+#~ msgstr "número de Episodios"
 
 #~ msgid "Journal"
 #~ msgstr "Diario"
