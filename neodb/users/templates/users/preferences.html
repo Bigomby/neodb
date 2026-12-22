@@ -5,7 +5,7 @@
 {% load thumb %}
 {% get_current_language as LANGUAGE_CODE %}
 <!DOCTYPE html>
-<html lang="{{ LANGUAGE_CODE }}" class="classic-page">
+<html lang="{{ LANGUAGE_CODE }}" class="classic-page preferences-page">
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -15,198 +15,321 @@
   <body>
     {% include "_header.html" %}
     <main>
-      <div class="grid__main">
-        <article>
-          <details open>
-            <summary>
-              <b>{% trans "Preferences" %}</b>
-            </summary>
-            <form action="{% url 'users:preferences' %}" method="post">
-              {% csrf_token %}
-              <fieldset>
-                {% trans "Default view once logged in" %}
-                <span class="dc-radio">
+      <div class="grid__main pref-page">
+        <header class="dc-mh pref-head">
+          <h1>{% trans "Preferences" %}</h1>
+          <span class="dc-sub">{% trans "Choose how you start, what gets shared, and what you discover." %}</span>
+        </header>
+        <nav class="pref-nav" aria-label="{% trans "Preference sections" %}">
+          <a href="#pref-general">
+            <i class="fa-solid fa-sliders" aria-hidden="true"></i>
+            {% trans "General" %}
+          </a>
+          <a href="#pref-sharing">
+            <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+            {% trans "Sharing & posting" %}
+          </a>
+          <a href="#pref-bookmarks">
+            <i class="fa-solid fa-bookmark" aria-hidden="true"></i>
+            {% trans "Bookmarks & notes" %}
+          </a>
+          <a href="#pref-discovery">
+            <i class="fa-solid fa-compass" aria-hidden="true"></i>
+            {% trans "Discovery & privacy" %}
+          </a>
+          <a href="#pref-device">
+            <i class="fa-solid fa-mobile-screen" aria-hidden="true"></i>
+            {% trans "This device" %}
+          </a>
+        </nav>
+        <form action="{% url 'users:preferences' %}" method="post" class="pref-form">
+          {% csrf_token %}
+          <section class="pref-card"
+                   id="pref-general"
+                   aria-labelledby="pref-general-title">
+            <header class="pref-card-head">
+              <span class="pref-card-icon" aria-hidden="true">
+                <i class="fa-solid fa-sliders"></i>
+              </span>
+              <div>
+                <h2 id="pref-general-title">{% trans "General" %}</h2>
+                <p>{% trans "Where you land after signing in, and the language of the interface." %}</p>
+              </div>
+            </header>
+            <fieldset class="pref-field">
+              <legend>{% trans "Default view once logged in" %}</legend>
+              <div class="pref-options">
+                <label class="pref-option" for="classic_homepage0">
                   <input type="radio"
                          name="classic_homepage"
                          value="0"
                          id="classic_homepage0"
                          {% if request.user.preference.classic_homepage == 0 %}checked{% endif %}>
-                  <label for="classic_homepage0">{% trans "Discover" %}</label>
-                </span>
-                <span class="dc-radio">
+                  <span>{% trans "Discover" %}</span>
+                </label>
+                <label class="pref-option" for="classic_homepage2">
                   <input type="radio"
                          name="classic_homepage"
                          value="2"
                          id="classic_homepage2"
                          {% if request.user.preference.classic_homepage == 2 %}checked{% endif %}>
-                  <label for="classic_homepage2">{% trans "Activities" %}</label>
-                </span>
-                <span class="dc-radio">
+                  <span>{% trans "Activities" %}</span>
+                </label>
+                <label class="pref-option" for="classic_homepage1">
                   <input type="radio"
                          name="classic_homepage"
                          value="1"
                          id="classic_homepage1"
                          {% if request.user.preference.classic_homepage == 1 %}checked{% endif %}>
-                  <label for="classic_homepage1">{% trans "Home" %}</label>
-                </span>
-              </fieldset>
-              <fieldset>
-                {% trans "Default visibility" %}
-                <span class="dc-radio">
+                  <span>{% trans "Home" %}</span>
+                </label>
+              </div>
+            </fieldset>
+            <fieldset class="pref-field">
+              <legend>{% trans "Language" %}</legend>
+              <select name="language" aria-label="{% trans "Language" %}">
+                {% all_languages as languages %}
+                {% for lang in languages %}
+                  <option value="{{ lang.0 }}"
+                          {% if lang.0 == request.user.language %}selected{% endif %}>{{ lang.1 }}</option>
+                {% endfor %}
+              </select>
+            </fieldset>
+          </section>
+          <section class="pref-card"
+                   id="pref-sharing"
+                   aria-labelledby="pref-sharing-title">
+            <header class="pref-card-head">
+              <span class="pref-card-icon" aria-hidden="true">
+                <i class="fa-solid fa-paper-plane"></i>
+              </span>
+              <div>
+                <h2 id="pref-sharing-title">{% trans "Sharing & posting" %}</h2>
+                <p>{% trans "Who can see your activity by default, and what is shared with linked accounts." %}</p>
+              </div>
+            </header>
+            <fieldset class="pref-field">
+              <legend>{% trans "Default visibility" %}</legend>
+              <div class="pref-options">
+                <label class="pref-option" for="id_visibility_0">
                   <input type="radio"
                          name="default_visibility"
                          value="0"
                          required=""
                          id="id_visibility_0"
                          {% if request.user.preference.default_visibility == 0 %}checked{% endif %}>
-                  <label for="id_visibility_0">{% trans "Public" %}</label>
-                </span>
-                <span class="dc-radio">
+                  <span>{% trans "Public" %}</span>
+                </label>
+                <label class="pref-option" for="id_visibility_1">
                   <input type="radio"
                          name="default_visibility"
                          value="1"
                          required=""
                          id="id_visibility_1"
                          {% if request.user.preference.default_visibility == 1 %}checked{% endif %}>
-                  <label for="id_visibility_1">{% trans "Followers Only" %}</label>
-                </span>
-                <span class="dc-radio">
+                  <span>{% trans "Followers Only" %}</span>
+                </label>
+                <label class="pref-option" for="id_visibility_2">
                   <input type="radio"
                          name="default_visibility"
                          value="2"
                          required=""
                          id="id_visibility_2"
                          {% if request.user.preference.default_visibility == 2 %}checked{% endif %}>
-                  <label for="id_visibility_2">{% trans "Mentioned Only" %}</label>
-                </span>
-              </fieldset>
-              <fieldset>
-                {% trans "Public status will be posted to fediverse" %}
-                <span class="dc-radio">
+                  <span>{% trans "Mentioned Only" %}</span>
+                </label>
+              </div>
+            </fieldset>
+            <fieldset class="pref-field">
+              <legend>{% trans "Public status will be posted to fediverse" %}</legend>
+              <div class="pref-options">
+                <label class="pref-option" for="post_public_mode_0">
                   <input type="radio"
                          id="post_public_mode_0"
                          name="post_public_mode"
                          value="0"
                          {% if request.user.preference.post_public_mode == 0 %}checked{% endif %} />
-                  <label for="post_public_mode_0">{% trans "In public timeline" %}</label>
-                </span>
-                <span class="dc-radio">
+                  <span>{% trans "In public timeline" %}</span>
+                </label>
+                <label class="pref-option" for="post_public_mode_1">
                   <input type="radio"
                          id="post_public_mode_1"
                          name="post_public_mode"
                          value="1"
                          {% if request.user.preference.post_public_mode == 1 %}checked{% endif %} />
-                  <label for="post_public_mode_1">{% trans "Unlisted and excluded from public timeline" %}</label>
-                </span>
+                  <span>{% trans "Unlisted and excluded from public timeline" %}</span>
+                </label>
                 {% if enable_local_only %}
-                  <span class="dc-radio">
+                  <label class="pref-option" for="post_public_mode_4">
                     <input type="radio"
                            id="post_public_mode_4"
                            name="post_public_mode"
                            value="4"
                            {% if request.user.preference.post_public_mode == 4 %}checked{% endif %} />
-                    <label for="post_public_mode_4">{% trans "Local, this site only" %}</label>
-                  </span>
+                    <span>{% trans "Local, this site only" %}</span>
+                  </label>
                 {% endif %}
-              </fieldset>
-              {% if request.user.mastodon %}
-                <fieldset>
-                  <label>
-                    <input type="checkbox"
-                           name="mastodon_default_repost"
-                           value="1"
-                           {% if request.user.preference.mastodon_default_repost %}checked{% endif %}>
-                    {% trans "Turn on crosspost to other social networks by default" %}
-                  </label>
-                </fieldset>
-                <fieldset>
-                  <label>
-                    <input type="checkbox"
-                           name="mastodon_boost_enabled"
-                           value="1"
-                           {% if request.user.preference.mastodon_boost_enabled %}checked{% endif %}>
-                    {% trans "Also share boosts through my linked Fediverse account." %}
-                  </label>
-                </fieldset>
-                <fieldset>
-                  {% trans "Method for crossposting to timeline" %}
-                  <span class="dc-radio">
-                    <input type="radio"
-                           name="mastodon_repost_mode"
-                           value="0"
-                           required=""
-                           id="mastodon_repost_mode_0"
-                           {% if request.user.preference.mastodon_repost_mode == 0 %}checked{% endif %}>
-                    <label for="mastodon_repost_mode_0">{% trans "Boost if possible" %}</label>
-                  </span>
-                  <span class="dc-radio">
-                    <input type="radio"
-                           name="mastodon_repost_mode"
-                           value="1"
-                           required=""
-                           id="mastodon_repost_mode_1"
-                           {% if request.user.preference.mastodon_repost_mode == 1 %}checked{% endif %}>
-                    <label for="mastodon_repost_mode_1">{% trans "Create a new post" %}</label>
-                  </span>
-                  <em data-tooltip="{% trans "This method is less optimal, may generate duplicated posts and miss reactions." %}"><i class="fa fa-question-circle"></i></em>
-                </fieldset>
-              {% endif %}
-              {% if request.user.bluesky %}
-                <fieldset>
-                  <label>
-                    <input type="checkbox"
-                           name="bluesky_publish_records"
-                           value="1"
-                           {% if request.user.preference.bluesky_publish_records %}checked{% endif %}>
-                    {% trans "Always publish my public marks, reviews and articles as data records to my PDS." %}
-                  </label>
-                </fieldset>
-              {% endif %}
-              <fieldset>
-                <label for="mastodon_append_tag">{% trans "Append tags when posting to timeline" %}</label>
-                <input name="mastodon_append_tag"
-                       id="mastodon_append_tag"
-                       placeholder="{% trans "e.g. #bookstodon" %}"
-                       value="{{ request.user.preference.mastodon_append_tag }}">
-              </fieldset>
-              <fieldset>
-                {% all_languages as languages %}
-                <label>{% trans "Language" %}</label>
-                <select name="language">
-                  {% for lang in languages %}
-                    <option value="{{ lang.0 }}"
-                            {% if lang.0 == request.user.language %}selected{% endif %}>{{ lang.1 }}</option>
-                  {% endfor %}
-                </select>
-              </fieldset>
-              <fieldset>
-                <label>{% trans "Automatic bookmark for these categories" %}</label>
-                <select name="auto_bookmark_cats" size="3" multiple>
-                  {% all_categories as categories %}
-                  {% for c in categories %}
-                    {% if c.value != "collection" %}
-                      <option value="{{ c.value }}"
-                              {% if c in request.user.preference.auto_bookmark_cats %}selected{% endif %}>
-                        {{ c.label }}
-                      </option>
-                    {% endif %}
-                  {% endfor %}
-                </select>
-                <small>
-                  {% blocktrans %}When start to read/watch/play/... an item in these categories, a bookmark will be created automatically. Bookmarks can be viewed and managed in most <a href="https://joinmastodon.org/apps" target="_blank">Mastodon compatible apps</a>; your replies to these posts will automatically become notes for the item.{% endblocktrans %}
+              </div>
+            </fieldset>
+            <fieldset class="pref-field">
+              <legend>{% trans "Append tags when posting to timeline" %}</legend>
+              <input name="mastodon_append_tag"
+                     id="mastodon_append_tag"
+                     placeholder="{% trans "e.g. #bookstodon" %}"
+                     aria-label="{% trans "Append tags when posting to timeline" %}"
+                     value="{{ request.user.preference.mastodon_append_tag }}">
+            </fieldset>
+            {% if request.user.mastodon or request.user.bluesky %}
+              <div class="pref-group">
+                <h3 class="pref-group-title">{% trans "Linked accounts" %}</h3>
+                {% if request.user.mastodon %}
+                  <fieldset class="pref-field">
+                    <label class="pref-toggle">
+                      <input type="checkbox"
+                             name="mastodon_default_repost"
+                             value="1"
+                             {% if request.user.preference.mastodon_default_repost %}checked{% endif %}>
+                      <span>{% trans "Turn on crosspost to other social networks by default" %}</span>
+                    </label>
+                  </fieldset>
+                  <fieldset class="pref-field">
+                    <label class="pref-toggle">
+                      <input type="checkbox"
+                             name="mastodon_boost_enabled"
+                             value="1"
+                             {% if request.user.preference.mastodon_boost_enabled %}checked{% endif %}>
+                      <span>{% trans "Also share boosts through my linked Fediverse account." %}</span>
+                    </label>
+                  </fieldset>
+                  <fieldset class="pref-field">
+                    <legend>{% trans "Method for crossposting to timeline" %}</legend>
+                    <div class="pref-options">
+                      <label class="pref-option" for="mastodon_repost_mode_0">
+                        <input type="radio"
+                               name="mastodon_repost_mode"
+                               value="0"
+                               required=""
+                               id="mastodon_repost_mode_0"
+                               {% if request.user.preference.mastodon_repost_mode == 0 %}checked{% endif %}>
+                        <span>{% trans "Boost if possible" %}</span>
+                      </label>
+                      <label class="pref-option" for="mastodon_repost_mode_1">
+                        <input type="radio"
+                               name="mastodon_repost_mode"
+                               value="1"
+                               required=""
+                               id="mastodon_repost_mode_1"
+                               aria-describedby="pref-repost-mode-help"
+                               {% if request.user.preference.mastodon_repost_mode == 1 %}checked{% endif %}>
+                        <span>
+                          {% trans "Create a new post" %}
+                          <small class="pref-option-note" id="pref-repost-mode-help">
+                            {% trans "This method is less optimal, may generate duplicated posts and miss reactions." %}
+                          </small>
+                        </span>
+                      </label>
+                    </div>
+                  </fieldset>
+                {% endif %}
+                {% if request.user.bluesky %}
+                  <fieldset class="pref-field">
+                    <label class="pref-toggle">
+                      <input type="checkbox"
+                             name="bluesky_publish_records"
+                             value="1"
+                             {% if request.user.preference.bluesky_publish_records %}checked{% endif %}>
+                      <span>{% trans "Always publish my public marks, reviews and articles as data records to my PDS." %}</span>
+                    </label>
+                  </fieldset>
+                {% endif %}
+              </div>
+            {% endif %}
+          </section>
+          <section class="pref-card"
+                   id="pref-bookmarks"
+                   aria-labelledby="pref-bookmarks-title">
+            <header class="pref-card-head">
+              <span class="pref-card-icon" aria-hidden="true">
+                <i class="fa-solid fa-bookmark"></i>
+              </span>
+              <div>
+                <h2 id="pref-bookmarks-title">{% trans "Bookmarks & notes" %}</h2>
+                <p>{% trans "Automations for the items you start and the replies to your own posts." %}</p>
+              </div>
+            </header>
+            <fieldset class="pref-field">
+              <legend>{% trans "Automatic bookmark for these categories" %}</legend>
+              <select name="auto_bookmark_cats"
+                      size="3"
+                      multiple
+                      aria-label="{% trans "Automatic bookmark for these categories" %}"
+                      aria-describedby="pref-auto-bookmark-help">
+                {% all_categories as categories %}
+                {% for c in categories %}
+                  {% if c.value != "collection" %}
+                    <option value="{{ c.value }}"
+                            {% if c in request.user.preference.auto_bookmark_cats %}selected{% endif %}>
+                      {{ c.label }}
+                    </option>
+                  {% endif %}
+                {% endfor %}
+              </select>
+              <small class="pref-help" id="pref-auto-bookmark-help">
+                {% blocktrans %}When start to read/watch/play/... an item in these categories, a bookmark will be created automatically. Bookmarks can be viewed and managed in most <a href="https://joinmastodon.org/apps" target="_blank">Mastodon compatible apps</a>; your replies to these posts will automatically become notes for the item.{% endblocktrans %}
+              </small>
+            </fieldset>
+            <fieldset class="pref-field">
+              <label class="pref-toggle">
+                <input type="checkbox"
+                       name="auto_note_on_reply"
+                       {% if request.user.preference.auto_note_on_reply %}checked{% endif %}>
+                <span>{% trans "Turn replies to my own catalog item posts into notes for the item" %}</span>
+              </label>
+            </fieldset>
+          </section>
+          <section class="pref-card"
+                   id="pref-discovery"
+                   aria-labelledby="pref-discovery-title">
+            <header class="pref-card-head">
+              <span class="pref-card-icon" aria-hidden="true">
+                <i class="fa-solid fa-compass"></i>
+              </span>
+              <div>
+                <h2 id="pref-discovery-title">{% trans "Discovery & privacy" %}</h2>
+                <p>{% trans "Choose what appears in discovery and search, and what stays visible to others." %}</p>
+              </div>
+            </header>
+            <div class="pref-group">
+              <h3 class="pref-group-title">{% trans "Profile visibility" %}</h3>
+              <fieldset class="pref-field">
+                <label class="pref-toggle">
+                  <input type="checkbox"
+                         name="anonymous_viewable"
+                         aria-describedby="pref-anonymous-help"
+                         {% if request.user.identity.anonymous_viewable %}checked{% endif %}>
+                  <span>{% trans "Profile visible to anonymous web visitors and search engines" %}</span>
+                </label>
+                <small class="pref-help" id="pref-anonymous-help">
+                  {% trans "This option limits web visits only; to limit fediverse visibility, choose followers only or mentioned only when posting" %}
                 </small>
               </fieldset>
-              <fieldset>
-                <label>
+              <fieldset class="pref-field">
+                <label class="pref-toggle">
                   <input type="checkbox"
-                         name="auto_note_on_reply"
-                         {% if request.user.preference.auto_note_on_reply %}checked{% endif %}>
-                  {% trans "Turn replies to my own catalog item posts into notes for the item" %}
+                         name="show_last_edit"
+                         {% if request.user.preference.show_last_edit %}checked{% endif %}>
+                  <span>{% trans "Show your name on item page if you recently edited it" %}</span>
                 </label>
               </fieldset>
-              <fieldset>
-                <label>{% trans "Hide these categories in discovery and search results" %}</label>
-                <select name="hidden_categories" size="3" multiple>
+            </div>
+            <div class="pref-group">
+              <h3 class="pref-group-title">{% trans "Discovery and search" %}</h3>
+              <fieldset class="pref-field">
+                <legend>{% trans "Hide these categories in discovery and search results" %}</legend>
+                <select name="hidden_categories"
+                        size="3"
+                        multiple
+                        aria-label="{% trans "Hide these categories in discovery and search results" %}">
                   {% all_categories as categories %}
                   {% for c in categories %}
                     {% if c.value != "collection" %}
@@ -219,9 +342,13 @@
                 </select>
               </fieldset>
               {% if enable_catalog_languages %}
-                <fieldset>
-                  <label>{% trans "Preferred catalog languages" %}</label>
-                  <select name="catalog_languages" size="5" multiple>
+                <fieldset class="pref-field">
+                  <legend>{% trans "Preferred catalog languages" %}</legend>
+                  <select name="catalog_languages"
+                          size="5"
+                          multiple
+                          aria-label="{% trans "Preferred catalog languages" %}"
+                          aria-describedby="pref-catalog-languages-help">
                     {% for code, name in catalog_language_choices %}
                       <option value="{{ code }}"
                               {% if code in request.user.preference.catalog_languages %}selected{% endif %}>
@@ -229,12 +356,17 @@
                       </option>
                     {% endfor %}
                   </select>
-                  <small>{% trans "Trending items and For you show only items with a title or an original language in these languages. More like this, items from people you follow, and items without a known language are not filtered. Select none to see all." %}</small>
+                  <small class="pref-help" id="pref-catalog-languages-help">
+                    {% trans "Trending items and For you show only items with a title or an original language in these languages. More like this, items from people you follow, and items without a known language are not filtered. Select none to see all." %}
+                  </small>
                 </fieldset>
               {% endif %}
-              <fieldset>
-                <label>{% trans "Disable these sources in external search" %}</label>
-                <select name="disabled_search_sources" size="5" multiple>
+              <fieldset class="pref-field">
+                <legend>{% trans "Disable these sources in external search" %}</legend>
+                <select name="disabled_search_sources"
+                        size="5"
+                        multiple
+                        aria-label="{% trans "Disable these sources in external search" %}">
                   {% for site in search_sources %}
                     <option value="{{ site.value }}"
                             {% if site.value in request.user.preference.disabled_search_sources %}selected{% endif %}>
@@ -243,43 +375,33 @@
                   {% endfor %}
                 </select>
               </fieldset>
-              <fieldset>
-                <label>
-                  <input type="checkbox"
-                         name="anonymous_viewable"
-                         {% if request.user.identity.anonymous_viewable %}checked{% endif %}>
-                  {% trans "Profile visible to anonymous web visitors and search engines" %}
-                  <em data-tooltip="{% trans "This option limits web visits only; to limit fediverse visibility, choose followers only or mentioned only when posting" %}"><i class="fa fa-question-circle"></i></em>
-                </label>
-              </fieldset>
-              <fieldset>
-                <label>
-                  <input type="checkbox"
-                         name="show_last_edit"
-                         {% if request.user.preference.show_last_edit %}checked{% endif %}>
-                  {% trans "Show your name on item page if you recently edited it" %}
-                </label>
-              </fieldset>
               {% if enable_recommendations %}
-                <fieldset>
-                  <label>
+                <fieldset class="pref-field">
+                  <label class="pref-toggle">
                     <input type="checkbox"
                            name="disable_recommendations"
+                           aria-describedby="pref-recommendations-help"
                            {% if request.user.preference.disable_recommendations %}checked{% endif %}>
-                    {% trans "Do not show me item recommendations" %}
+                    <span>{% trans "Do not show me item recommendations" %}</span>
                   </label>
-                  <small>
+                  <small class="pref-help pref-help-card" id="pref-recommendations-help">
                     {% blocktrans %}Recommendations are generated only from public marks, processed in batch on this server. Your private and follower-only marks are never used as a signal for anyone, and we never share your data with third parties for this feature. When you share marks publicly and keep your profile discoverable, your marks help others here and across the Fediverse find things they might enjoy -- that voluntary contribution is what makes the feature work for everyone. If you'd rather not contribute, uncheck "Include profile, marks and posts in discovery" on your account page; this setting is published over ActivityPub, so other servers will also stop including you in their discovery features.{% endblocktrans %}
                   </small>
-                  <div>
-                    <small><a href="{% url 'catalog:hidden_recommendations' %}">{% trans "View hidden recommendations" %}</a></small>
-                  </div>
+                  <p class="pref-inline-link">
+                    <a href="{% url 'catalog:hidden_recommendations' %}">
+                      <i class="fa-solid fa-eye-slash" aria-hidden="true"></i>
+                      {% trans "View hidden recommendations" %}
+                    </a>
+                  </p>
                 </fieldset>
               {% endif %}
-              <input type="submit" value="{% trans 'Save' %}">
-            </form>
-          </details>
-        </article>
+            </div>
+          </section>
+          <div class="pref-actions">
+            <small class="pref-actions-note">{% trans "Your account preferences apply on every device." %}</small>
+            <input type="submit" value="{% trans 'Save' %}">
+          </div>
+        </form>
         {% include "users/_pref_device.html" %}
       </div>
       {% include "_sidebar.html" with show_profile=1 identity=request.user.identity %}

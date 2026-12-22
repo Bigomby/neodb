@@ -1,0 +1,466 @@
+// Account preferences (/account/preferences): grouped settings cards, a
+// section jump nav and a sticky save bar, built from the same --dc tokens as
+// the discover and feed pages. Everything is scoped to .preferences-page so
+// no other page picks up these rules.
+
+.preferences-page {
+  .pref-page {
+    min-width: 0;
+  }
+
+  .pref-head {
+    margin-bottom: 1rem;
+
+    h1 {
+      margin-bottom: 0;
+    }
+  }
+
+  // jump links to each group; scroll sideways on narrow screens
+  .pref-nav {
+    display: flex;
+    gap: 0.4rem;
+    margin: 0 0 1.1rem;
+    padding: 0.1rem 0 0.2rem;
+    overflow-x: auto;
+    scrollbar-width: none;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+
+    a {
+      display: inline-flex;
+      align-items: center;
+      flex: none;
+      gap: 0.35rem;
+      padding: 0.35rem 0.8rem;
+      border: 1px solid var(--dc-border);
+      border-radius: var(--dc-pill);
+      color: var(--pico-color);
+      font-size: var(--dc-fs-md);
+      font-weight: 500;
+      text-decoration: none;
+      white-space: nowrap;
+
+      i {
+        font-size: 0.85em;
+        color: var(--pico-primary);
+      }
+
+      &:hover {
+        border-color: var(--pico-primary);
+        color: var(--pico-primary);
+      }
+
+      &:focus-visible {
+        outline: 2px solid var(--pico-primary-focus);
+        outline-offset: 2px;
+      }
+    }
+  }
+
+  .pref-form {
+    margin: 0;
+  }
+
+  .pref-card {
+    margin: 0;
+    padding: 1.25rem 1.4rem;
+    border: 1px solid var(--dc-border);
+    border-radius: var(--dc-radius-lg);
+    background: var(--dc-surface);
+    box-shadow: none;
+    overflow-wrap: anywhere;
+    scroll-margin-top: 1rem;
+  }
+
+  .pref-card + .pref-card {
+    margin-top: var(--dc-gap);
+  }
+
+  .pref-form + .pref-card {
+    margin-top: var(--dc-gap);
+  }
+
+  .pref-card-head {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.8rem;
+    margin-bottom: 1.1rem;
+    padding-bottom: 0.85rem;
+    border-bottom: 1px solid var(--dc-border);
+
+    h2 {
+      margin: 0;
+      color: var(--dc-strong);
+      font-size: var(--dc-fs-lg);
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    p {
+      margin: 0.2rem 0 0;
+      color: var(--dc-muted);
+      font-size: var(--dc-fs-md);
+      line-height: 1.5;
+    }
+  }
+
+  .pref-card-icon {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    background: color-mix(in srgb, var(--pico-primary) 12%, transparent);
+    color: var(--pico-primary);
+    font-size: var(--dc-fs-sm);
+  }
+
+  .pref-field {
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  .pref-field > legend {
+    display: block;
+    width: 100%;
+    margin: 0 0 0.55rem;
+    padding: 0;
+    color: var(--dc-strong);
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.35;
+  }
+
+  .pref-field + .pref-field {
+    margin-top: 1.25rem;
+    padding-top: 1.25rem;
+    border-top: 1px dashed var(--dc-border);
+  }
+
+  // sub-groups inside a card (linked accounts, profile visibility, discovery)
+  .pref-group {
+    margin-top: 1.25rem;
+    padding-top: 1.25rem;
+    border-top: 1px dashed var(--dc-border);
+  }
+
+  .pref-card-head + .pref-group {
+    margin-top: 0;
+    padding-top: 0;
+    border-top: 0;
+  }
+
+  .pref-group-title {
+    margin: 0 0 0.85rem;
+    color: var(--dc-muted);
+    font-size: var(--dc-fs-sm);
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .pref-group .pref-field + .pref-field {
+    margin-top: 1.1rem;
+    padding-top: 0;
+    border-top: 0;
+  }
+
+  // radio choices as tappable cards, selected and focused through the input
+  .pref-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .pref-option {
+    display: flex;
+    align-items: flex-start;
+    flex: 1 1 11rem;
+    gap: 0.55rem;
+    margin: 0;
+    padding: 0.65rem 0.8rem;
+    border: 1px solid var(--dc-border);
+    border-radius: var(--dc-radius);
+    background: var(--dc-surface);
+    color: var(--pico-color);
+    font-size: var(--dc-fs-md);
+    font-weight: 500;
+    line-height: 1.4;
+    cursor: pointer;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+
+    &:hover {
+      border-color: var(--pico-primary);
+    }
+
+    &:has(input:checked) {
+      border-color: var(--pico-primary);
+      background: color-mix(in srgb, var(--pico-primary) 8%, var(--dc-surface));
+    }
+
+    &:has(input:focus-visible) {
+      outline: 2px solid var(--pico-primary-focus);
+      outline-offset: 2px;
+    }
+
+    input[type="radio"],
+    input[type="checkbox"] {
+      flex: none;
+      width: 1.05rem;
+      height: 1.05rem;
+      margin: 0.12rem 0 0;
+      accent-color: var(--pico-primary);
+    }
+
+    > span {
+      flex: 1;
+      min-width: 0;
+    }
+
+    small {
+      display: block;
+      margin-top: 0.2rem;
+      color: var(--dc-muted);
+      font-size: var(--dc-fs-sm);
+      font-weight: 400;
+      line-height: 1.45;
+    }
+  }
+
+  // on/off settings as one wide clickable row
+  .pref-toggle {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.65rem;
+    margin: 0;
+    padding: 0.7rem 0.85rem;
+    border: 1px solid var(--dc-border);
+    border-radius: var(--dc-radius);
+    background: var(--dc-surface);
+    color: var(--pico-color);
+    font-size: var(--dc-fs-md);
+    font-weight: 500;
+    line-height: 1.45;
+    cursor: pointer;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+
+    &:hover {
+      border-color: var(--pico-primary);
+    }
+
+    &:has(input:checked) {
+      border-color: var(--pico-primary);
+      background: color-mix(in srgb, var(--pico-primary) 8%, var(--dc-surface));
+    }
+
+    &:has(input:focus-visible) {
+      outline: 2px solid var(--pico-primary-focus);
+      outline-offset: 2px;
+    }
+
+    input[type="checkbox"] {
+      flex: none;
+      width: 1.1rem;
+      height: 1.1rem;
+      margin: 0.12rem 0 0;
+      accent-color: var(--pico-primary);
+    }
+
+    > span {
+      flex: 1;
+      min-width: 0;
+    }
+  }
+
+  .pref-field input[type="text"] {
+    width: 100%;
+    max-width: 30rem;
+    margin-bottom: 0;
+  }
+
+  .pref-field select {
+    width: 100%;
+    max-width: 34rem;
+    margin-bottom: 0;
+  }
+
+  .pref-field select[multiple] {
+    min-height: 7rem;
+    padding: 0.35rem;
+
+    option {
+      padding: 0.25rem 0.4rem;
+      border-radius: var(--dc-radius-sm);
+    }
+  }
+
+  .pref-field textarea {
+    margin-bottom: 0;
+  }
+
+  .pref-help {
+    display: block;
+    max-width: 44rem;
+    margin-top: 0.5rem;
+    color: var(--dc-muted);
+    font-size: var(--dc-fs-sm);
+    line-height: 1.55;
+
+    a {
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+  }
+
+  // the long explanation under a setting reads as a quiet note, not a wall
+  .pref-help-card {
+    margin-top: 0.65rem;
+    padding: 0.75rem 0.9rem;
+    border-left: 3px solid var(--pico-primary);
+    border-radius: 0 var(--dc-radius-sm) var(--dc-radius-sm) 0;
+    background: var(--dc-surface-2);
+  }
+
+  .pref-inline-link {
+    margin: 0.65rem 0 0;
+    font-size: var(--dc-fs-sm);
+
+    a {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+  }
+
+  // save stays within reach at the end of a long form
+  .pref-actions {
+    position: sticky;
+    bottom: 0.75rem;
+    z-index: 4;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    margin-top: var(--dc-gap);
+    padding: 0.7rem 0.9rem;
+    border: 1px solid var(--dc-border);
+    border-radius: var(--dc-radius-lg);
+    background: var(--pico-background-color);
+    background: color-mix(in srgb, var(--pico-background-color) 92%, transparent);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: 0 4px 18px color-mix(in srgb, var(--pico-color) 10%, transparent);
+
+    input[type="submit"],
+    input[type="button"] {
+      width: auto;
+      margin: 0;
+      padding-inline: 1.5rem;
+    }
+  }
+
+  .pref-actions-note {
+    flex: 1 1 12rem;
+    margin: 0;
+    color: var(--dc-muted);
+    font-size: var(--dc-fs-sm);
+  }
+
+  .pref-actions-static {
+    position: static;
+    bottom: auto;
+    margin-top: 1rem;
+    padding: 0.6rem 0 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+
+  // current-device panel keeps its <details> toggle, drawn as a card header
+  .pref-device {
+    padding: 0;
+
+    > details {
+      margin: 0;
+    }
+
+    > details > summary {
+      padding: 1rem 1.4rem;
+      color: var(--dc-strong);
+      font-size: var(--dc-fs-lg);
+      font-weight: 700;
+      cursor: pointer;
+
+      &:focus-visible {
+        outline: 2px solid var(--pico-primary-focus);
+        outline-offset: -2px;
+        border-radius: var(--dc-radius-lg);
+      }
+    }
+
+    > details[open] > summary {
+      border-bottom: 1px solid var(--dc-border);
+    }
+  }
+
+  .pref-device-form {
+    margin: 0;
+    padding: 1.15rem 1.4rem 1.35rem;
+  }
+
+  .pref-device-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.45rem;
+    margin: 0 0 1rem;
+
+    i {
+      margin-top: 0.15rem;
+      color: var(--pico-primary);
+    }
+  }
+
+  @media (max-width: 768px) {
+    .pref-card {
+      padding: 1rem;
+      scroll-margin-top: 5rem;
+    }
+
+    .pref-card-head {
+      gap: 0.65rem;
+    }
+
+    .pref-actions {
+      bottom: 0.5rem;
+      padding: 0.6rem 0.75rem;
+    }
+
+    .pref-actions-note {
+      flex-basis: 100%;
+    }
+
+    .pref-device > details > summary {
+      padding: 0.9rem 1rem;
+    }
+
+    .pref-device-form {
+      padding: 1rem;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .pref-option {
+      flex-basis: 100%;
+    }
+  }
+}
